@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T12:39+01:00",
+ "generated": "2026-11-29T12:51+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -125,81 +125,6 @@
    "free": true
   },
   {
-   "id": "artmap:54762",
-   "source": "artmap",
-   "name": {
-    "cs": "Velký strahovský stadion: Z tribuny na tribunu"
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/velky-strahovsky-stadion-z-tribuny-na-tribunu-14-11"
-   },
-   "dates": [
-    {
-     "start": "2026-11-14T13:00",
-     "end": "2026-11-28T16:30"
-    }
-   ],
-   "venue": "Open House Praha",
-   "area": "Praha 6",
-   "lat": 50.0803731,
-   "lng": 14.385586,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54686",
-   "source": "artmap",
-   "name": {
-    "cs": "Sídliště Novodvorská: Modernismus v praxi"
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/sidliste-novodvorska-modernismus-v-praxi"
-   },
-   "dates": [
-    {
-     "start": "2026-11-19T15:00",
-     "end": "2026-11-28T15:00"
-    }
-   ],
-   "venue": "Open House Praha",
-   "area": "Praha 4",
-   "lat": 50.0204928,
-   "lng": 14.4375413,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54684",
-   "source": "artmap",
-   "name": {
-    "cs": "Mezi Starým a Novým: Na hranici dvou měst"
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/mezi-starym-a-novym-na-hranici-dvou-mest"
-   },
-   "dates": [
-    {
-     "start": "2026-11-21T14:00",
-     "end": "2026-11-28T16:00"
-    }
-   ],
-   "venue": "Open House Praha",
-   "area": "Praha 1",
-   "lat": 50.0808286,
-   "lng": 14.4139743,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
    "id": "artmap:54689",
    "source": "artmap",
    "name": {
@@ -225,125 +150,27 @@
    "free": "likely"
   },
   {
-   "id": "prague.eu:farmarske-trhy-na-kulataku",
-   "source": "prague.eu",
+   "id": "crossclub:8732-beneficni-after-na-gazu",
+   "source": "crossclub",
    "name": {
-    "cs": "Farmářské trhy na Kulaťáku"
+    "cs": "Benefiční After Na Gazu"
    },
-   "summary": {
-    "cs": "Farmářský trh Kulaťák patří k největším pravidelným trhům v Praze a dlouhodobě nabízí kvalitní produkty od českých farmářů a výrobců. Od začátku března vždy v sobotu proměňuje Vítězné náměstí v příjemné místo plné sezónních chutí a sousedské atmosféry. Každý týden zde pořídíte čerstvé ovoce a zeleninu, pečivo, maso, ryby, sýry, květiny i další produkty s jasným původem, doplněné o pestrý street food a vybrané zahraniční delikatesy.   "
-   },
+   "summary": {},
    "url": {
-    "cs": "https://prague.eu/cs/akce/farmarske-trhy-na-kulataku/",
-    "en": "https://prague.eu/en/akce/farmers-markets-at-kulatak-vitezne-namesti/"
-   },
-   "image": "https://cdn.praguecitytourism.city/2024/12/15122142/481086264_1041559144679445_6937361057754772119_n.jpg",
-   "dates": [
-    {
-     "end": "2026-11-28T14:00",
-     "start": "2026-11-28T08:00"
-    },
-    {
-     "end": "2026-12-05T14:00",
-     "start": "2026-12-05T08:00"
-    },
-    {
-     "end": "2026-12-12T14:00",
-     "start": "2026-12-12T08:00"
-    },
-    {
-     "end": "2026-12-19T14:00",
-     "start": "2026-12-19T08:00"
-    }
-   ],
-   "venue": "Farmářské trhy na Kulaťáku",
-   "area": "Dejvice",
-   "lat": 50.10155087680153,
-   "lng": 14.393436381861893,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "prague.eu:prazsky-hrad-den-otevrenych-dveri-3",
-   "source": "prague.eu",
-   "name": {
-    "cs": "Pražský hrad — den otevřených dveří",
-    "en": "Prague Castle — Open House"
-   },
-   "summary": {
-    "cs": "V předadventním čase se Den otevřených dveří na Pražském hradě opět stane příležitostí nahlédnout do míst, která jsou veřejnosti po většinu roku uzavřena. V sobotu 28. listopadu se od 9 do 17 hodin zdarma otevřou slavnostně vánočně vyzdobené reprezentační prostory, kde prezident republiky přijímá zahraniční státníky i účastníky klíčových politických jednání. Návštěvníci projdou mimo jiné Plečnikovou sloupovou síní, Rothmayerovým a Španělským sálem, Rudolfovou galerií nebo Zrcadlovým salonem. Součástí mimořádného dne bude také bezplatný vstup do návštěvnických objektů Pražského hradu stejně jako na aktuální výstavy Eva Eisler: Kruh ticha a Design pro Václava Havla. Výjimečně se otevřou také Jižní zahrady, které nabídnou krásné pohledy na historické centrum Prahy. Den otevřených dveří navíc symbolicky zahájí adventní program Vánoční putování Pražským hradem, jenž přinese sváteční atmosféru a kulturní zážitky až do začátku ledna.",
-    "en": "In the pre-Advent season, the Open House Day at Prague Castle will once again provide a unique opportunity to explore areas that are normally closed to the public for most of the year. On Saturday, 28 November, from 9 a.m. to 5 p.m., visitors will enjoy free access to the festively decorated state rooms where the President of the Republic receives foreign dignitaries and hosts key political meetings. Visitors will have the chance to tour, among other highlights, Plečnik’s Column Hall, the Rothmayer Hall, the Spanish Hall, the Rudolf Gallery, and the Mirror Salon. The special day will also include free admission to Prague Castle’s visitor attractions, as well as to the current exhibitions Eva Eisler: Circle of Silence and Design for Václav Havel. The South Gardens will also be exceptionally opened, offering beautiful views of Prague’s historic city centre.\r\n\r\n"
-   },
-   "url": {
-    "cs": "https://prague.eu/cs/akce/prazsky-hrad-den-otevrenych-dveri-3/",
-    "en": "https://prague.eu/en/akce/prague-castle-open-house-2/"
-   },
-   "image": "https://cdn.praguecitytourism.city/2025/10/29123338/sph_connorjandourekstudio_web-1200-20261027-104009.jpg",
-   "dates": [
-    {
-     "end": "2026-11-28T17:00",
-     "start": "2026-11-28T09:00"
-    }
-   ],
-   "venue": "Pražský hrad",
-   "area": "Hradčany",
-   "lat": 50.09040320882067,
-   "lng": 14.399041309123248,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "artmap:54832",
-   "source": "artmap",
-   "name": {
-    "cs": "Urbánní ekonomie"
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/urbanni-ekonomie-2"
+    "cs": "https://www.crossclub.cz/cs/program/8732-beneficni-after-na-gazu/"
    },
    "dates": [
     {
-     "start": "2026-11-28T18:00",
-     "end": "2026-11-28T20:00"
+     "start": "2026-11-29T18:00",
+     "end": "2026-11-29T18:00"
     }
    ],
-   "venue": "CAMP",
-   "area": "Praha 8",
-   "lat": 50.0729059,
-   "lng": 14.4179984,
-   "cat": "talk",
-   "free": "likely",
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "punctum:poisonous-frequencies-dj-kalervo-dj-tob@punctum.cz",
-   "source": "punctum",
-   "name": {
-    "en": "POISONOUS FREQUENCIES // DJ Kalervo Salsa& DJ Tob"
-   },
-   "summary": {
-    "en": "(english below)Poisonous Frequencies je improvizující power trio, v němž Federsel, Didi Kern a Petr Vrba s živelnou energií propojují rock, noise a volnou improvizaci. Petr Vrba kombinuje zvuk elektrifikované trumpety s elektronikou, Tomáš Procházka neustále tříbí svůj syrový kytarový projev a Didi Kern buší do bicích. Aktuálně vydávají své druhé LP Vienna/Alfred u vídeňské značky A-LO…"
-   },
-   "url": {
-    "en": "https://punctum.cz/event/poisonous-frequencies-dj-kalervo-dj-tob"
-   },
-   "dates": [
-    {
-     "start": "2026-11-28T19:30",
-     "end": "2026-11-28T22:00"
-    }
-   ],
-   "venue": "Punctum",
-   "area": "Žižkov",
+   "venue": "Cross Club",
+   "area": "Holešovice",
    "lat": null,
    "lng": null,
-   "cat": "music",
-   "free": true
+   "cat": "club",
+   "free": "donation"
   },
   {
    "id": "crossclub:8715-sundej-se-sunday",
@@ -776,6 +603,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8733-poezie-vole-19-00-techno-afterparty",
+   "source": "crossclub",
+   "name": {
+    "cs": "Poezie Vole! 19:00 & Techno Afterparty"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8733-poezie-vole-19-00-techno-afterparty/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-01T20:00",
+     "end": "2026-12-01T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "goout:9574870",
    "source": "goout",
    "name": {
@@ -1100,6 +950,29 @@
    "lng": 14.4449917,
    "cat": "talk",
    "free": "likely"
+  },
+  {
+   "id": "crossclub:8734-psytrance-biocross",
+   "source": "crossclub",
+   "name": {
+    "cs": "Psytrance Biocross"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8734-psytrance-biocross/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-02T20:00",
+     "end": "2026-12-02T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
   },
   {
    "id": "goout:9574314",
@@ -1481,6 +1354,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8735-dnb-night",
+   "source": "crossclub",
+   "name": {
+    "cs": "Dnb Night"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8735-dnb-night/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-03T20:00",
+     "end": "2026-12-03T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "goout:9574863",
    "source": "goout",
    "name": {
@@ -1737,6 +1633,41 @@
    "free": true
   },
   {
+   "id": "prague.eu:farmarske-trhy-na-kulataku",
+   "source": "prague.eu",
+   "name": {
+    "cs": "Farmářské trhy na Kulaťáku"
+   },
+   "summary": {
+    "cs": "Farmářský trh Kulaťák patří k největším pravidelným trhům v Praze a dlouhodobě nabízí kvalitní produkty od českých farmářů a výrobců. Od začátku března vždy v sobotu proměňuje Vítězné náměstí v příjemné místo plné sezónních chutí a sousedské atmosféry. Každý týden zde pořídíte čerstvé ovoce a zeleninu, pečivo, maso, ryby, sýry, květiny i další produkty s jasným původem, doplněné o pestrý street food a vybrané zahraniční delikatesy.   "
+   },
+   "url": {
+    "cs": "https://prague.eu/cs/akce/farmarske-trhy-na-kulataku/",
+    "en": "https://prague.eu/en/akce/farmers-markets-at-kulatak-vitezne-namesti/"
+   },
+   "image": "https://cdn.praguecitytourism.city/2024/12/15122142/481086264_1041559144679445_6937361057754772119_n.jpg",
+   "dates": [
+    {
+     "end": "2026-12-05T14:00",
+     "start": "2026-12-05T08:00"
+    },
+    {
+     "end": "2026-12-12T14:00",
+     "start": "2026-12-12T08:00"
+    },
+    {
+     "end": "2026-12-19T14:00",
+     "start": "2026-12-19T08:00"
+    }
+   ],
+   "venue": "Farmářské trhy na Kulaťáku",
+   "area": "Dejvice",
+   "lat": 50.10155087680153,
+   "lng": 14.393436381861893,
+   "cat": "city",
+   "free": true
+  },
+  {
    "id": "punctum:pat-grimm-lyrarkestra-uk-cz-patrik-rynkiewicz-jano-doe-attila-mark-koros-pl-cz-hu@punctum.cz",
    "source": "punctum",
    "name": {
@@ -1834,6 +1765,29 @@
    "lat": 50.0912,
    "lng": 14.4385,
    "cat": "talk",
+   "free": true
+  },
+  {
+   "id": "crossclub:8737-sundej-se-sunday",
+   "source": "crossclub",
+   "name": {
+    "cs": "Sundej Se Sunday"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8737-sundej-se-sunday/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-06T22:00",
+     "end": "2026-12-06T22:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
    "free": true
   },
   {
@@ -1959,6 +1913,29 @@
    "lat": 50.0882,
    "lng": 14.4021,
    "cat": "music",
+   "free": true
+  },
+  {
+   "id": "crossclub:8742-los-tekkenos",
+   "source": "crossclub",
+   "name": {
+    "cs": "Los Tekkenos"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8742-los-tekkenos/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-07T20:00",
+     "end": "2026-12-07T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
    "free": true
   },
   {
@@ -2218,6 +2195,29 @@
    "lat": 50.0829,
    "lng": 14.4228,
    "cat": "stage",
+   "free": true
+  },
+  {
+   "id": "crossclub:8743-unity-rage-techno",
+   "source": "crossclub",
+   "name": {
+    "cs": "Unity Rage Techno"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8743-unity-rage-techno/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-08T20:00",
+     "end": "2026-12-08T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
    "free": true
   },
   {
@@ -2596,6 +2596,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8744-young-rock-night-techno-after",
+   "source": "crossclub",
+   "name": {
+    "cs": "Young Rock Night & Techno After"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8744-young-rock-night-techno-after/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-09T19:30",
+     "end": "2026-12-09T19:30"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "goout:9574865",
    "source": "goout",
    "name": {
@@ -2924,6 +2947,29 @@
    "lat": null,
    "lng": null,
    "cat": "music",
+   "free": true
+  },
+  {
+   "id": "crossclub:8745-dnb-night",
+   "source": "crossclub",
+   "name": {
+    "cs": "Dnb Night"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8745-dnb-night/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-10T20:00",
+     "end": "2026-12-10T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
    "free": true
   },
   {
@@ -4315,29 +4361,6 @@
    "lng": null,
    "cat": "music",
    "free": "donation"
-  },
-  {
-   "id": "crossclub:8731-los-tekkenos",
-   "source": "crossclub",
-   "name": {
-    "cs": "Los Tekkenos"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8731-los-tekkenos/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-28T20:00",
-     "end": "2026-12-28T20:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
-   "free": true
   },
   {
    "id": "prague.eu:trikralovy-pruvod",
