@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:51+01:00",
+ "generated": "2026-11-30T14:28+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -125,77 +125,6 @@
    "free": true
   },
   {
-   "id": "artmap:54689",
-   "source": "artmap",
-   "name": {
-    "cs": "Skryté Hodkovičky"
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/skryte-hodkovicky"
-   },
-   "dates": [
-    {
-     "start": "2026-11-22T10:00",
-     "end": "2026-11-29T12:00"
-    }
-   ],
-   "venue": "Open House Praha",
-   "area": "Praha 4",
-   "lat": 50.0197727,
-   "lng": 14.4265439,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "crossclub:8732-beneficni-after-na-gazu",
-   "source": "crossclub",
-   "name": {
-    "cs": "Benefiční After Na Gazu"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8732-beneficni-after-na-gazu/"
-   },
-   "dates": [
-    {
-     "start": "2026-11-29T18:00",
-     "end": "2026-11-29T18:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
-   "free": "donation"
-  },
-  {
-   "id": "crossclub:8715-sundej-se-sunday",
-   "source": "crossclub",
-   "name": {
-    "cs": "Sundej Se Sunday"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8715-sundej-se-sunday/"
-   },
-   "dates": [
-    {
-     "start": "2026-11-29T22:00",
-     "end": "2026-11-29T22:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
-   "free": true
-  },
-  {
    "id": "goout:9574311",
    "source": "goout",
    "name": {
@@ -246,6 +175,52 @@
    "free": "likely"
   },
   {
+   "id": "artmap:54951",
+   "source": "artmap",
+   "name": {
+    "cs": "Pavel Kocych: Cabo Verde"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/pavel-kocych-cabo-verde"
+   },
+   "dates": [
+    {
+     "start": "2026-11-30T18:00",
+     "end": "2026-11-30T18:00"
+    }
+   ],
+   "venue": "Studio Bubec",
+   "area": "Praha 5 – Řeporyje",
+   "lat": 50.029745,
+   "lng": 14.312984,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "artmap:54977",
+   "source": "artmap",
+   "name": {
+    "cs": "Beseda na počest Věry Jirousové"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/beseda-na-pocest-very-jirousove"
+   },
+   "dates": [
+    {
+     "start": "2026-11-30T18:00",
+     "end": "2026-11-30T18:00"
+    }
+   ],
+   "venue": "Centrum pro současné umění Praha",
+   "area": "Praha 7",
+   "lat": 50.098384,
+   "lng": 14.432671,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "punctum:yoga-s-ivetou-nykodymovou-47@punctum.cz",
    "source": "punctum",
    "name": {
@@ -291,6 +266,29 @@
    "lat": 50.078979,
    "lng": 14.4449917,
    "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "petrohradska:bcd62b59-562f-46f7-9bc4-b73c10b508e8",
+   "source": "petrohradska",
+   "name": {
+    "cs": "test"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/bcd62b59-562f-46f7-9bc4-b73c10b508e8"
+   },
+   "dates": [
+    {
+     "start": "2026-11-30T19:00",
+     "end": "2026-11-30T23:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Dvůr",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "city",
    "free": "likely"
   },
   {
@@ -528,6 +526,31 @@
    "also": [
     "rudolfinum"
    ]
+  },
+  {
+   "id": "artmap:54943",
+   "source": "artmap",
+   "name": {
+    "cs": "Guest Lectures: Rodrigo Hernández [english]"
+   },
+   "summary": {
+    "cs": "English Friendly"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/guest-lectures-rodrigo-hernandez-english"
+   },
+   "dates": [
+    {
+     "start": "2026-12-01T18:00",
+     "end": "2026-12-01T18:00"
+    }
+   ],
+   "venue": "Akademie výtvarných umění v Praze",
+   "area": "Praha 7",
+   "lat": 50.102713,
+   "lng": 14.424007,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "goout:9590071",
@@ -802,6 +825,31 @@
    "lng": 14.4235,
    "cat": "kids",
    "free": true
+  },
+  {
+   "id": "artmap:54961",
+   "source": "artmap",
+   "name": {
+    "cs": "Klára Hartlová – Příslib návratu"
+   },
+   "summary": {
+    "cs": "Malba, Současné umění"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/klara-hartlova-prislib-navratu-2-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-02T16:00",
+     "end": "2026-12-02T16:00"
+    }
+   ],
+   "venue": "HIDDEN gallery",
+   "area": "Praha 3 – Žižkov",
+   "lat": 50.0824797,
+   "lng": 14.4461793,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "goout:9616915",
@@ -1175,6 +1223,31 @@
    "free": true
   },
   {
+   "id": "artmap:54974",
+   "source": "artmap",
+   "name": {
+    "cs": "David Pešta – Stopy času"
+   },
+   "summary": {
+    "cs": "Socha a objekt, Architektura a urbanismus"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/david-pesta-stopy-casu"
+   },
+   "dates": [
+    {
+     "start": "2026-12-03T17:00",
+     "end": "2026-12-03T17:00"
+    }
+   ],
+   "venue": "Galerie ProLuka",
+   "area": "Praha 10",
+   "lat": 50.0734965,
+   "lng": 14.4482683,
+   "cat": "opening",
+   "free": true
+  },
+  {
    "id": "artmap:54574",
    "source": "artmap",
    "name": {
@@ -1223,6 +1296,56 @@
    "lng": 14.4411461,
    "cat": "opening",
    "free": true
+  },
+  {
+   "id": "artmap:54937",
+   "source": "artmap",
+   "name": {
+    "cs": "Petr Gruber – Velké okno"
+   },
+   "summary": {
+    "cs": "Malba"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/petr-gruber-velke-okno-3-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-03T18:00",
+     "end": "2026-12-03T20:00"
+    }
+   ],
+   "venue": "IN GALLERY",
+   "area": "Praha 4",
+   "lat": 50.0589805,
+   "lng": 14.4284229,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "artmap:54947",
+   "source": "artmap",
+   "name": {
+    "cs": "Dominika Jackuliaková – Travelogy"
+   },
+   "summary": {
+    "cs": "Fotografie"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/dominika-jackuliakova-travelogy-3-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-03T18:00",
+     "end": "2026-12-03T18:00"
+    }
+   ],
+   "venue": "Galerie Fotografic",
+   "area": "Praha 1",
+   "lat": 50.0844373,
+   "lng": 14.414923,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "artmap:54860",
@@ -1555,6 +1678,56 @@
    "lat": 50.0891,
    "lng": 14.3969,
    "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "artmap:54963",
+   "source": "artmap",
+   "name": {
+    "cs": "Jana Klenorová – What Remains"
+   },
+   "summary": {
+    "cs": "Malba, Socha a objekt, Současné umění"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/jana-klenorova-what-remains-4-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-04T18:00",
+     "end": "2026-12-04T18:00"
+    }
+   ],
+   "venue": "HIDDEN gallery",
+   "area": "Prague 7",
+   "lat": 50.1041395,
+   "lng": 14.4316451,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "goout:9630063",
+   "source": "goout",
+   "name": {
+    "cs": "Jsi na tahu"
+   },
+   "summary": {
+    "cs": "*Rádi hrajete deskové nebo karetní hry? Nebo je nemáte kde a s kým hrát? Přijďte na společné hraní do prostor Vodárenské věže Letná.* Akce *Jsi na tahu* je určena dospělým hráčům deskových a karetních her. Dorazit lze samostatně i ve skupině a zahrát si společně jednu hru nebo se rozdělit do více skupin. Ani jednotlivci se nemusí obávat, že nebudou mít s kým hrát – na místě bude vždy někdo z…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/jsi-na-tahu/sznciqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-04T18:00",
+     "end": "2026-12-04T23:59"
+    }
+   ],
+   "venue": "Vodárenská věž Letná",
+   "area": "Praha 7 – Letná",
+   "lat": 50.1002,
+   "lng": 14.4199,
+   "cat": "city",
    "free": true
   },
   {
@@ -2170,6 +2343,31 @@
    "lat": 50.1012,
    "lng": 14.4328,
    "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9630098",
+   "source": "goout",
+   "name": {
+    "cs": "Sraz knihomolů: Alena Kula"
+   },
+   "summary": {
+    "cs": "Autorské čtení spojené s debatou a komentovanou prohlídkou *kulaté výstavy.* Básně pocházejí z pocitů náročných okamžiků, nebo naopak z banálních každodenních činností. Ale prostě nutnost hrát si se slovy, ty zaznamenat a následně vytvořit delší text, který již v hlavě nemá místo, vede k psaní."
+   },
+   "url": {
+    "cs": "https://goout.net/cs/sraz-knihomolu-alena-kula/szxdiqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-08T18:00",
+     "end": "2026-12-08T23:59"
+    }
+   ],
+   "venue": "Vodárenská věž Letná",
+   "area": "Praha 7 – Letná",
+   "lat": 50.1002,
+   "lng": 14.4199,
+   "cat": "city",
    "free": true
   },
   {
@@ -3207,6 +3405,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8747-anarchisticky-vecirek-knihy",
+   "source": "crossclub",
+   "name": {
+    "cs": "Anarchistický Večírek Knihy"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8747-anarchisticky-vecirek-knihy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-12T14:00",
+     "end": "2026-12-12T14:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "goout:9605088",
    "source": "goout",
    "name": {
@@ -3229,6 +3450,29 @@
    "lat": 50.0832,
    "lng": 14.4177,
    "cat": "city",
+   "free": true
+  },
+  {
+   "id": "crossclub:8738-sundej-se-sunday",
+   "source": "crossclub",
+   "name": {
+    "cs": "Sundej Se Sunday"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8738-sundej-se-sunday/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-13T22:00",
+     "end": "2026-12-13T22:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
    "free": true
   },
   {
@@ -4001,6 +4245,31 @@
    "free": "likely"
   },
   {
+   "id": "goout:9629923",
+   "source": "goout",
+   "name": {
+    "cs": "Orbis Pictus"
+   },
+   "summary": {
+    "cs": "Dvacet let společné tvorby, stovky kreseb a dva umělci, kteří spolu dokážou komunikovat obrazem lépe než slovy. Nová kniha ORBIS PICTUS mapuje tvorbu Davida Böhma a Jiřího Franty, včetně jejich příspěvku do výstavy Stavba povolena, která před rekonstrukcí CAMPu proměnila Pragerovy kostky zásahy patnácti umělců a umělkyň. Publikaci doplňují texty jedenácti osobností z různých oborů, mezi nimiž…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/orbis-pictus/szxvhqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-17T18:00",
+     "end": "2026-12-17T20:00"
+    }
+   ],
+   "venue": "CAMP – Centrum architektury a městského plánování",
+   "area": "Praha 8 – Karlín",
+   "lat": 50.0929,
+   "lng": 14.4435,
+   "cat": "art",
+   "free": true
+  },
+  {
    "id": "goout:9622356",
    "source": "goout",
    "name": {
@@ -4335,6 +4604,56 @@
    "lat": 50.08414963409315,
    "lng": 14.418556430024706,
    "cat": "music",
+   "free": true
+  },
+  {
+   "id": "goout:9612631",
+   "source": "goout",
+   "name": {
+    "cs": "Rodinná dílna: Vánoční edice"
+   },
+   "summary": {
+    "cs": "Přemýšlíte, čím originálním obdarovat své blízké, nebo si chcete jen užít společný tvořivý čas? Přijďte na naši rodinnou dílnu pro děti a rodiče, kde společně vyrobíme drobné dárky inspirované architekturou. Pod vedením lektorky si můžete vytvořit stylová archi-přáníčka s využitím geometrických tvarů a koláží, svážete si vlastní sešit na tajné plány, nápady a skici nebo si vyrobíte designové…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/rodinna-dilna-vanocni-edice/szgffpy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-20T10:00",
+     "end": "2026-12-20T12:00"
+    }
+   ],
+   "venue": "CAMP – Centrum architektury a městského plánování",
+   "area": "Praha 8 – Karlín",
+   "lat": 50.0929,
+   "lng": 14.4435,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9590677",
+   "source": "goout",
+   "name": {
+    "cs": "Vánoční Malou Stranou"
+   },
+   "summary": {
+    "cs": "**Komentovaná vycházka Malou Stranou a ostrovem Kampa.** Trasa této vánočně laděné vycházky zavede do romantických zákoutí v okolí ostrova Kampa. Její účastníci uvidí nejužší uličku ve městě a dozvědí se mimo jiné, kde bydlela první láska známého spisovatele, kam se chodili pánové bavit, kde pobýval slavný skladatel či jak dopadli čerti, kteří se chtěli zabydlet v jednom ze zdejších mlýnů.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/vanocni-malou-stranou/szccuny/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-20T14:00",
+     "end": "2026-12-20T23:59"
+    }
+   ],
+   "venue": "Tramvajová zastávka Malostranská",
+   "area": "Praha 1 – Malá Strana",
+   "lat": 50.0906,
+   "lng": 14.4101,
+   "cat": "city",
    "free": true
   },
   {
