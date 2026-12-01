@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:28+01:00",
+ "generated": "2026-12-01T21:55+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -122,221 +122,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9574311",
-   "source": "goout",
-   "name": {
-    "cs": "Louskáček"
-   },
-   "summary": {
-    "cs": "Divadlo U Hasičů uvede divadelní představení pro děti s názvem *Louskáček*."
-   },
-   "url": {
-    "cs": "https://goout.net/cs/louskacek/szlwsmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-11-30T09:30",
-     "end": "2026-11-30T23:59"
-    }
-   ],
-   "venue": "Divadlo U Hasičů",
-   "area": "Praha 2 – Vinohrady",
-   "lat": 50.0766,
-   "lng": 14.4384,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "artmap:54698",
-   "source": "artmap",
-   "name": {
-    "cs": "Sídliště I."
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/sidliste-i"
-   },
-   "dates": [
-    {
-     "start": "2026-11-30T16:30",
-     "end": "2026-11-30T18:00"
-    }
-   ],
-   "venue": "Open House Praha",
-   "area": "Praha 8",
-   "lat": 50.0985374,
-   "lng": 14.4686473,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54951",
-   "source": "artmap",
-   "name": {
-    "cs": "Pavel Kocych: Cabo Verde"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/pavel-kocych-cabo-verde"
-   },
-   "dates": [
-    {
-     "start": "2026-11-30T18:00",
-     "end": "2026-11-30T18:00"
-    }
-   ],
-   "venue": "Studio Bubec",
-   "area": "Praha 5 – Řeporyje",
-   "lat": 50.029745,
-   "lng": 14.312984,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54977",
-   "source": "artmap",
-   "name": {
-    "cs": "Beseda na počest Věry Jirousové"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/beseda-na-pocest-very-jirousove"
-   },
-   "dates": [
-    {
-     "start": "2026-11-30T18:00",
-     "end": "2026-11-30T18:00"
-    }
-   ],
-   "venue": "Centrum pro současné umění Praha",
-   "area": "Praha 7",
-   "lat": 50.098384,
-   "lng": 14.432671,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "punctum:yoga-s-ivetou-nykodymovou-47@punctum.cz",
-   "source": "punctum",
-   "name": {
-    "en": "Yoga s Ivetou Nykodýmovou"
-   },
-   "summary": {
-    "en": "V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00.Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně.Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího života. Během svého 11 letého pobytu v…"
-   },
-   "url": {
-    "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-47"
-   },
-   "dates": [
-    {
-     "start": "2026-11-30T18:30",
-     "end": "2026-11-30T20:00"
-    }
-   ],
-   "venue": "Punctum",
-   "area": "Žižkov",
-   "lat": null,
-   "lng": null,
-   "cat": "music",
-   "free": true
-  },
-  {
-   "id": "artmap:54446",
-   "source": "artmap",
-   "name": {
-    "cs": "Psychedelika a absolutní idealismus"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/psychedelika-a-absolutni-idealismus"
-   },
-   "dates": [
-    {
-     "start": "2026-11-30T19:00",
-     "end": "2026-11-30T22:00"
-    }
-   ],
-   "venue": "Laichterův dům",
-   "area": "Praha 2",
-   "lat": 50.078979,
-   "lng": 14.4449917,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "petrohradska:bcd62b59-562f-46f7-9bc4-b73c10b508e8",
-   "source": "petrohradska",
-   "name": {
-    "cs": "test"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/bcd62b59-562f-46f7-9bc4-b73c10b508e8"
-   },
-   "dates": [
-    {
-     "start": "2026-11-30T19:00",
-     "end": "2026-11-30T23:00"
-    }
-   ],
-   "venue": "Petrohradská kolektiv — Dvůr",
-   "area": "Vršovice",
-   "lat": null,
-   "lng": null,
-   "cat": "city",
-   "free": "likely"
-  },
-  {
-   "id": "goout:9591739",
-   "source": "goout",
-   "name": {
-    "cs": "Raději zešílet v divočině"
-   },
-   "summary": {
-    "cs": "Pronikněte do magického světa šumavských samotářů. HYB4 Film ve spolupráci s KineDok uvádí nezapomenutelný dokument Raději zešílet v divočině. Film režiséra Mira Rema volně rozvíjí motiv stejnojmenné knihy Aleše Palána a Jana Šíbíka o dvojčatech Františku a Ondřeji Klišíkových – věčných dětech žijících v silném propojení se svými domácími zvířaty. Společně sdílejí každý den, každou rutinu,…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/radeji-zesilet-v-divocine/szotvny/"
-   },
-   "dates": [
-    {
-     "start": "2026-11-30T19:00",
-     "end": "2026-11-30T22:00"
-    }
-   ],
-   "venue": "Kampus Hybernská",
-   "area": "Praha 1 – Nové Město",
-   "lat": 50.0871,
-   "lng": 14.4299,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "crossclub:8726-los-tekkenos",
-   "source": "crossclub",
-   "name": {
-    "cs": "Los Tekkenos"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8726-los-tekkenos/"
-   },
-   "dates": [
-    {
-     "start": "2026-11-30T20:00",
-     "end": "2026-11-30T20:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -505,9 +290,7 @@
    "name": {
     "cs": "Migrace etnografického předmětu: Mezi Galerií Rudolfinum a Náprstkovým muzeem"
    },
-   "summary": {
-    "cs": "V úterý 1. prosince v 17:00 vás zveme do Náprstkova muzea v Praze na komentovanou procházku Migrace etnografického předmětu: Mezi Galerií Rudolfinum a Náprstkovým muzeem s historičkou umění a kurátorkou Annou Remešovou , která je d oprovodným programem k výstavě Crested/mâcistan: Tanya Lukin Linklater and Duane Linklater . Procházka z volného cyklu CRASH proběhne v českém jazyce. Vstup je volný.…"
-   },
+   "summary": {},
    "url": {
     "cs": "https://www.artmap.cz/eventy/migrace-etnografickeho-predmetu-mezi-galerii-rudolfinum-a-naprstkovym-muzeem"
    },
@@ -522,10 +305,7 @@
    "lat": 50.0840427,
    "lng": 14.4166155,
    "cat": "talk",
-   "free": "likely",
-   "also": [
-    "rudolfinum"
-   ]
+   "free": "likely"
   },
   {
    "id": "artmap:54943",
@@ -1223,7 +1003,7 @@
    "free": true
   },
   {
-   "id": "artmap:54974",
+   "id": "artmap:54980",
    "source": "artmap",
    "name": {
     "cs": "David Pešta – Stopy času"
@@ -1232,7 +1012,7 @@
     "cs": "Socha a objekt, Architektura a urbanismus"
    },
    "url": {
-    "cs": "https://www.artmap.cz/eventy/david-pesta-stopy-casu"
+    "cs": "https://www.artmap.cz/eventy/david-pesta-stopy-casu-2026-12-03-1700"
    },
    "dates": [
     {
@@ -1699,7 +1479,7 @@
     }
    ],
    "venue": "HIDDEN gallery",
-   "area": "Prague 7",
+   "area": "Praha 7",
    "lat": 50.1041395,
    "lng": 14.4316451,
    "cat": "talk",
@@ -2343,6 +2123,31 @@
    "lat": 50.1012,
    "lng": 14.4328,
    "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "rudolfinum:23250",
+   "source": "rudolfinum",
+   "name": {
+    "cs": "Migrace etnografického předmětu | Komentovaná procházka | CRASH"
+   },
+   "summary": {
+    "cs": "Vážení návštěvníci, komentovaná procházka s Annou Remešovou je z důvodu nemoci přesunuta na nový termín 8. prosince v 17:00. Omlouváme se a děkujeme za pochopení. Těšíme se na viděnou v Náprstkově muzeu! V úterý 8. prosince v 17:00 vás zveme do Náprstkova muzea v Praze na komentovanou procházku Migrace etnografického předmětu: Mezi Galerií Rudolfinum a Náprstkovým muzeem s historičkou umění a…"
+   },
+   "url": {
+    "cs": "https://www.galerierudolfinum.cz/cs/event/migrace-etnografickeho-predmetu-crash-8-12-2026/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-08T17:00",
+     "end": "2026-12-08T18:30"
+    }
+   ],
+   "venue": "Galerie Rudolfinum",
+   "area": "Staré Město",
+   "lat": null,
+   "lng": null,
+   "cat": "art",
    "free": true
   },
   {
@@ -3098,6 +2903,54 @@
    "free": "likely"
   },
   {
+   "id": "petrohradska:0fb95efb-fa9d-4bce-ba8f-2c4190ef00ab",
+   "source": "petrohradska",
+   "name": {
+    "cs": "Quest! Very Soft Opening #2 Arash Ghasemi + Orinoko & Exhausted Modern"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/0fb95efb-fa9d-4bce-ba8f-2c4190ef00ab"
+   },
+   "dates": [
+    {
+     "start": "2026-12-10T19:00",
+     "end": "2026-12-10T23:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Klubový sál 18B",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "opening",
+   "free": "likely"
+  },
+  {
+   "id": "goout:9630309",
+   "source": "goout",
+   "name": {
+    "cs": "Křest knihy Molochov – Metamorfózy místa"
+   },
+   "summary": {
+    "cs": "Čtrnáct samostatných nájemních domů, jediná monumentální fasáda. Molochov svou jednotnou tváří proměňuje severní okraj Letenské pláně ve výrazné urbanistické gesto. Na rozdíl od sociálně orientovaných ambicí meziválečné avantgardy však nebyl určen širokým vrstvám obyvatel, ale především těm privilegovaným. Jeho jedinečnost spočívá v napětí mezi funkcionalistickou architekturou a tradicí velkých…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/krest-knihy-molochov-metamorfozy-mista/szjmiqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-10T19:00",
+     "end": "2026-12-10T23:59"
+    }
+   ],
+   "venue": "Vodárenská věž Letná",
+   "area": "Praha 7 – Letná",
+   "lat": 50.1002,
+   "lng": 14.4199,
+   "cat": "talk",
+   "free": true
+  },
+  {
    "id": "artmap:54841",
    "source": "artmap",
    "name": {
@@ -3405,6 +3258,31 @@
    "free": true
   },
   {
+   "id": "goout:9630316",
+   "source": "goout",
+   "name": {
+    "cs": "Jízdy zvláštním vlakem Masarykovo nádraží – Bubny a zpět"
+   },
+   "summary": {
+    "cs": "Se začátkem nového jízdního řádu, tedy od 13. prosince, se na Masarykově nádraží otevřou první dokončená nástupiště. Ještě než k nim začnou jezdit pravidelné spoje, máte možnost vyzkoušet si je jako cestující zvláštního vlaku, který vás zaveze na nejmodernější nádraží v metropoli – do stanice Praha-Bubny. Projeďte se po zrekonstruovaném Negrelliho viaduktu a vychutnejte si jedinečné panorama…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/jizdy-zvlastnim-vlakem-masarykovo-nadrazi-bubny-a-zpet/szqmiqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-12T00:00",
+     "end": "2026-12-12T23:59"
+    }
+   ],
+   "venue": "Masarykovo nádraží",
+   "area": "Praha",
+   "lat": 50.0875,
+   "lng": 14.4327,
+   "cat": "city",
+   "free": true
+  },
+  {
    "id": "crossclub:8747-anarchisticky-vecirek-knihy",
    "source": "crossclub",
    "name": {
@@ -3466,6 +3344,54 @@
     {
      "start": "2026-12-13T22:00",
      "end": "2026-12-13T22:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
+   "id": "goout:9630120",
+   "source": "goout",
+   "name": {
+    "cs": "ECP Christmas Concert"
+   },
+   "summary": {
+    "cs": "We extend a warm invitation to the Annual Christmas Concert of the English College in Prague. Join us for an evening of festive music and seasonal cheer in the stunning Baroque refectory of the Dominican monastery in the heart of Prague's Old Town. Tickets are free, and we will serve hot drinks and cookies. The Student Council will also make a collection for charity. - **director:** Mr Jacob Loof"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/ecp-christmas-concert/szueiqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-14T18:00",
+     "end": "2026-12-14T23:59"
+    }
+   ],
+   "venue": "Barokní refektář",
+   "area": "Praha 1",
+   "lat": 50.0855,
+   "lng": 14.4191,
+   "cat": "music",
+   "free": true
+  },
+  {
+   "id": "crossclub:8748-los-tekkenos",
+   "source": "crossclub",
+   "name": {
+    "cs": "Los Tekkenos"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8748-los-tekkenos/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-14T20:00",
+     "end": "2026-12-14T20:00"
     }
    ],
    "venue": "Cross Club",
@@ -3705,6 +3631,31 @@
    "lng": 14.427751,
    "cat": "talk",
    "free": "likely"
+  },
+  {
+   "id": "goout:9630353",
+   "source": "goout",
+   "name": {
+    "cs": "Vernisáž výstavy Igor Rajič: Vážky na provázku"
+   },
+   "summary": {
+    "cs": "Metaforou celé výstavy je *„vážka na provázku“.* Symbolizuje totiž křehkost, jakousi touhu po svobodě a lehkosti bytí, která je však neustále korigována, spoutávána a vedena neviditelnou rukou osudu či společenských konvencí. Když jsme totiž byli děti, vázali jsme velké vážky nití za prst a běhali s nimi celý den, nebo než umřeli. V kontextu výstavy ale tato linka propojuje zdánlivě nesourodé…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/vernisaz-vystavy-igor-rajic-vazky-na-provazku/szdoiqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-15T18:00",
+     "end": "2026-12-15T23:59"
+    }
+   ],
+   "venue": "Vodárenská věž Letná",
+   "area": "Praha 7 – Letná",
+   "lat": 50.1002,
+   "lng": 14.4199,
+   "cat": "opening",
+   "free": true
   },
   {
    "id": "goout:9612619",
@@ -4270,6 +4221,31 @@
    "free": true
   },
   {
+   "id": "goout:9630317",
+   "source": "goout",
+   "name": {
+    "cs": "Slamatéři: Season one"
+   },
+   "summary": {
+    "cs": "Soutěž a představení v jednom aneb Slamatéři bojují o přízeň publika. ČTVRTÁ EPIZODA SLAMATÉRŮ! *Přijďte si užít soutěžně-umělecký večer plný slam poetry a rozhodnout o tom, kdo jako třetí postoupí do finální bitvy vítězů!*"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/slamateri-season-one/szrmiqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-17T19:00",
+     "end": "2026-12-17T23:59"
+    }
+   ],
+   "venue": "Vodárenská věž Letná",
+   "area": "Praha 7 – Letná",
+   "lat": 50.1002,
+   "lng": 14.4199,
+   "cat": "city",
+   "free": true
+  },
+  {
    "id": "goout:9622356",
    "source": "goout",
    "name": {
@@ -4526,31 +4502,6 @@
    "free": true
   },
   {
-   "id": "goout:9590678",
-   "source": "goout",
-   "name": {
-    "cs": "Příběhy staroměstských domů"
-   },
-   "summary": {
-    "cs": "Komentovaná vycházka Starým Městem. Její účastníci se projdou spolu s průvodcem uličkami v okolí Uhelného trhu a Staroměstského náměstí a odhalí příběhy, které se skrývají za fasádami zdejších domů. Dozvědí, jak dopadla vážná známost slavného cestovatele, kde stávala oblíbená Mozartova vinárna a jakým sportem se v minulosti bavili Pražané. Uvidí také dům, kde se za okupace ukrýval jeden z…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/pribehy-staromestskych-domu/szdcuny/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-18T17:00",
-     "end": "2026-12-18T23:59"
-    }
-   ],
-   "venue": "Uhelný trh",
-   "area": "Praha 1",
-   "lat": 50.084,
-   "lng": 14.4205,
-   "cat": "city",
-   "free": true
-  },
-  {
    "id": "artmap:54699",
    "source": "artmap",
    "name": {
@@ -4707,6 +4658,31 @@
    "lng": null,
    "cat": "city",
    "free": true
+  },
+  {
+   "id": "punctum:anti-cerny-proud-visceral-bliss-voiuptas@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "ANTI! + Černý proud + Sunblight + Visceral Bliss + Voluptas"
+   },
+   "summary": {
+    "en": "ANTI! (tribal zen noise)obnovení projektu po 32 letechČERNÝ PROUD (power silence)koncertní premiéraSUNBLIGHT (black metal)koncertní premiérahttps://www.facebook.com/sunblightbandVISCERAL BLISS (darksynth/black)koncertní premiéraVOLUPTAS (experimental black metal)oslava 20 let s bývalými členyhttps://voluptas.bandcamp.com/https://www.facebook.com/VoIuptasPo pěti úspěšných ročnících pokračujeme v…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/anti-cerny-proud-visceral-bliss-voiuptas"
+   },
+   "dates": [
+    {
+     "start": "2027-01-09T17:00",
+     "end": "2027-01-09T22:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
+   "free": "donation"
   },
   {
    "id": "prague.eu:tyden-mozku",
