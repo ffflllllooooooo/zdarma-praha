@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T03:05+01:00",
+ "generated": "2026-12-04T05:09+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -122,483 +122,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9574314",
-   "source": "goout",
-   "name": {
-    "cs": "Když je v pekle neděle"
-   },
-   "summary": {
-    "cs": "Pohádka o dvou malých čertech, kteří zlobí stejně jako malé děti a taky pořád koukají na televizi, ale klidně ji vymění za pěknou pohádku. Jedna z nejoblíbenějších litvínovských pohádek je na repertoáru divadla už 15 let a je pravidelně aktualizovaná podle televizního programu."
-   },
-   "url": {
-    "cs": "https://goout.net/cs/kdyz-je-v-pekle-nedele/szowsmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T09:30",
-     "end": "2026-12-03T23:59"
-    }
-   ],
-   "venue": "Divadlo U Hasičů",
-   "area": "Praha 2 – Vinohrady",
-   "lat": 50.0766,
-   "lng": 14.4384,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9574815",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Architektura a dějiny Anežského kláštera"
-   },
-   "summary": {
-    "cs": "Zajímáte se o architekturu a dějiny středověku? Přijďte na program, který je zaměřený na architektonický a historický vývoj Anežského kláštera a na jeho zakladatelku, sv. Anežku Českou. Studentům přiblížíme život této přemyslovské princezny na kulturně-historickém pozadí 13. století a vysvětlíme význam kláštera v rámci Českého království. **Cíl programu:** - Seznámit studenty s architektonickým…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-architektura-a-dejiny-anezskeho-klastera/szprtmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T10:00",
-     "end": "2026-12-03T23:59"
-    }
-   ],
-   "venue": "Anežský klášter",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.092,
-   "lng": 14.4235,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9539243",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Proč slavíme Vánoce?"
-   },
-   "summary": {
-    "cs": "Při povídání o nejkrásnějších svátcích v roce budeme hledat odpovědi na otázky, proč se Bůh rozhodl poslat na svět svého jediného Syna, jak se Panna Maria dozvěděla, že se jí narodí Ježíšek, z čeho mu sv. Josef ušil plenku a mnoho dalšího. Pokusíme se porozumět symbolům ve výtvarných dílech tak, jak jim rozuměli lidé v době středověku a porovnáme, jak se slavily Vánoce v dávných dobách, a jak je…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-proc-slavime-vanoce/szstmky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T10:00",
-     "end": "2026-12-03T23:59"
-    }
-   ],
-   "venue": "Anežský klášter",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.092,
-   "lng": 14.4235,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533475",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Na hladině i pod hladinou"
-   },
-   "summary": {
-    "cs": "Pozorovali jste už někdy vodu? Víte, jaká kouzla a triky voda umí? Vydejme se společně prozkoumat, jaká voda vlastně je a jak rozmanitě ji můžeme zachytit obrazem. V ateliéru, který se promění v laboratoř, budeme experimentovat s vodou. Budeme pozorovat a vytvářet obrazy, které vzniknou na hladině i pod hladinou. V expozici si podrobně prohlédneme, jak různorodě umělci na přelomu 19. a 20.…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-na-hladine-i-pod-hladinou/szaodky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T10:00",
-     "end": "2026-12-03T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533467",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Hmota mluví"
-   },
-   "summary": {
-    "cs": "Mluví stavby? Možná víc, než si myslíme. Architektura k nám promlouvá skrze tvar, hmotu i prostor – ovlivňuje naše smysly, emoce i to, jak vnímáme společnost a jednotlivé epochy. V tvůrčím workshopu se zaměříme na základní principy architektonické tvorby – vztah hmoty, materiálu a prostoru – a jejich vliv na to, jak architekturu prožíváme. Vyzkoušíte si tvarovat hmotu po svém, experimentovat s…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-hmota-mluvi/szrndky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T10:00",
-     "end": "2026-12-03T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533441",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Z pohádky do pohádky"
-   },
-   "summary": {
-    "cs": "Jak sv. Martin rozpůlil svůj plášť, jak sv. Jeroným ochočil lva a další poutavé příběhy, oblíbené ve starém umění. Učíme se číst obrazy a sestavujeme vlastní příběhy. Pozorujeme, vyprávíme, vymýšlíme a kreslíme. **Cíl programu:** - vést žáky k dialogu na základě vizuálního vjemu a osobních zkušenost - rozvinout schopnost vnímání detailů i celku vybraných děl - podpořit obrazotvornost žáků při…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-z-pohadky-do-pohadky/szqmdky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T10:00",
-     "end": "2026-12-03T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533430",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Co si šeptají andělé"
-   },
-   "summary": {
-    "cs": "S postavami andělů se mezi „Starými mistry“ setkáváme velmi často. O čem si povídají, jací jsou a jak vypadají? Porozumíme němé řeči jejich gest a výrazů? V ateliéru stvoříme své vlastní andělské bytosti. Program je možné rozšířit o vánoční tématiku. **Cíl programu:** - Cílem programu je nalézt andělské bytosti v jednotlivých slohových obdobích a rozpoznat jejích charakteristické znaky. -…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-co-si-septaji-andele/szfmdky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T11:00",
-     "end": "2026-12-03T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533440",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – V grafickém kabinetu"
-   },
-   "summary": {
-    "cs": "Vstupme do grafické dílny plné křehkých kreseb či grafik starých mistrů. Že nevíte, co přesně je grafika a jak se liší od kresby? Prostřednictvím interaktivního dialogu přímo v expozici porozumíme významu reprodukce a grafické produkce umění. Jednu z grafických technik si vyzkoušíme v ateliéru na grafickém lisu až po konečný výtisk. **Cíl programu:** - Poznat proměny grafických technik na…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-v-grafickem-kabinetu/szpmdky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T13:00",
-     "end": "2026-12-03T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "artmap:54980",
-   "source": "artmap",
-   "name": {
-    "cs": "David Pešta – Stopy času"
-   },
-   "summary": {
-    "cs": "Socha a objekt, Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/david-pesta-stopy-casu-2026-12-03-1700"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T17:00",
-     "end": "2026-12-03T17:00"
-    }
-   ],
-   "venue": "Galerie ProLuka",
-   "area": "Praha 10",
-   "lat": 50.0734965,
-   "lng": 14.4482683,
-   "cat": "opening",
-   "free": true
-  },
-  {
-   "id": "artmap:54574",
-   "source": "artmap",
-   "name": {
-    "cs": "Michael Wallinger – I Have Nothing to Hide, Yet"
-   },
-   "summary": {
-    "cs": "Video, Současné umění, Média a technologie"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/michael-wallinger-i-have-nothing-to-hide-yet-2"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T18:00",
-     "end": "2026-12-03T18:00"
-    }
-   ],
-   "venue": "Ex Post",
-   "area": "Praha 1",
-   "lat": 50.077775,
-   "lng": 14.422575,
-   "cat": "opening",
-   "free": true
-  },
-  {
-   "id": "artmap:54844",
-   "source": "artmap",
-   "name": {
-    "cs": "Michaela Hasnedlová – All the Single Ladies: Komunitním bydlením k emancipaci"
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/michaela-hasnedlova-all-the-single-ladies-komunitnim-bydlenim-k-emancipaci-2"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T18:00",
-     "end": "2026-12-03T22:00"
-    }
-   ],
-   "venue": "atelier diptych",
-   "area": "Praha 4 – Nusle",
-   "lat": 50.0621061,
-   "lng": 14.4411461,
-   "cat": "opening",
-   "free": true
-  },
-  {
-   "id": "artmap:54937",
-   "source": "artmap",
-   "name": {
-    "cs": "Petr Gruber – Velké okno"
-   },
-   "summary": {
-    "cs": "Malba"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/petr-gruber-velke-okno-3-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T18:00",
-     "end": "2026-12-03T20:00"
-    }
-   ],
-   "venue": "IN GALLERY",
-   "area": "Praha 4",
-   "lat": 50.0589805,
-   "lng": 14.4284229,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54947",
-   "source": "artmap",
-   "name": {
-    "cs": "Dominika Jackuliaková – Travelogy"
-   },
-   "summary": {
-    "cs": "Fotografie"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/dominika-jackuliakova-travelogy-3-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T18:00",
-     "end": "2026-12-03T18:00"
-    }
-   ],
-   "venue": "Galerie Fotografic",
-   "area": "Praha 1",
-   "lat": 50.0844373,
-   "lng": 14.414923,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54860",
-   "source": "artmap",
-   "name": {
-    "cs": "Komu je Národní galerie otevřená?"
-   },
-   "summary": {
-    "cs": "Třetí debata se zaměří na vztah Národní galerie k současnému i potenciálnímu publiku. Pozornost bude věnována tomu, kdo galerii navštěvuje, koho se daří oslovovat a které skupiny jsou v publiku zastoupeny méně. Součástí diskuse budou také sociální či institucionální bariéry, které mohou přístup ke galerii ovlivňovat. Dalším tématem bude způsob, jímž kulturní instituce komunikují s veřejností a…"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/komu-je-narodni-galerie-otevrena"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T18:30",
-     "end": "2026-12-03T20:00"
-    }
-   ],
-   "venue": "Národní galerie Praha",
-   "area": "Praha 1",
-   "lat": 50.087978,
-   "lng": 14.4216399,
-   "cat": "talk",
-   "free": "likely",
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "artmap:54828",
-   "source": "artmap",
-   "name": {
-    "cs": "Taťána Rubášová: Hodná"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/tatana-rubasova-hodna"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T19:00",
-     "end": "2026-12-03T22:00"
-    }
-   ],
-   "venue": "Laichterův dům",
-   "area": "Praha 2",
-   "lat": 50.078979,
-   "lng": 14.4449917,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54871",
-   "source": "artmap",
-   "name": {
-    "cs": "Milada Schmidtová Čermáková – Ukládat své sny a touhy do obrázků, do slov"
-   },
-   "summary": {
-    "cs": "Malba"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/milada-schmidtova-cermakova-ukladat-sve-sny-a-touhy-do-obrazku-do-slov-2"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T19:00",
-     "end": "2026-12-03T19:00"
-    }
-   ],
-   "venue": "GHMP Zvon",
-   "area": "Praha 1",
-   "lat": 50.0877663,
-   "lng": 14.4218703,
-   "cat": "opening",
-   "free": true,
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "artmap:54919",
-   "source": "artmap",
-   "name": {
-    "cs": "Vídeň: Model férového bydlení [english]"
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus, English Friendly"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/viden-model-feroveho-bydleni-english"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T19:00",
-     "end": "2026-12-03T21:30"
-    }
-   ],
-   "venue": "Kruh z. s.",
-   "area": "Praha 2",
-   "lat": 50.075695,
-   "lng": 14.433397,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "goout:9612580",
-   "source": "goout",
-   "name": {
-    "cs": "Peter Bednár: Víc, výš, blíž"
-   },
-   "summary": {
-    "cs": "Nejcennější ulice a čtvrti jsou ty, které bychom dnes už nemohli postavit. Ne kvůli technickým možnostem, ale protože je to prakticky zakázané. Města totiž nevznikají náhodou. Tvoří je tři P: příroda, práce a pravidla. První dvě jsou z velké části mimo naši kontrolu. Pravidla jsou ale čistě v naší režii a ta česká dnes vedou k drahému bydlení, dlouhému dojíždění a prostředí, které vypadá v…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/peter-bednar-vic-vys-bliz/szfdfpy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T19:00",
-     "end": "2026-12-03T20:30"
-    }
-   ],
-   "venue": "CAMP – Centrum architektury a městského plánování",
-   "area": "Praha 8 – Karlín",
-   "lat": 50.0929,
-   "lng": 14.4435,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "crossclub:8735-dnb-night",
-   "source": "crossclub",
-   "name": {
-    "cs": "Dnb Night"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8735-dnb-night/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-03T20:00",
-     "end": "2026-12-03T20:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -2802,6 +2325,31 @@
    "free": true
   },
   {
+   "id": "goout:9631428",
+   "source": "goout",
+   "name": {
+    "cs": "Santova kouzelná dílna"
+   },
+   "summary": {
+    "cs": "Když se devítileté Mari ztratí vánoční seznam přání a objeví se záhadná rukavice, vydá se spolu se svým otcem a odvážnou babičkou na kouzelnou cestu do Santovy dílny. Během napínavého dobrodružství plného sněhu, humoru a nečekaných překážek zjistí, že skutečné kouzlo Vánoc se neskrývá v dárcích, ale v rodině, lásce a víře jeden v druhého. Hřejivý vánoční film pro děti i rodiče, který přinese tu…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/santova-kouzelna-dilna/szdhkqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-12T14:00",
+     "end": "2026-12-12T23:59"
+    }
+   ],
+   "venue": "Kino Dlabačov",
+   "area": "Praha 6 – Břevnov",
+   "lat": 50.0854,
+   "lng": 14.3796,
+   "cat": "film",
+   "free": true
+  },
+  {
    "id": "goout:9605088",
    "source": "goout",
    "name": {
@@ -3813,6 +3361,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8751-rage-dnb-night",
+   "source": "crossclub",
+   "name": {
+    "cs": "Rage Dnb Night"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8751-rage-dnb-night/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-17T20:00",
+     "end": "2026-12-17T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "goout:9574878",
    "source": "goout",
    "name": {
@@ -4065,6 +3636,31 @@
    "lng": 14.4210436,
    "cat": "talk",
    "free": "likely"
+  },
+  {
+   "id": "goout:9631034",
+   "source": "goout",
+   "name": {
+    "cs": "Jak pejsek s kočičkou slavili Vánoce"
+   },
+   "summary": {
+    "cs": "**Jednoaktová vánoční maňásková pohádka Františka Pondělíčka na námět *Povídání o pejskovi a kočičce* od Josefa Čapka.** Vánoční příhody pejska a kočičky s lehce detektivní zápletkou se štědrovečerní nadílkou, stromečkem, kapříkem, zakončený příchodem tří králů. Pejsek s kočičkou se pokoušejí slavit vánoční svátky stejně jako lidé – poslouchají koledy z rádia, shánějí dárky, strojí stromeček,…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/jak-pejsek-s-kocickou-slavili-vanoce/szjqjqy/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-19T15:30",
+     "end": "2026-12-19T23:59"
+    }
+   ],
+   "venue": "Divadlo Jana Kašky",
+   "area": "Praha 5-Zbraslav",
+   "lat": 49.9756,
+   "lng": 14.3962,
+   "cat": "kids",
+   "free": true
   },
   {
    "id": "prague.eu:jazz-harmony-collective",
