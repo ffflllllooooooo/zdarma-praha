@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T12:50+01:00",
+ "generated": "2026-12-06T12:47+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -125,116 +125,6 @@
    "free": true
   },
   {
-   "id": "prague.eu:farmarske-trhy-na-kulataku",
-   "source": "prague.eu",
-   "name": {
-    "cs": "Farmářské trhy na Kulaťáku"
-   },
-   "summary": {
-    "cs": "Farmářský trh Kulaťák patří k největším pravidelným trhům v Praze a dlouhodobě nabízí kvalitní produkty od českých farmářů a výrobců. Od začátku března vždy v sobotu proměňuje Vítězné náměstí v příjemné místo plné sezónních chutí a sousedské atmosféry. Každý týden zde pořídíte čerstvé ovoce a zeleninu, pečivo, maso, ryby, sýry, květiny i další produkty s jasným původem, doplněné o pestrý street food a vybrané zahraniční delikatesy.   "
-   },
-   "url": {
-    "cs": "https://prague.eu/cs/akce/farmarske-trhy-na-kulataku/",
-    "en": "https://prague.eu/en/akce/farmers-markets-at-kulatak-vitezne-namesti/"
-   },
-   "image": "https://cdn.praguecitytourism.city/2024/12/15122142/481086264_1041559144679445_6937361057754772119_n.jpg",
-   "dates": [
-    {
-     "end": "2026-12-05T14:00",
-     "start": "2026-12-05T08:00"
-    },
-    {
-     "end": "2026-12-12T14:00",
-     "start": "2026-12-12T08:00"
-    },
-    {
-     "end": "2026-12-19T14:00",
-     "start": "2026-12-19T08:00"
-    }
-   ],
-   "venue": "Farmářské trhy na Kulaťáku",
-   "area": "Dejvice",
-   "lat": 50.10155087680153,
-   "lng": 14.393436381861893,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "punctum:pat-grimm-lyrarkestra-uk-cz-patrik-rynkiewicz-jano-doe-attila-mark-koros-pl-cz-hu@punctum.cz",
-   "source": "punctum",
-   "name": {
-    "en": "Pat Grimm & LyrArkestra+ (UK, CZ) + Patryk Rynkiewicz & Jano Doe & Attila Márk Kőrös (PL, SK, HU)"
-   },
-   "summary": {
-    "en": "13:00 Discussion panel: with the participation of artists and festival guests (EN/PL)19:00 A/V concert: Pat Grimm & LyrArkestra+ (UK, CZ)20:30 A/V concert: Patryk Rynkiewicz & Jano Doe & Attila Márk Kőrös (PL, SK, HU)ŚWIATŁODŹWIĘKI V4 2026 is the second edition of a first of its kind audiovisual art exchange between the entirety of the Visegrad Region, Hungary, Czechia, Slovakia and…"
-   },
-   "url": {
-    "en": "https://punctum.cz/event/pat-grimm-lyrarkestra-uk-cz-patrik-rynkiewicz-jano-doe-attila-mark-koros-pl-cz-hu"
-   },
-   "dates": [
-    {
-     "start": "2026-12-05T13:00",
-     "end": "2026-12-05T22:00"
-    }
-   ],
-   "venue": "Punctum",
-   "area": "Žižkov",
-   "lat": null,
-   "lng": null,
-   "cat": "music",
-   "free": true
-  },
-  {
-   "id": "goout:9628712",
-   "source": "goout",
-   "name": {
-    "cs": "Mikulášské masky trochu jinak"
-   },
-   "summary": {
-    "cs": "**Výtvarný workshop pro děti od 5 do 12 let** Mikuláš už pomalu obchází Prahu a jednoho máme i u nás v Museu Kampa – Mikuláše Medka. Jeho umělecký kolega Jan Koblasa se zase ve své tvorbě často obracel k postavám světců. Co kdybychom se letos na Mikuláše podívali trochu jinýma očima? V předvečer svátku svatého Mikuláše vás zveme na výtvarný workshop, během kterého si společně vytvoříme…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/mikulasske-masky-trochu-jinak/szmxfqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-05T16:00",
-     "end": "2026-12-05T18:00"
-    }
-   ],
-   "venue": "Museum Kampa",
-   "area": "Praha 1",
-   "lat": 50.0841,
-   "lng": 14.4085,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9620561",
-   "source": "goout",
-   "name": {
-    "cs": "Scénické čtení: „Esperpenta Ramóna del Valle-Inclána“"
-   },
-   "summary": {
-    "cs": "U příležitosti připravovaného českého vydání antologie děl Ramóna del Valle-Inclána, jednoho z nejvýznamnějších reformátorů španělské literatury 20. století, vás zveme k setkání s jeho literárním světem prostřednictvím scénického čtení vybraných ukázek z jeho tvorby. Program nabídne publiku možnost seznámit se s jedinečnou estetikou esperpenta, typickou pro Valle-Inclánovo dílo, v níž se…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/scenicke-cteni-esperpenta-ramona-del-valle-inclana/szlwrpy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-05T18:30",
-     "end": "2026-12-05T23:59"
-    }
-   ],
-   "venue": "Kino Atlas",
-   "area": "Praha 8",
-   "lat": 50.0912,
-   "lng": 14.4385,
-   "cat": "stage",
-   "free": true
-  },
-  {
    "id": "goout:9612590",
    "source": "goout",
    "name": {
@@ -285,6 +175,31 @@
    "free": true
   },
   {
+   "id": "artmap:55008",
+   "source": "artmap",
+   "name": {
+    "cs": "Šimon Herrmann – Dróny"
+   },
+   "summary": {
+    "cs": "Živá akce"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/simon-herrmann-drony-6-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-06T19:00",
+     "end": "2026-12-06T20:00"
+    }
+   ],
+   "venue": "Galerie hlavního města Prahy",
+   "area": "Praha 5",
+   "lat": 0,
+   "lng": 0,
+   "cat": "art",
+   "free": "likely"
+  },
+  {
    "id": "crossclub:8737-sundej-se-sunday",
    "source": "crossclub",
    "name": {
@@ -308,77 +223,77 @@
    "free": true
   },
   {
-   "area": "Praha 1",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2026-12-07T17:30",
-     "start": "2026-12-07T16:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54945",
-   "lat": 50.0886481,
-   "lng": 14.4149321,
+   "source": "artmap",
    "name": {
     "cs": "Jan Solpera: …aby se slovo stalo obrazem"
    },
-   "source": "artmap",
    "summary": {},
    "url": {
     "cs": "https://www.artmap.cz/eventy/jan-solpera-aby-se-slovo-stalo-obrazem"
    },
-   "venue": "Vysoká škola uměleckoprůmyslová v Praze"
-  },
-  {
-   "area": "Praha 1",
-   "cat": "talk",
    "dates": [
     {
-     "end": "2026-12-07T18:00",
-     "start": "2026-12-07T16:30"
+     "start": "2026-12-07T16:00",
+     "end": "2026-12-07T17:30"
     }
    ],
-   "free": "likely",
+   "venue": "Vysoká škola uměleckoprůmyslová v Praze",
+   "area": "Praha 1",
+   "lat": 50.0886481,
+   "lng": 14.4149321,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:54757",
-   "lat": 50.0860717,
-   "lng": 14.4060678,
+   "source": "artmap",
    "name": {
     "cs": "Petr Blažek o Lennonově zdi"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Architektura a urbanismus"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/petr-blazek-o-lennonove-zdi"
    },
-   "venue": "Open House Praha"
-  },
-  {
-   "area": "Praha 4",
-   "cat": "talk",
    "dates": [
     {
-     "end": "2026-12-07T18:00",
-     "start": "2026-12-07T16:30"
+     "start": "2026-12-07T16:30",
+     "end": "2026-12-07T18:00"
     }
    ],
-   "free": "likely",
+   "venue": "Open House Praha",
+   "area": "Praha 1",
+   "lat": 50.0860717,
+   "lng": 14.4060678,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:54761",
-   "lat": 50.0439201,
-   "lng": 14.4499786,
+   "source": "artmap",
    "name": {
     "cs": "Brutalistická architektura VIII."
    },
-   "source": "artmap",
    "summary": {
     "cs": "Architektura a urbanismus"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/brutalisticka-architektura-viii-3"
    },
-   "venue": "Open House Praha"
+   "dates": [
+    {
+     "start": "2026-12-07T16:30",
+     "end": "2026-12-07T18:00"
+    }
+   ],
+   "venue": "Open House Praha",
+   "area": "Praha 4",
+   "lat": 50.0439201,
+   "lng": 14.4499786,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "goout:9617161",
@@ -713,105 +628,130 @@
    "free": true
   },
   {
-   "area": "Praha 1",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2026-12-08T18:30",
-     "start": "2026-12-08T17:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54842",
-   "lat": 50.0840427,
-   "lng": 14.4166155,
+   "source": "artmap",
    "name": {
     "cs": "Migrace etnografického předmětu: Mezi Galerií Rudolfinum a Náprstkovým muzeem"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Vážení návštěvníci, komentovaná procházka s Annou Remešovou je z důvodu nemoci přesunuta na nový termín 8. prosince v 17:00. Omlouváme se a děkujeme za pochopení. Těšíme se na viděnou v Náprstkově muzeu! V úterý 8. prosince v 17:00 vás zveme do Náprstkova muzea v Praze na komentovanou procházku Migrace etnografického předmětu: Mezi Galerií Rudolfinum a Náprstkovým muzeem s historičkou umění a…"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/migrace-etnografickeho-predmetu-mezi-galerii-rudolfinum-a-naprstkovym-muzeem"
    },
+   "dates": [
+    {
+     "start": "2026-12-08T17:00",
+     "end": "2026-12-08T18:30"
+    }
+   ],
    "venue": "Galerie Rudolfinum",
+   "area": "Praha 1",
+   "lat": 50.0840427,
+   "lng": 14.4166155,
+   "cat": "talk",
+   "free": "likely",
    "also": [
     "rudolfinum"
    ]
   },
   {
-   "area": "Praha 1",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2026-12-08T19:30",
-     "start": "2026-12-08T18:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54946",
-   "lat": 50.0886481,
-   "lng": 14.4149321,
+   "source": "artmap",
    "name": {
     "cs": "Magdalena Jetelová: Dialog prostorů"
    },
-   "source": "artmap",
    "summary": {},
    "url": {
     "cs": "https://www.artmap.cz/eventy/magdalena-jetelova-dialog-prostoru"
    },
-   "venue": "Vysoká škola uměleckoprůmyslová v Praze"
-  },
-  {
-   "area": "Praha 7",
-   "cat": "opening",
    "dates": [
     {
-     "end": "2026-12-08T18:00",
-     "start": "2026-12-08T18:00"
+     "start": "2026-12-08T18:00",
+     "end": "2026-12-08T19:30"
     }
    ],
-   "free": true,
+   "venue": "Vysoká škola uměleckoprůmyslová v Praze",
+   "area": "Praha 1",
+   "lat": 50.0886481,
+   "lng": 14.4149321,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:54955",
-   "lat": 50.098384,
-   "lng": 14.432671,
+   "source": "artmap",
    "name": {
     "cs": "Rozhovory o reprodukcích IV/IV: Dočasná expozice mrtvé práce"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Fotografie, Teorie"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/rozhovory-o-reprodukcich-iviv-docasna-expozice-mrtve-prace-2026-12-08-1800"
    },
-   "venue": "Galerie Kurzor"
-  },
-  {
-   "area": "Praha 7",
-   "cat": "opening",
    "dates": [
     {
-     "end": "2026-12-08T18:00",
-     "start": "2026-12-08T18:00"
+     "start": "2026-12-08T18:00",
+     "end": "2026-12-08T18:00"
     }
    ],
-   "free": true,
-   "id": "artmap:54984",
+   "venue": "Galerie Kurzor",
+   "area": "Praha 7",
    "lat": 50.098384,
    "lng": 14.432671,
+   "cat": "opening",
+   "free": true
+  },
+  {
+   "id": "artmap:54984",
+   "source": "artmap",
    "name": {
     "cs": "Jan Poš – Okamžik prolnutí"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Socha a objekt, Média a technologie"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/jan-pos-okamzik-prolnuti-2"
    },
-   "venue": "Centrum pro současné umění Praha"
+   "dates": [
+    {
+     "start": "2026-12-08T18:00",
+     "end": "2026-12-08T18:00"
+    }
+   ],
+   "venue": "Centrum pro současné umění Praha",
+   "area": "Praha 7",
+   "lat": 50.098384,
+   "lng": 14.432671,
+   "cat": "opening",
+   "free": true
+  },
+  {
+   "id": "artmap:55021",
+   "source": "artmap",
+   "name": {
+    "cs": "David Salamon – Hyper-fluid"
+   },
+   "summary": {
+    "cs": "Současné umění"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/david-salamon-hyper-fluid-2"
+   },
+   "dates": [
+    {
+     "start": "2026-12-08T18:00",
+     "end": "2026-12-08T18:00"
+    }
+   ],
+   "venue": "NIKA – malá galerie UMPRUM",
+   "area": "Praha 2",
+   "lat": 50.0729271,
+   "lng": 14.4146884,
+   "cat": "opening",
+   "free": true
   },
   {
    "id": "goout:9630098",
@@ -1012,104 +952,154 @@
    "free": true
   },
   {
-   "area": "Praha 7",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2026-12-09T18:00",
-     "start": "2026-12-09T18:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54839",
-   "lat": 50.1067812,
-   "lng": 14.4470411,
+   "source": "artmap",
    "name": {
     "cs": "Vladimír Kokolia – Dogma"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Malba"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/vladimir-kokolia-dogma-9-12"
    },
-   "venue": "Centrum současného umění DOX"
-  },
-  {
-   "area": "Praha 1",
-   "cat": "opening",
    "dates": [
     {
-     "end": "2026-12-09T18:00",
-     "start": "2026-12-09T18:00"
+     "start": "2026-12-09T18:00",
+     "end": "2026-12-09T18:00"
     }
    ],
-   "free": true,
+   "venue": "Centrum současného umění DOX",
+   "area": "Praha 7",
+   "lat": 50.1067812,
+   "lng": 14.4470411,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:54468",
-   "lat": 50.082546,
-   "lng": 14.404989,
+   "source": "artmap",
    "name": {
     "cs": "Peter Watkins – Fifth Chair"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Fotografie"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/peter-watkins-fifth-chair-2026-12-09-1800"
    },
-   "venue": "Ateliér Josefa Sudka"
-  },
-  {
-   "area": "Praha 1",
-   "cat": "talk",
    "dates": [
     {
-     "end": "2026-12-09T18:00",
-     "start": "2026-12-09T18:00"
+     "start": "2026-12-09T18:00",
+     "end": "2026-12-09T18:00"
     }
    ],
-   "free": "likely",
+   "venue": "Ateliér Josefa Sudka",
+   "area": "Praha 1",
+   "lat": 50.082546,
+   "lng": 14.404989,
+   "cat": "opening",
+   "free": true
+  },
+  {
    "id": "artmap:54988",
-   "lat": 50.080004,
-   "lng": 14.422058,
+   "source": "artmap",
    "name": {
     "cs": "Dcery povodně"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Video, Současné umění"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/dcery-povodne-9-12"
    },
-   "venue": "Fotograf Zone"
-  },
-  {
-   "area": "Praha 2",
-   "cat": "talk",
    "dates": [
     {
-     "end": "2026-12-09T19:00",
-     "start": "2026-12-09T18:00"
+     "start": "2026-12-09T18:00",
+     "end": "2026-12-09T18:00"
     }
    ],
-   "free": "likely",
+   "venue": "Fotograf Zone",
+   "area": "Praha 1",
+   "lat": 50.080004,
+   "lng": 14.422058,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:54996",
-   "lat": 50.0754912,
-   "lng": 14.4389497,
+   "source": "artmap",
    "name": {
     "cs": "Michal Cimala – Trafačka Primo Ultimo"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Malba"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/michal-cimala-trafacka-primo-ultimo-9-12"
    },
-   "venue": "Galerie Prostora"
+   "dates": [
+    {
+     "start": "2026-12-09T18:00",
+     "end": "2026-12-09T19:00"
+    }
+   ],
+   "venue": "Galerie Prostora",
+   "area": "Praha 2",
+   "lat": 50.0754912,
+   "lng": 14.4389497,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "artmap:55013",
+   "source": "artmap",
+   "name": {
+    "cs": "Evžen Šimera – Elementární vrstvy"
+   },
+   "summary": {
+    "cs": "Malba"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/evzen-simera-elementarni-vrstvy-2"
+   },
+   "dates": [
+    {
+     "start": "2026-12-09T18:00",
+     "end": "2026-12-09T18:00"
+    }
+   ],
+   "venue": "Etcetera Art",
+   "area": "Praha 1",
+   "lat": 50.0835926,
+   "lng": 14.4134719,
+   "cat": "opening",
+   "free": true
+  },
+  {
+   "id": "artmap:55015",
+   "source": "artmap",
+   "name": {
+    "cs": "Jiří Načeradský – O kudlankách a lidech"
+   },
+   "summary": {
+    "cs": "Malba"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/jiri-naceradsky-o-kudlankach-a-lidech-2"
+   },
+   "dates": [
+    {
+     "start": "2026-12-09T18:00",
+     "end": "2026-12-09T18:00"
+    }
+   ],
+   "venue": "Etcetera Art",
+   "area": "Praha 1",
+   "lat": 50.0835926,
+   "lng": 14.4134719,
+   "cat": "opening",
+   "free": true
   },
   {
    "id": "petrohradska:6593739b-3d18-415e-b0d2-4f263bb8598c",
@@ -1212,29 +1202,54 @@
    "free": true
   },
   {
-   "area": "Praha 1",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2026-12-09T20:00",
-     "start": "2026-12-09T18:30"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54864",
-   "lat": 50.0870578,
-   "lng": 14.429897,
+   "source": "artmap",
    "name": {
     "cs": "Martin Zetová – Všichni jsme stejně staří"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Kresba a grafika"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/martin-zetova-vsichni-jsme-stejne-stari-9-12"
    },
-   "venue": "Kampus Hybernská"
+   "dates": [
+    {
+     "start": "2026-12-09T18:30",
+     "end": "2026-12-09T20:00"
+    }
+   ],
+   "venue": "Kampus Hybernská",
+   "area": "Praha 1",
+   "lat": 50.0870578,
+   "lng": 14.429897,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "artmap:55017",
+   "source": "artmap",
+   "name": {
+    "cs": "Aneta Beranová – Široký úsměv"
+   },
+   "summary": {
+    "cs": "Malba, Socha a objekt"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/aneta-beranova-siroky-usmev-2"
+   },
+   "dates": [
+    {
+     "start": "2026-12-09T18:30",
+     "end": "2026-12-09T18:30"
+    }
+   ],
+   "venue": "Galerie Jatka78",
+   "area": "Praha 7",
+   "lat": 50.1001136,
+   "lng": 14.4465109,
+   "cat": "opening",
+   "free": true
   },
   {
    "id": "goout:9622458",
@@ -1516,29 +1531,29 @@
    "free": true
   },
   {
-   "area": "Praha 1",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2026-12-10T17:00",
-     "start": "2026-12-10T17:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54886",
-   "lat": 50.092075252223,
-   "lng": 14.418165488835,
+   "source": "artmap",
    "name": {
     "cs": "Jan Kaláb – Beyond the Frame"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Socha a objekt"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/jan-kalab-beyond-the-frame-10-12"
    },
-   "venue": "KodlContemporary"
+   "dates": [
+    {
+     "start": "2026-12-10T17:00",
+     "end": "2026-12-10T17:00"
+    }
+   ],
+   "venue": "KodlContemporary",
+   "area": "Praha 1",
+   "lat": 50.092075252223,
+   "lng": 14.418165488835,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "goout:9621161",
@@ -1591,52 +1606,125 @@
    "free": true
   },
   {
-   "area": "Praha 7",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2026-12-10T18:00",
-     "start": "2026-12-10T18:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54833",
-   "lat": 50.1067812,
-   "lng": 14.4470411,
+   "source": "artmap",
    "name": {
     "cs": "ANDROS"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Malba, Socha a objekt, Fotografie, Kresba a grafika, Současné umění"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/andros-10-12"
    },
-   "venue": "Centrum současného umění DOX"
-  },
-  {
-   "area": "Praha 1",
-   "cat": "talk",
    "dates": [
     {
-     "end": "2026-12-10T19:30",
-     "start": "2026-12-10T18:00"
+     "start": "2026-12-10T18:00",
+     "end": "2026-12-10T18:00"
     }
    ],
-   "free": "likely",
+   "venue": "Centrum současného umění DOX",
+   "area": "Praha 7",
+   "lat": 50.1067812,
+   "lng": 14.4470411,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:54944",
-   "lat": 50.0886481,
-   "lng": 14.4149321,
+   "source": "artmap",
    "name": {
     "cs": "Metalsmith Susan Ewing: Czech Lessons and 1,000,000 SkyMiles"
    },
-   "source": "artmap",
    "summary": {},
    "url": {
     "cs": "https://www.artmap.cz/eventy/metalsmith-susan-ewing-czech-lessons-and-1000000-skymiles"
    },
-   "venue": "Vysoká škola uměleckoprůmyslová v Praze"
+   "dates": [
+    {
+     "start": "2026-12-10T18:00",
+     "end": "2026-12-10T19:30"
+    }
+   ],
+   "venue": "Vysoká škola uměleckoprůmyslová v Praze",
+   "area": "Praha 1",
+   "lat": 50.0886481,
+   "lng": 14.4149321,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "artmap:55009",
+   "source": "artmap",
+   "name": {
+    "cs": "Art Guide s Matějem Forejtem: Za vším hledej kurátora"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/art-guide-s-matejem-forejtem-za-vsim-hledej-kuratora"
+   },
+   "dates": [
+    {
+     "start": "2026-12-10T18:00",
+     "end": "2026-12-10T18:00"
+    }
+   ],
+   "venue": "Centrum pro současné umění Praha",
+   "area": "Praha 7",
+   "lat": 50.098384,
+   "lng": 14.432671,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "artmap:55018",
+   "source": "artmap",
+   "name": {
+    "cs": "Infinite Frontiers"
+   },
+   "summary": {
+    "cs": "Video, Současné umění"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/infinite-frontiers-10-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-10T18:00",
+     "end": "2026-12-10T18:00"
+    }
+   ],
+   "venue": "Galerie AMU",
+   "area": "Praha 1",
+   "lat": 50.088685,
+   "lng": 14.403116,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "artmap:55026",
+   "source": "artmap",
+   "name": {
+    "cs": "Aleš Růžička – Nomen omen"
+   },
+   "summary": {
+    "cs": "Malba"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/ales-ruzicka-nomen-omen-2026-12-10-1800"
+   },
+   "dates": [
+    {
+     "start": "2026-12-10T18:00",
+     "end": "2026-12-10T18:00"
+    }
+   ],
+   "venue": "Galerie Václava Špály",
+   "area": "Praha 1",
+   "lat": 50.082407,
+   "lng": 14.420346,
+   "cat": "opening",
+   "free": true
   },
   {
    "id": "goout:9630309",
@@ -1664,29 +1752,29 @@
    "free": true
   },
   {
-   "area": "Praha 1",
-   "cat": "art",
-   "dates": [
-    {
-     "end": "2026-12-10T20:30",
-     "start": "2026-12-10T19:30"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54841",
-   "lat": 50.090172,
-   "lng": 14.415219,
+   "source": "artmap",
    "name": {
     "cs": "Art Sounds: rivermoans"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Živá akce"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/art-sounds-rivermoans"
    },
-   "venue": "Galerie Rudolfinum"
+   "dates": [
+    {
+     "start": "2026-12-10T19:30",
+     "end": "2026-12-10T20:30"
+    }
+   ],
+   "venue": "Galerie Rudolfinum",
+   "area": "Praha 1",
+   "lat": 50.090172,
+   "lng": 14.415219,
+   "cat": "art",
+   "free": "likely"
   },
   {
    "id": "punctum:burtgulas-funeral-marching-band@punctum.cz",
@@ -1992,6 +2080,37 @@
    "area": "Praha",
    "lat": 50.0875,
    "lng": 14.4327,
+   "cat": "city",
+   "free": true
+  },
+  {
+   "id": "prague.eu:farmarske-trhy-na-kulataku",
+   "source": "prague.eu",
+   "name": {
+    "cs": "Farmářské trhy na Kulaťáku"
+   },
+   "summary": {
+    "cs": "Farmářský trh Kulaťák patří k největším pravidelným trhům v Praze a dlouhodobě nabízí kvalitní produkty od českých farmářů a výrobců. Od začátku března vždy v sobotu proměňuje Vítězné náměstí v příjemné místo plné sezónních chutí a sousedské atmosféry. Každý týden zde pořídíte čerstvé ovoce a zeleninu, pečivo, maso, ryby, sýry, květiny i další produkty s jasným původem, doplněné o pestrý street food a vybrané zahraniční delikatesy.   "
+   },
+   "url": {
+    "cs": "https://prague.eu/cs/akce/farmarske-trhy-na-kulataku/",
+    "en": "https://prague.eu/en/akce/farmers-markets-at-kulatak-vitezne-namesti/"
+   },
+   "image": "https://cdn.praguecitytourism.city/2024/12/15122142/481086264_1041559144679445_6937361057754772119_n.jpg",
+   "dates": [
+    {
+     "end": "2026-12-12T14:00",
+     "start": "2026-12-12T08:00"
+    },
+    {
+     "end": "2026-12-19T14:00",
+     "start": "2026-12-19T08:00"
+    }
+   ],
+   "venue": "Farmářské trhy na Kulaťáku",
+   "area": "Dejvice",
+   "lat": 50.10155087680153,
+   "lng": 14.393436381861893,
    "cat": "city",
    "free": true
   },
@@ -2369,29 +2488,54 @@
    "free": true
   },
   {
-   "area": "Praha 1",
-   "cat": "talk",
+   "id": "artmap:55006",
+   "source": "artmap",
+   "name": {
+    "cs": "Terra Incognita & Charge Flipping"
+   },
+   "summary": {
+    "cs": "Video, Současné umění, Média a technologie"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/terra-incognita-charge-flipping"
+   },
    "dates": [
     {
-     "end": "2026-12-15T18:30",
-     "start": "2026-12-15T17:30"
+     "start": "2026-12-15T17:00",
+     "end": "2026-12-15T19:00"
     }
    ],
-   "free": "likely",
+   "venue": "etc. galerie",
+   "area": "Praha 2",
+   "lat": 50.067215,
+   "lng": 14.435556,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:54827",
-   "lat": 50.090084,
-   "lng": 14.427751,
+   "source": "artmap",
    "name": {
     "cs": "Terra Incognita"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Socha a objekt, Video, Média a technologie"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/terra-incognita-15-12"
    },
-   "venue": "GHMP Dům fotografie"
+   "dates": [
+    {
+     "start": "2026-12-15T17:30",
+     "end": "2026-12-15T18:30"
+    }
+   ],
+   "venue": "GHMP Dům fotografie",
+   "area": "Praha 1",
+   "lat": 50.090084,
+   "lng": 14.427751,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "goout:9630353",
@@ -2978,29 +3122,29 @@
    "free": true
   },
   {
-   "area": "Praha 1",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2026-12-17T19:00",
-     "start": "2026-12-17T18:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54507",
-   "lat": 50.090172,
-   "lng": 14.415219,
+   "source": "artmap",
    "name": {
     "cs": "Tanya Lukin Linklater, Duane Linklater – Crested/mâcistan [english]"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Malba, Socha a objekt, Koncept, English Friendly, Současné umění"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/tanya-lukin-linklater-duane-linklater-crestedmacistan-english-17-12"
    },
-   "venue": "Galerie Rudolfinum"
+   "dates": [
+    {
+     "start": "2026-12-17T18:00",
+     "end": "2026-12-17T19:00"
+    }
+   ],
+   "venue": "Galerie Rudolfinum",
+   "area": "Praha 1",
+   "lat": 50.090172,
+   "lng": 14.415219,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "goout:9629923",
@@ -3332,27 +3476,27 @@
    "free": true
   },
   {
-   "area": "Praha 1",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2026-12-18T20:00",
-     "start": "2026-12-18T18:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:54699",
-   "lat": 50.0918437,
-   "lng": 14.4210436,
+   "source": "artmap",
    "name": {
     "cs": "Kouzlo vitráže"
    },
-   "source": "artmap",
    "summary": {},
    "url": {
     "cs": "https://www.artmap.cz/eventy/kouzlo-vitraze"
    },
-   "venue": "Open House Praha"
+   "dates": [
+    {
+     "start": "2026-12-18T18:00",
+     "end": "2026-12-18T20:00"
+    }
+   ],
+   "venue": "Open House Praha",
+   "area": "Praha 1",
+   "lat": 50.0918437,
+   "lng": 14.4210436,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "crossclub:8752-tekno-night-house-ukg-basement",
