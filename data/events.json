@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:47+01:00",
+ "generated": "2026-12-07T14:11+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -77,29 +77,6 @@
    "free": true
   },
   {
-   "id": "petrohradska:e9376a45-bae7-4127-bddb-07ba0fca4ffa",
-   "source": "petrohradska",
-   "name": {
-    "cs": "PRODLOUŽENO: Somebody else's dream (A.M.180 kolektiv výstava)"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/e9376a45-bae7-4127-bddb-07ba0fca4ffa"
-   },
-   "dates": [
-    {
-     "start": "2026-10-23T19:00",
-     "end": "2026-12-06T22:00"
-    }
-   ],
-   "venue": "Petrohradská kolektiv — Galerie",
-   "area": "Vršovice",
-   "lat": null,
-   "lng": null,
-   "cat": "art",
-   "free": "likely"
-  },
-  {
    "id": "goout:9590249",
    "source": "goout",
    "name": {
@@ -122,104 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9612590",
-   "source": "goout",
-   "name": {
-    "cs": "Archidílna: Město jako komiksový příběh"
-   },
-   "summary": {
-    "cs": "Zajímá tě, jak vzniká opravdový komiks? Chceš se vydat s knížkou na pomyslnou dobrodružnou výpravu a zjistit, kam až tě zavede tvoje fantazie? A co kdyby tě na této cestě doprovázela přímo ilustrátorka naší nové knížky Tera a Spejs: Dobrodružství ve městě? Právě tahle publikace nás bude inspirovat a díky ní se společně proměníme v autory a autorky komiksu! V rámci Archidílny zjistíš, jak se…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/archidilna-mesto-jako-komiksovy-pribeh/szpdfpy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-06T10:00",
-     "end": "2026-12-06T12:00"
-    }
-   ],
-   "venue": "CAMP – Centrum architektury a městského plánování",
-   "area": "Praha 8 – Karlín",
-   "lat": 50.0929,
-   "lng": 14.4435,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9620557",
-   "source": "goout",
-   "name": {
-    "cs": "Luces de Bohemia uvádí čtení galicijských autorů"
-   },
-   "summary": {
-    "cs": "**Literární a kulturní spolek Luces de Bohemia, založený před více než dvaceti lety a věnující se propagaci španělsky psané literatury v České republice, představí scénické čtení textů galicijských autorů.** Program nabídne průřez galicijskou literaturou napříč staletími a z genderové perspektivy, především prostřednictvím prózy a poezie. Zazní ukázky z děl Rosalíe de Castro, Emilie Pardo Bazán,…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/luces-de-bohemia-uvadi-cteni-galicijskych-autoru/szhwrpy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-06T18:00",
-     "end": "2026-12-06T23:59"
-    }
-   ],
-   "venue": "Kino Atlas",
-   "area": "Praha 8",
-   "lat": 50.0912,
-   "lng": 14.4385,
-   "cat": "talk",
-   "free": true
-  },
-  {
-   "id": "artmap:55008",
-   "source": "artmap",
-   "name": {
-    "cs": "Šimon Herrmann – Dróny"
-   },
-   "summary": {
-    "cs": "Živá akce"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/simon-herrmann-drony-6-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-06T19:00",
-     "end": "2026-12-06T20:00"
-    }
-   ],
-   "venue": "Galerie hlavního města Prahy",
-   "area": "Praha 5",
-   "lat": 0,
-   "lng": 0,
-   "cat": "art",
-   "free": "likely"
-  },
-  {
-   "id": "crossclub:8737-sundej-se-sunday",
-   "source": "crossclub",
-   "name": {
-    "cs": "Sundej Se Sunday"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8737-sundej-se-sunday/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-06T22:00",
-     "end": "2026-12-06T22:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -656,6 +535,31 @@
    ]
   },
   {
+   "id": "artmap:55043",
+   "source": "artmap",
+   "name": {
+    "cs": "Martin Zhouf – Obrazy příběhů / ilustrace fantazií"
+   },
+   "summary": {
+    "cs": "Malba"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/martin-zhouf-obrazy-pribehu-ilustrace-fantazii-kopie"
+   },
+   "dates": [
+    {
+     "start": "2026-12-08T18:00",
+     "end": "2026-12-08T18:00"
+    }
+   ],
+   "venue": "J.A. Galerie MAT",
+   "area": "Praha 2",
+   "lat": 50.0777486,
+   "lng": 14.419301,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:54946",
    "source": "artmap",
    "name": {
@@ -777,6 +681,31 @@
    "lng": 14.4199,
    "cat": "city",
    "free": true
+  },
+  {
+   "id": "artmap:55036",
+   "source": "artmap",
+   "name": {
+    "cs": "Bettina Nagler: Unruly Practices, Patient Paper"
+   },
+   "summary": {
+    "cs": "Architektura a urbanismus"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/bettina-nagler-unruly-practices-patient-paper"
+   },
+   "dates": [
+    {
+     "start": "2026-12-08T19:00",
+     "end": "2026-12-08T19:00"
+    }
+   ],
+   "venue": "Galerie VI PER",
+   "area": "Praha 8",
+   "lat": 50.089741,
+   "lng": 14.4463601,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "goout:9621508",
@@ -2870,6 +2799,31 @@
    "free": true
   },
   {
+   "id": "artmap:55035",
+   "source": "artmap",
+   "name": {
+    "cs": "Areej Ashhab: Ecologies of Return"
+   },
+   "summary": {
+    "cs": "Architektura a urbanismus"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/areej-ashhab-ecologies-of-return"
+   },
+   "dates": [
+    {
+     "start": "2026-12-16T19:00",
+     "end": "2026-12-16T19:00"
+    }
+   ],
+   "venue": "Galerie VI PER",
+   "area": "Praha 8",
+   "lat": 50.089741,
+   "lng": 14.4463601,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "goout:9622461",
    "source": "goout",
    "name": {
@@ -3499,6 +3453,31 @@
    "free": "likely"
   },
   {
+   "id": "artmap:55039",
+   "source": "artmap",
+   "name": {
+    "cs": "Veronika Šrek Bromová – Metafory Proměny"
+   },
+   "summary": {
+    "cs": "Socha a objekt, Fotografie, Kresba a grafika"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/veronika-srek-bromova-metafory-promeny-2"
+   },
+   "dates": [
+    {
+     "start": "2026-12-18T18:00",
+     "end": "2026-12-18T18:00"
+    }
+   ],
+   "venue": "Karpuchina Gallery",
+   "area": "Praha 1",
+   "lat": 50.0901305,
+   "lng": 14.4260414,
+   "cat": "opening",
+   "free": true
+  },
+  {
    "id": "crossclub:8752-tekno-night-house-ukg-basement",
    "source": "crossclub",
    "name": {
@@ -3522,7 +3501,7 @@
    "free": true
   },
   {
-   "id": "goout:9631034",
+   "id": "goout:9631035",
    "source": "goout",
    "name": {
     "cs": "Jak pejsek s kočičkou slavili Vánoce"
@@ -3531,11 +3510,11 @@
     "cs": "**Jednoaktová vánoční maňásková pohádka Františka Pondělíčka na námět *Povídání o pejskovi a kočičce* od Josefa Čapka.** Vánoční příhody pejska a kočičky s lehce detektivní zápletkou se štědrovečerní nadílkou, stromečkem, kapříkem, zakončený příchodem tří králů. Pejsek s kočičkou se pokoušejí slavit vánoční svátky stejně jako lidé – poslouchají koledy z rádia, shánějí dárky, strojí stromeček,…"
    },
    "url": {
-    "cs": "https://goout.net/cs/jak-pejsek-s-kocickou-slavili-vanoce/szjqjqy/"
+    "cs": "https://goout.net/cs/jak-pejsek-s-kocickou-slavili-vanoce/szkqjqy/"
    },
    "dates": [
     {
-     "start": "2026-12-19T15:30",
+     "start": "2026-12-19T14:30",
      "end": "2026-12-19T23:59"
     }
    ],
@@ -3544,7 +3523,10 @@
    "lat": 49.9756,
    "lng": 14.3962,
    "cat": "kids",
-   "free": true
+   "free": true,
+   "also": [
+    "goout"
+   ]
   },
   {
    "id": "prague.eu:jazz-harmony-collective",
@@ -3627,6 +3609,29 @@
    "lat": 50.0906,
    "lng": 14.4101,
    "cat": "city",
+   "free": true
+  },
+  {
+   "id": "crossclub:8739-sundej-se-sunday",
+   "source": "crossclub",
+   "name": {
+    "cs": "Sundej Se Sunday"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8739-sundej-se-sunday/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-20T22:00",
+     "end": "2026-12-20T22:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
    "free": true
   },
   {
