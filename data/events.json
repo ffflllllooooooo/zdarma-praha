@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:11+01:00",
+ "generated": "2026-12-08T15:17+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,177 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "artmap:54945",
-   "source": "artmap",
-   "name": {
-    "cs": "Jan Solpera: …aby se slovo stalo obrazem"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/jan-solpera-aby-se-slovo-stalo-obrazem"
-   },
-   "dates": [
-    {
-     "start": "2026-12-07T16:00",
-     "end": "2026-12-07T17:30"
-    }
-   ],
-   "venue": "Vysoká škola uměleckoprůmyslová v Praze",
-   "area": "Praha 1",
-   "lat": 50.0886481,
-   "lng": 14.4149321,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54757",
-   "source": "artmap",
-   "name": {
-    "cs": "Petr Blažek o Lennonově zdi"
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/petr-blazek-o-lennonove-zdi"
-   },
-   "dates": [
-    {
-     "start": "2026-12-07T16:30",
-     "end": "2026-12-07T18:00"
-    }
-   ],
-   "venue": "Open House Praha",
-   "area": "Praha 1",
-   "lat": 50.0860717,
-   "lng": 14.4060678,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54761",
-   "source": "artmap",
-   "name": {
-    "cs": "Brutalistická architektura VIII."
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/brutalisticka-architektura-viii-3"
-   },
-   "dates": [
-    {
-     "start": "2026-12-07T16:30",
-     "end": "2026-12-07T18:00"
-    }
-   ],
-   "venue": "Open House Praha",
-   "area": "Praha 4",
-   "lat": 50.0439201,
-   "lng": 14.4499786,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "goout:9617161",
-   "source": "goout",
-   "name": {
-    "cs": "Filozofie v galerii"
-   },
-   "summary": {
-    "cs": "*Nechte se uměleckými díly vybídnout k filozofickému dialogu.* V kulisách probíhající výstavy budeme společně diskutovat nad problematikou sociálního vyloučení. Žádné předchozí znalosti filozofie nejsou nutné. Setkání je otevřeno všem, kteří se nebojí klást otázky a hledají prostor pro dialog."
-   },
-   "url": {
-    "cs": "https://goout.net/cs/filozofie-v-galerii/szllmpy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-07T18:00",
-     "end": "2026-12-07T23:59"
-    }
-   ],
-   "venue": "Atrium Žižkov",
-   "area": "Praha 3 – Žižkov",
-   "lat": 50.0817,
-   "lng": 14.4528,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "goout:9621117",
-   "source": "goout",
-   "name": {
-    "cs": "Rozmanitost na obrazovce i mimo ni: Jak Star Trek vytvořil obraz moderního fandomu"
-   },
-   "summary": {
-    "cs": "První série Star Treku měla premiéru před šedesáti lety a záhy lámala bariéry na televizních obrazovkách i mezi diváky. Návyky, tvorba i genderové zastoupení samozvaných Trekkies zcela změnily pohled na roli fanynek a fanoušků v mediálním ekosystému a přispěly k vzniku samostatného oboru fan studies. Fanfikce, ziny i cosplay, vše co dnes patří ke kultuře tzv. fandomu, bude probírat publicista…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/rozmanitost-na-obrazovce-i-mimo-ni-jak-star-trek-vytvoril-obraz-moderniho/szrtspy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-07T19:00",
-     "end": "2026-12-07T23:59"
-    }
-   ],
-   "venue": "Kampus Hybernská",
-   "area": "Praha 1 – Nové Město",
-   "lat": 50.0871,
-   "lng": 14.4299,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "goout:9610622",
-   "source": "goout",
-   "name": {
-    "cs": "Po stopách Richarda Strausse"
-   },
-   "summary": {
-    "cs": "Účinkující: Akademie komorní hudby - Tomáš Jamník – violoncello Program: Richard Strauss (1864–1949) - Capriccio - Metamorfózy (arr. smyčcový septet)"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/po-stopach-richarda-strausse/szwybpy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-07T19:00",
-     "end": "2026-12-07T23:59"
-    }
-   ],
-   "venue": "HAMU",
-   "area": "Praha 1 – Malá Strana",
-   "lat": 50.0882,
-   "lng": 14.4021,
-   "cat": "music",
-   "free": true
-  },
-  {
-   "id": "crossclub:8742-los-tekkenos",
-   "source": "crossclub",
-   "name": {
-    "cs": "Los Tekkenos"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8742-los-tekkenos/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-07T20:00",
-     "end": "2026-12-07T20:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -1457,6 +1286,81 @@
    "lat": 50.0891,
    "lng": 14.3969,
    "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "artmap:55051",
+   "source": "artmap",
+   "name": {
+    "cs": "Vánoční bazar Archivu výtvarného umění"
+   },
+   "summary": {
+    "cs": "Kresba a grafika"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/vanocni-bazar-archivu-vytvarneho-umeni"
+   },
+   "dates": [
+    {
+     "start": "2026-12-10T15:00",
+     "end": "2026-12-10T20:00"
+    }
+   ],
+   "venue": "Archiv výtvarného umění",
+   "area": "Praha 4 – Nusle",
+   "lat": 50.0627351,
+   "lng": 14.437836,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "artmap:55053",
+   "source": "artmap",
+   "name": {
+    "cs": "Convict – VNĚ"
+   },
+   "summary": {
+    "cs": "Malba, Současné umění"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/convict-vne-10-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-10T16:00",
+     "end": "2026-12-10T16:00"
+    }
+   ],
+   "venue": "Capacitas Statua Policlinica",
+   "area": "Praha 5",
+   "lat": 50.0741008,
+   "lng": 14.3410469,
+   "cat": "opening",
+   "free": true
+  },
+  {
+   "id": "artmap:55055",
+   "source": "artmap",
+   "name": {
+    "cs": "Negativy z popelnice 1900–1945"
+   },
+   "summary": {
+    "cs": "Fotografie"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/negativy-z-popelnice-1900-1945-11-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-10T17:00",
+     "end": "2026-12-10T17:00"
+    }
+   ],
+   "venue": "Capacitas Statua Policlinica",
+   "area": "Praha 5",
+   "lat": 50.0741008,
+   "lng": 14.3410469,
+   "cat": "opening",
    "free": true
   },
   {
@@ -3816,6 +3720,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8754-dnb-night",
+   "source": "crossclub",
+   "name": {
+    "cs": "Dnb Night"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8754-dnb-night/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-22T20:00",
+     "end": "2026-12-22T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "punctum:night-of-the-living-dead-1968@punctum.cz",
    "source": "punctum",
    "name": {
@@ -3856,8 +3783,8 @@
    "image": "https://cdn.praguecitytourism.city/2024/12/30101524/PCT_Lide-DSC_2751.jpg",
    "dates": [
     {
-     "end": "2027-01-06T23:59",
-     "start": "2027-01-06T15:00"
+     "start": "2027-01-06T15:00",
+     "end": "2027-01-06T23:59"
     }
    ],
    "venue": null,
