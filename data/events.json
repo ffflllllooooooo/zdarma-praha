@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:30+01:00",
+ "generated": "2026-12-10T19:01+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,529 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9574879",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – V galerii se skicákem: 1796–1918: Umění dlouhého století"
-   },
-   "summary": {
-    "cs": "Přijďte si prohlédnout bohatou škálu uměleckých přístupů moderního a současného umění. Ponořte se i v rámci skupiny do svého světa, kde je prostor a čas dívat se a tvořit. Objevujte. Skicujte v expozici 1796–1918: Umění dlouhého století Ve Veletržním paláci nyní nabízíme unikátní triptych výstav 19.-21. století. Na trojici výstav navazujeme nabídkou vzdělávacích programů V galerii se skicákem.…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-v-galerii-se-skicakem-1796-1918-umeni-dlouheho-stoleti/szeutmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T10:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9574818",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Po stopách sv. Anežky"
-   },
-   "summary": {
-    "cs": "Kdo byla svatá Anežka, k jakému rodu patřila, proč se stala řeholnicí a jak se žilo za zdmi kláštera? Odpovědi nejen na tyto otázky se děti dozvědí při prohlídce s lektorem, ale především při samostatné pátrací hře. Program žáky seznámí s prvky románské a gotické architektury a s jednotlivými částmi kláštera. Kromě prohlídky unikátních klášterních prostor je možno navštívit i nově otevřené…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-po-stopach-sv-anezky/szsrtmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T10:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Anežský klášter",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.092,
-   "lng": 14.4235,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9539238",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Proč slavíme Vánoce?"
-   },
-   "summary": {
-    "cs": "Při povídání o nejkrásnějších svátcích v roce budeme hledat odpovědi na otázky, proč se Bůh rozhodl poslat na svět svého jediného Syna, jak se Panna Maria dozvěděla, že se jí narodí Ježíšek, z čeho mu sv. Josef ušil plenku a mnoho dalšího. Pokusíme se porozumět symbolům ve výtvarných dílech tak, jak jim rozuměli lidé v době středověku a porovnáme, jak se slavily Vánoce v dávných dobách, a jak je…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-proc-slavime-vanoce/szntmky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T10:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Anežský klášter",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.092,
-   "lng": 14.4235,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533468",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Hmota mluví"
-   },
-   "summary": {
-    "cs": "Mluví stavby? Možná víc, než si myslíme. Architektura k nám promlouvá skrze tvar, hmotu i prostor – ovlivňuje naše smysly, emoce i to, jak vnímáme společnost a jednotlivé epochy. V tvůrčím workshopu se zaměříme na základní principy architektonické tvorby – vztah hmoty, materiálu a prostoru – a jejich vliv na to, jak architekturu prožíváme. Vyzkoušíte si tvarovat hmotu po svém, experimentovat s…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-hmota-mluvi/szsndky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T10:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533428",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Co si šeptají andělé"
-   },
-   "summary": {
-    "cs": "S postavami andělů se mezi „Starými mistry“ setkáváme velmi často. O čem si povídají, jací jsou a jak vypadají? Porozumíme němé řeči jejich gest a výrazů? V ateliéru stvoříme své vlastní andělské bytosti. Program je možné rozšířit o vánoční tématiku. **Cíl programu:** - Cílem programu je nalézt andělské bytosti v jednotlivých slohových obdobích a rozpoznat jejích charakteristické znaky. -…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-co-si-septaji-andele/szdmdky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T10:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "artmap:54839",
-   "source": "artmap",
-   "name": {
-    "cs": "Vladimír Kokolia – Dogma"
-   },
-   "summary": {
-    "cs": "Malba"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/vladimir-kokolia-dogma-9-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T18:00"
-    }
-   ],
-   "venue": "Centrum současného umění DOX",
-   "area": "Praha 7",
-   "lat": 50.1067812,
-   "lng": 14.4470411,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54468",
-   "source": "artmap",
-   "name": {
-    "cs": "Peter Watkins – Fifth Chair"
-   },
-   "summary": {
-    "cs": "Fotografie"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/peter-watkins-fifth-chair-2026-12-09-1800"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T18:00"
-    }
-   ],
-   "venue": "Ateliér Josefa Sudka",
-   "area": "Praha 1",
-   "lat": 50.082546,
-   "lng": 14.404989,
-   "cat": "opening",
-   "free": true
-  },
-  {
-   "id": "artmap:54988",
-   "source": "artmap",
-   "name": {
-    "cs": "Dcery povodně"
-   },
-   "summary": {
-    "cs": "Video, Současné umění"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/dcery-povodne-9-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T18:00"
-    }
-   ],
-   "venue": "Fotograf Zone",
-   "area": "Praha 1",
-   "lat": 50.080004,
-   "lng": 14.422058,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54996",
-   "source": "artmap",
-   "name": {
-    "cs": "Michal Cimala – Trafačka Primo Ultimo"
-   },
-   "summary": {
-    "cs": "Malba"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/michal-cimala-trafacka-primo-ultimo-9-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T19:00"
-    }
-   ],
-   "venue": "Galerie Prostora",
-   "area": "Praha 2",
-   "lat": 50.0754912,
-   "lng": 14.4389497,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:55013",
-   "source": "artmap",
-   "name": {
-    "cs": "Evžen Šimera – Elementární vrstvy"
-   },
-   "summary": {
-    "cs": "Malba"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/evzen-simera-elementarni-vrstvy-2"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T18:00"
-    }
-   ],
-   "venue": "Etcetera Art",
-   "area": "Praha 1",
-   "lat": 50.0835926,
-   "lng": 14.4134719,
-   "cat": "opening",
-   "free": true
-  },
-  {
-   "id": "artmap:55015",
-   "source": "artmap",
-   "name": {
-    "cs": "Jiří Načeradský – O kudlankách a lidech"
-   },
-   "summary": {
-    "cs": "Malba"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/jiri-naceradsky-o-kudlankach-a-lidech-2"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T18:00"
-    }
-   ],
-   "venue": "Etcetera Art",
-   "area": "Praha 1",
-   "lat": 50.0835926,
-   "lng": 14.4134719,
-   "cat": "opening",
-   "free": true
-  },
-  {
-   "id": "petrohradska:6593739b-3d18-415e-b0d2-4f263bb8598c",
-   "source": "petrohradska",
-   "name": {
-    "cs": "Christmas Special: Noise Kitchen Open Jam #30"
-   },
-   "summary": {
-    "cs": "Dobrovolné"
-   },
-   "url": {
-    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/6593739b-3d18-415e-b0d2-4f263bb8598c"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T22:00"
-    }
-   ],
-   "venue": "Petrohradská kolektiv — Kino",
-   "area": "Vršovice",
-   "lat": null,
-   "lng": null,
-   "cat": "music",
-   "free": "donation"
-  },
-  {
-   "id": "goout:9612612",
-   "source": "goout",
-   "name": {
-    "cs": "All You Can Read s Barborou Bírovou"
-   },
-   "summary": {
-    "cs": "Je bydlení základním právem, nebo zbožím? A jak podoba měst ovlivňuje, kdo v nich může žít? Barbora Bírová, ředitelka Platformy pro sociální bydlení, představí své osobní „ochutnávkové menu“ knih, které otevírají otázky dostupnosti bydlení, bezdomovectví a sociální spravedlnosti ve městech. Provede nás knihami své volby od praktické příručky Obce bez bytové nouze: Jak na to?, na níž se sama…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/all-you-can-read-s-barborou-birovou/szmefpy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T19:30"
-    }
-   ],
-   "venue": "CAMP – Centrum architektury a městského plánování",
-   "area": "Praha 8 – Karlín",
-   "lat": 50.0929,
-   "lng": 14.4435,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "goout:9621157",
-   "source": "goout",
-   "name": {
-    "cs": "Annette Messager: Křest katalogu"
-   },
-   "summary": {
-    "cs": "**Slavnostní křest unikátního katalogu k výstavě *Annette Messager: Tragikomedie* za osobní účasti umělkyně.** Publikace přináší kromě bohaté fotografické dokumentace výstavy kurátorský text Christelle Havranek a Thea Carnegyho-Tana, esej spisovatelky a filozofky Léy Veinstein a rozsáhlý rozhovor s Annette Messager. Příspěvky přibližují zásadní témata tvorby umělkyně – paměť, dětství,…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/annette-messager-krest-katalogu/szhvspy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Kunsthalle Praha",
-   "area": "Praha 1",
-   "lat": 50.0923,
-   "lng": 14.4096,
-   "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9561516",
-   "source": "goout",
-   "name": {
-    "cs": "České unitářství"
-   },
-   "summary": {
-    "cs": "Unitářství je náboženský a filozofický směr, který má své kořeny již v pozdní době antické, a který se v polovině 16. století oddělil z procesu reformace. Autor, Mgr. Tomáš Herajt, se v rámci své přednášky zaměří především na vznik unitářské náboženské společnosti UNITARIA v Československu po 1. světové válce. Seznámí nás také s významnými osobnostmi československého unitářství a uvede možné…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/ceske-unitarstvi/szqkxly/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Česká genealogická a heraldická společnost",
-   "area": "Praha",
-   "lat": 50.0453,
-   "lng": 14.3166,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "artmap:54864",
-   "source": "artmap",
-   "name": {
-    "cs": "Martin Zetová – Všichni jsme stejně staří"
-   },
-   "summary": {
-    "cs": "Kresba a grafika"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/martin-zetova-vsichni-jsme-stejne-stari-9-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:30",
-     "end": "2026-12-09T20:00"
-    }
-   ],
-   "venue": "Kampus Hybernská",
-   "area": "Praha 1",
-   "lat": 50.0870578,
-   "lng": 14.429897,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:55017",
-   "source": "artmap",
-   "name": {
-    "cs": "Aneta Beranová – Široký úsměv"
-   },
-   "summary": {
-    "cs": "Malba, Socha a objekt"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/aneta-beranova-siroky-usmev-2"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T18:30",
-     "end": "2026-12-09T18:30"
-    }
-   ],
-   "venue": "Galerie Jatka78",
-   "area": "Praha 7",
-   "lat": 50.1001136,
-   "lng": 14.4465109,
-   "cat": "opening",
-   "free": true
-  },
-  {
-   "id": "goout:9622458",
-   "source": "goout",
-   "name": {
-    "cs": "RP uvádí"
-   },
-   "summary": {
-    "cs": "Rubrika „RP uvádí“ Revue Prostor dává místo odvážným hlasům – debutujícímu nebo nově publikujícímu básnictvu a prozaictvu. Naživo se potkáváme nad jejich texty v Čítárně Kampusu Hybernská. Čtoucí: Eliška Nagyová, Andrea Selzerová a Karolína Volfíková. Čestným hostem večera je Vojtěch Vacek. Literární večery v dramaturgii redakce revue Prostor v Čítárně HYB4 jsou realizovány s finanční podporou…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/rp-uvadi/szixupy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T19:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Kampus Hybernská",
-   "area": "Praha 1 – Nové Město",
-   "lat": 50.0871,
-   "lng": 14.4299,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "goout:9621158",
-   "source": "goout",
-   "name": {
-    "cs": "Performance s Alicí Koubovou a Miřenkou Čechovou (ENG)"
-   },
-   "summary": {
-    "cs": "Účastníci a účastnice mají možnost zažít výstavu Tragikomedie jinak. Během performance filozofky Alice Koubové a tanečnice, choreografky a spisovatelky Miřenky Čechové si prohlédnou výstavu a absolvují sérii tematických zastávek. Ty se zaměří na napětí přítomná v současné společnosti, jako jsou moc a bezmoc, jedinec a systém, žena a muž nebo život a smrt. Verbální zachycení témat se bude…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/performance-s-alici-koubovou-a-mirenkou-cechovou-eng/szivspy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T19:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Kunsthalle Praha",
-   "area": "Praha 1",
-   "lat": 50.0923,
-   "lng": 14.4096,
-   "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9617787",
-   "source": "goout",
-   "name": {
-    "cs": "Křest knihy ROXY: Kopneš do plechovky a dva dny se tančí"
-   },
-   "summary": {
-    "cs": "Křest knihy Roxy *Kopneš do plechovky a dva dny se tančí* proběhne 9. prosince 2026."
-   },
-   "url": {
-    "cs": "https://goout.net/cs/krest-knihy-roxy-kopnes-do-plechovky-a-dva-dny-se-tanci/szmlnpy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T19:00",
-     "end": "2026-12-09T23:59"
-    }
-   ],
-   "venue": "Roxy",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.09,
-   "lng": 14.4241,
-   "cat": "talk",
-   "free": true
-  },
-  {
-   "id": "crossclub:8744-young-rock-night-techno-after",
-   "source": "crossclub",
-   "name": {
-    "cs": "Young Rock Night & Techno After"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8744-young-rock-night-techno-after/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-09T19:30",
-     "end": "2026-12-09T19:30"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -1177,14 +654,14 @@
    "free": true
   },
   {
-   "id": "crossclub:8745-dnb-night",
+   "id": "crossclub:8745-nightshift-dnb-night",
    "source": "crossclub",
    "name": {
-    "cs": "Dnb Night"
+    "cs": "Nightshift Dnb Night"
    },
    "summary": {},
    "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8745-dnb-night/"
+    "cs": "https://www.crossclub.cz/cs/program/8745-nightshift-dnb-night/"
    },
    "dates": [
     {
@@ -1916,6 +1393,31 @@
    "lng": 14.427751,
    "cat": "talk",
    "free": "likely"
+  },
+  {
+   "id": "artmap:55100",
+   "source": "artmap",
+   "name": {
+    "cs": "Šimon Sýkora – Salt & Haze"
+   },
+   "summary": {
+    "cs": "Malba, Současné umění"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/simon-sykora-salt-haze-15-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-15T18:00",
+     "end": "2026-12-15T18:00"
+    }
+   ],
+   "venue": "Clauda",
+   "area": "Praha 7",
+   "lat": 50.0979083,
+   "lng": 14.4336783,
+   "cat": "opening",
+   "free": true
   },
   {
    "id": "goout:9630353",
@@ -2655,14 +2157,14 @@
    "free": true
   },
   {
-   "id": "crossclub:8751-rage-dnb-night",
+   "id": "crossclub:8751-rage-dnb-night-premiera-tezky-zivot-v-usti",
    "source": "crossclub",
    "name": {
-    "cs": "Rage Dnb Night"
+    "cs": "Rage Dnb Night & Premiéra: Těžký Život V Ústí"
    },
    "summary": {},
    "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8751-rage-dnb-night/"
+    "cs": "https://www.crossclub.cz/cs/program/8751-rage-dnb-night-premiera-tezky-zivot-v-usti/"
    },
    "dates": [
     {
@@ -2675,7 +2177,7 @@
    "lat": null,
    "lng": null,
    "cat": "club",
-   "free": true
+   "free": "donation"
   },
   {
    "id": "goout:9574878",
@@ -3441,6 +2943,29 @@
    "lng": null,
    "cat": "music",
    "free": "donation"
+  },
+  {
+   "id": "artmap:55097",
+   "source": "artmap",
+   "name": {
+    "cs": "Mark Ther – Puck"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/mark-ther-puck-12-1"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T18:00",
+     "end": "2027-01-12T18:00"
+    }
+   ],
+   "venue": "Galerie Kuzebauch",
+   "area": "Praha 6",
+   "lat": 50.081865,
+   "lng": 14.36069,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "artmap:55068",
