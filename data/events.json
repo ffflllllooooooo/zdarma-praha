@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:24+01:00",
+ "generated": "2026-12-12T19:01+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,240 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9574876",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – V galerii se skicákem: 1918–1938: První republika"
-   },
-   "summary": {
-    "cs": "Přijďte si prohlédnout bohatou škálu uměleckých přístupů moderního a současného umění. Ponořte se i v rámci skupiny do svého světa, kde je prostor a čas dívat se a tvořit. Objevujte. Skicujte v expozici 1918–1938: První republika. Ve Veletržním paláci nyní nabízíme unikátní triptych výstav 19.-21. století. Na trojici výstav navazujeme nabídkou vzdělávacích programů V galerii se skicákem. Jedná…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-v-galerii-se-skicakem-1918-1938-prvni-republika/szbutmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-11T10:00",
-     "end": "2026-12-11T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true,
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "goout:9574868",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Silák Herakles"
-   },
-   "summary": {
-    "cs": "Už jste někdy číhali skrytí v přírodě s nastraženýma ušima a očima na stopkách? V takových chvílích vnímáme i ty nejtišší zvuky z okolí a naše představivost pracuje naplno. Zveme vás na výpravu do starověkého Řecka, plného mýtů a pověstí. Setkáme se s velkým hrdinou Heraklem ve chvíli nejhlubšího soustředění. Jaký je jeho příběh a cesta? Co asi v dálce pozoruje? A kdo nebo co pozoruje jeho?…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-silak-herakles/szsttmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-11T10:00",
-     "end": "2026-12-11T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9539235",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Proč slavíme Vánoce?"
-   },
-   "summary": {
-    "cs": "Při povídání o nejkrásnějších svátcích v roce budeme hledat odpovědi na otázky, proč se Bůh rozhodl poslat na svět svého jediného Syna, jak se Panna Maria dozvěděla, že se jí narodí Ježíšek, z čeho mu sv. Josef ušil plenku a mnoho dalšího. Pokusíme se porozumět symbolům ve výtvarných dílech tak, jak jim rozuměli lidé v době středověku a porovnáme, jak se slavily Vánoce v dávných dobách, a jak je…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-proc-slavime-vanoce/szktmky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-11T10:00",
-     "end": "2026-12-11T23:59"
-    }
-   ],
-   "venue": "Anežský klášter",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.092,
-   "lng": 14.4235,
-   "cat": "kids",
-   "free": true,
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "goout:9533549",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Vítejte v galerii"
-   },
-   "summary": {
-    "cs": "Nechme společně zaznít otázku „Co je to galerie?“ a v průběhu programu na ni hledejme odpověď. V rolích přátel umění a učenců se vydáme po stopách jejího vzniku a smyslu v proměnách času. Společně prozkoumáme, co všechno můžeme v galerii vidět, kdo ji navštěvuje a k čemu takové místo vlastně slouží. Založíme galerii a obohatíme ji o umělecké žánry, jako jsou portrét, krajinomalba a zátiší.…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-vitejte-v-galerii/szyqdky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-11T10:00",
-     "end": "2026-12-11T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533442",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Z pohádky do pohádky"
-   },
-   "summary": {
-    "cs": "Jak sv. Martin rozpůlil svůj plášť, jak sv. Jeroným ochočil lva a další poutavé příběhy, oblíbené ve starém umění. Učíme se číst obrazy a sestavujeme vlastní příběhy. Pozorujeme, vyprávíme, vymýšlíme a kreslíme. **Cíl programu:** - vést žáky k dialogu na základě vizuálního vjemu a osobních zkušenost - rozvinout schopnost vnímání detailů i celku vybraných děl - podpořit obrazotvornost žáků při…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-z-pohadky-do-pohadky/szrmdky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-11T10:00",
-     "end": "2026-12-11T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9574856",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Tajemství ptačího stromu"
-   },
-   "summary": {
-    "cs": "Zdánlivě klidný obraz Václava Vavřince Reinera Ptactvo v krajině s výrovkou skrývá dramatický děj a jisté morální poselství. Podaří se nám je společně najít? Náladu krajinné scenérie přiblíží hlasy ptáků. Zkoumání ptačích motivů a jejich symboliky doplní společná tvorba koláže v ateliéru. **Cíl programu:** - program s výtvarnou dílnou rozvíjí představivost, kombinační schopnosti a logické…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-tajemstvi-ptaciho-stromu/szgttmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-11T11:00",
-     "end": "2026-12-11T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533434",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Okem renesance"
-   },
-   "summary": {
-    "cs": "Pojďte s tužkou v ruce zkoumat principy renesančního umění ve Schwarzenberském paláci. Jak se rozvoj humanitních věd, s důrazem na individualitu člověka, promítl do umění Albrechta Dürera nebo Lucase Cranacha? Dá se krása spočítat? Co je prostorová perspektiva a jakou roli hraje v obraze symetrie? Vše okusíme prostřednictvím vlastní tvorby mezi obrazy. **Cíl programu:** - rozpoznat základní…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-okem-renesance/szjmdky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-11T12:00",
-     "end": "2026-12-11T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9628373",
-   "source": "goout",
-   "name": {
-    "cs": "KLUB PŘÁTEL: Vánoční motivy v dílech starých mistrů"
-   },
-   "summary": {
-    "cs": "*KLUB PŘÁTEL: Vánoční motivy v dílech starých mistrů*"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/klub-pratel-vanocni-motivy-v-dilech-starych-mistru/szxjfqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-11T16:30",
-     "end": "2026-12-11T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "art",
-   "free": true,
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "goout:9612611",
-   "source": "goout",
-   "name": {
-    "cs": "Power to Renovation & My House Is Dying"
-   },
-   "summary": {
-    "cs": "Power to Renovation & My House Is Dying Co všechno mizí s demolicí? Každou minutu přijde Evropa o jednu budovu. S jejím zbouráním přicházejí nazmar nejen stavební materiály a energie vložená do výstavby, ale zanikají také příběhy, vzpomínky a dostupné bydlení. Filmy Power to Renovation a My House is Dying zkoumají, zda je demolice vždy nezbytnou součástí stavebního rozvoje, a představují…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/power-to-renovation-and-my-house-is-dying/szlefpy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-11T18:00",
-     "end": "2026-12-11T20:00"
-    }
-   ],
-   "venue": "CAMP – Centrum architektury a městského plánování",
-   "area": "Praha 8 – Karlín",
-   "lat": 50.0929,
-   "lng": 14.4435,
-   "cat": "city",
    "free": true
   },
   {
@@ -870,6 +636,31 @@
    "free": true
   },
   {
+   "id": "artmap:55106",
+   "source": "artmap",
+   "name": {
+    "cs": "Milada Schmidtová Čermáková – Ukládat své sny a touhy do obrázků, do slov"
+   },
+   "summary": {
+    "cs": "Malba, Kresba a grafika"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/milada-schmidtova-cermakova-ukladat-sve-sny-a-touhy-do-obrazku-do-slov-15-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-15T18:00",
+     "end": "2026-12-15T19:00"
+    }
+   ],
+   "venue": "GHMP Zvon",
+   "area": "Praha 1",
+   "lat": 50.0877663,
+   "lng": 14.4218703,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "goout:9630353",
    "source": "goout",
    "name": {
@@ -1227,6 +1018,31 @@
    "lat": 50.0923,
    "lng": 14.4096,
    "cat": "art",
+   "free": true
+  },
+  {
+   "id": "artmap:55108",
+   "source": "artmap",
+   "name": {
+    "cs": "Chromatic Presence"
+   },
+   "summary": {
+    "cs": "Malba"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/chromatic-presence-2"
+   },
+   "dates": [
+    {
+     "start": "2026-12-16T18:00",
+     "end": "2026-12-16T18:00"
+    }
+   ],
+   "venue": "JSP Art Gallery",
+   "area": "Praha 1 – Malá Strana",
+   "lat": 50.0867621,
+   "lng": 14.4060497,
+   "cat": "opening",
    "free": true
   },
   {
@@ -1958,6 +1774,31 @@
    "also": [
     "goout"
    ]
+  },
+  {
+   "id": "artmap:55122",
+   "source": "artmap",
+   "name": {
+    "cs": "Infinite Frontiers"
+   },
+   "summary": {
+    "cs": "Video, Současné umění"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/infinite-frontiers-19-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-19T18:00",
+     "end": "2026-12-19T18:00"
+    }
+   ],
+   "venue": "Galerie AMU",
+   "area": "Praha 1",
+   "lat": 50.088685,
+   "lng": 14.403116,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "prague.eu:jazz-harmony-collective",
