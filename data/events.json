@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:01+01:00",
+ "generated": "2026-12-13T18:30+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,135 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9630316",
-   "source": "goout",
-   "name": {
-    "cs": "Jízdy zvláštním vlakem Masarykovo nádraží – Bubny a zpět"
-   },
-   "summary": {
-    "cs": "Se začátkem nového jízdního řádu, tedy od 13. prosince, se na Masarykově nádraží otevřou první dokončená nástupiště. Ještě než k nim začnou jezdit pravidelné spoje, máte možnost vyzkoušet si je jako cestující zvláštního vlaku, který vás zaveze na nejmodernější nádraží v metropoli – do stanice Praha-Bubny. Projeďte se po zrekonstruovaném Negrelliho viaduktu a vychutnejte si jedinečné panorama…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/jizdy-zvlastnim-vlakem-masarykovo-nadrazi-bubny-a-zpet/szqmiqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-12T00:00",
-     "end": "2026-12-12T23:59"
-    }
-   ],
-   "venue": "Masarykovo nádraží",
-   "area": "Praha",
-   "lat": 50.0875,
-   "lng": 14.4327,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "prague.eu:farmarske-trhy-na-kulataku",
-   "source": "prague.eu",
-   "name": {
-    "cs": "Farmářské trhy na Kulaťáku"
-   },
-   "summary": {
-    "cs": "Farmářský trh Kulaťák patří k největším pravidelným trhům v Praze a dlouhodobě nabízí kvalitní produkty od českých farmářů a výrobců. Od začátku března vždy v sobotu proměňuje Vítězné náměstí v příjemné místo plné sezónních chutí a sousedské atmosféry. Každý týden zde pořídíte čerstvé ovoce a zeleninu, pečivo, maso, ryby, sýry, květiny i další produkty s jasným původem, doplněné o pestrý street food a vybrané zahraniční delikatesy.   "
-   },
-   "url": {
-    "cs": "https://prague.eu/cs/akce/farmarske-trhy-na-kulataku/",
-    "en": "https://prague.eu/en/akce/farmers-markets-at-kulatak-vitezne-namesti/"
-   },
-   "image": "https://cdn.praguecitytourism.city/2024/12/15122142/481086264_1041559144679445_6937361057754772119_n.jpg",
-   "dates": [
-    {
-     "end": "2026-12-12T14:00",
-     "start": "2026-12-12T08:00"
-    },
-    {
-     "end": "2026-12-19T14:00",
-     "start": "2026-12-19T08:00"
-    }
-   ],
-   "venue": "Farmářské trhy na Kulaťáku",
-   "area": "Dejvice",
-   "lat": 50.10155087680153,
-   "lng": 14.393436381861893,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "crossclub:8747-anarchisticky-vecirek-knihy",
-   "source": "crossclub",
-   "name": {
-    "cs": "Anarchistický Večírek Knihy"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8747-anarchisticky-vecirek-knihy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-12T14:00",
-     "end": "2026-12-12T14:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
-   "free": true
-  },
-  {
-   "id": "goout:9631428",
-   "source": "goout",
-   "name": {
-    "cs": "Santova kouzelná dílna"
-   },
-   "summary": {
-    "cs": "Když se devítileté Mari ztratí vánoční seznam přání a objeví se záhadná rukavice, vydá se spolu se svým otcem a odvážnou babičkou na kouzelnou cestu do Santovy dílny. Během napínavého dobrodružství plného sněhu, humoru a nečekaných překážek zjistí, že skutečné kouzlo Vánoc se neskrývá v dárcích, ale v rodině, lásce a víře jeden v druhého. Hřejivý vánoční film pro děti i rodiče, který přinese tu…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/santova-kouzelna-dilna/szdhkqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-12T14:00",
-     "end": "2026-12-12T23:59"
-    }
-   ],
-   "venue": "Kino Dlabačov",
-   "area": "Praha 6 – Břevnov",
-   "lat": 50.0854,
-   "lng": 14.3796,
-   "cat": "film",
-   "free": true
-  },
-  {
-   "id": "goout:9605088",
-   "source": "goout",
-   "name": {
-    "cs": "Sklizeň"
-   },
-   "summary": {
-    "cs": "V bezejmenné anglické vesnici, kdesi na pomezí historie a podobenství, se během sedmi dní začíná rozpadat svět, který po generace utvářel život místního společenství. Walter Thirsk, bývalý měšťan, který našel domov mezi vesničany, a jeho přítel Charles Kent, místní statkář, sledují, jak do jejich uzavřeného světa pronikají cizí lidé, nové pořádky a představa půdy jako soukromého majetku a zdroje…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/sklizen/szndsoy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-12T20:00",
-     "end": "2026-12-12T23:59"
-    }
-   ],
-   "venue": "Kino Ponrepo",
-   "area": "Praha 1",
-   "lat": 50.0832,
-   "lng": 14.4177,
-   "cat": "city",
    "free": true
   },
   {
@@ -1748,6 +1619,33 @@
    "free": true
   },
   {
+   "id": "prague.eu:farmarske-trhy-na-kulataku",
+   "source": "prague.eu",
+   "name": {
+    "cs": "Farmářské trhy na Kulaťáku"
+   },
+   "summary": {
+    "cs": "Farmářský trh Kulaťák patří k největším pravidelným trhům v Praze a dlouhodobě nabízí kvalitní produkty od českých farmářů a výrobců. Od začátku března vždy v sobotu proměňuje Vítězné náměstí v příjemné místo plné sezónních chutí a sousedské atmosféry. Každý týden zde pořídíte čerstvé ovoce a zeleninu, pečivo, maso, ryby, sýry, květiny i další produkty s jasným původem, doplněné o pestrý street food a vybrané zahraniční delikatesy.   "
+   },
+   "url": {
+    "cs": "https://prague.eu/cs/akce/farmarske-trhy-na-kulataku/",
+    "en": "https://prague.eu/en/akce/farmers-markets-at-kulatak-vitezne-namesti/"
+   },
+   "image": "https://cdn.praguecitytourism.city/2024/12/15122142/481086264_1041559144679445_6937361057754772119_n.jpg",
+   "dates": [
+    {
+     "end": "2026-12-19T14:00",
+     "start": "2026-12-19T08:00"
+    }
+   ],
+   "venue": "Farmářské trhy na Kulaťáku",
+   "area": "Dejvice",
+   "lat": 50.10155087680153,
+   "lng": 14.393436381861893,
+   "cat": "city",
+   "free": true
+  },
+  {
    "id": "goout:9631035",
    "source": "goout",
    "name": {
@@ -2174,6 +2072,52 @@
     {
      "start": "2026-12-23T20:00",
      "end": "2026-12-23T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
+   "id": "crossclub:8740-sundej-se-sunday",
+   "source": "crossclub",
+   "name": {
+    "cs": "Sundej Se Sunday"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8740-sundej-se-sunday/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-27T22:00",
+     "end": "2026-12-27T22:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
+   "id": "crossclub:8731-los-tekkenos",
+   "source": "crossclub",
+   "name": {
+    "cs": "Los Tekkenos"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8731-los-tekkenos/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-28T20:00",
+     "end": "2026-12-28T20:00"
     }
    ],
    "venue": "Cross Club",
