@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:30+01:00",
+ "generated": "2026-12-14T20:01+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -102,82 +102,6 @@
    "free": true
   },
   {
-   "id": "goout:9630315",
-   "source": "goout",
-   "name": {
-    "cs": "Dernisáž kulaté výstavy Alena Kula: Z radosti, né ze strachu"
-   },
-   "summary": {
-    "cs": "Výstava nabízí fotografie pořízené do zrcadla, které vyprávějí příběhy. Autorské obrazy, které podporují nedokonalost. A limitovaná série šperků vytvořená jen pro tuto událost. Výstava je vyprávění autorky, že poslední roky tvoří jen z radosti a ne ze strachu. Částečná otevřená zpověď a zároveň oslava životního posunu. *\"Přijímám, že mohu dělat co mě baví a dělat to klidně jen proto, že mě to…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/dernisaz-kulate-vystavy-alena-kula-z-radosti-ne-ze-strachu/szpmiqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-13T18:00",
-     "end": "2026-12-13T23:59"
-    }
-   ],
-   "venue": "Vodárenská věž Letná",
-   "area": "Praha 7 – Letná",
-   "lat": 50.1002,
-   "lng": 14.4199,
-   "cat": "art",
-   "free": true
-  },
-  {
-   "id": "petrohradska:56ec77e3-b01a-467d-9772-cc262dbb6fee",
-   "source": "petrohradska",
-   "name": {
-    "cs": "AcaBDayTime 2 m3et 123"
-   },
-   "summary": {
-    "cs": "Večer bude protknutý hudebním programem sestaveným ze snové palety současné hudby, jednotlivé hudební projekty byly pozvány k volné přehlídce svých shows. K dispozici bude prostor pro drawing session pro antisocial times."
-   },
-   "url": {
-    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/56ec77e3-b01a-467d-9772-cc262dbb6fee"
-   },
-   "dates": [
-    {
-     "start": "2026-12-13T19:00",
-     "end": "2026-12-13T23:00"
-    }
-   ],
-   "venue": "Petrohradská kolektiv — Galerie",
-   "area": "Vršovice",
-   "lat": 50.0649,
-   "lng": 14.4523,
-   "cat": "city",
-   "free": "likely",
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "crossclub:8738-sundej-se-sunday",
-   "source": "crossclub",
-   "name": {
-    "cs": "Sundej Se Sunday"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8738-sundej-se-sunday/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-13T22:00",
-     "end": "2026-12-13T22:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
-   "free": true
-  },
-  {
    "id": "goout:9630120",
    "source": "goout",
    "name": {
@@ -199,6 +123,31 @@
    "area": "Praha 1",
    "lat": 50.0855,
    "lng": 14.4191,
+   "cat": "music",
+   "free": true
+  },
+  {
+   "id": "punctum:yoga-s-ivetou-nykodymovou-48@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "Yoga s Ivetou Nykodýmovou"
+   },
+   "summary": {
+    "en": "! nutná rezervace / reservation needed !V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00.Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně.Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-48"
+   },
+   "dates": [
+    {
+     "start": "2026-12-14T18:30",
+     "end": "2026-12-14T20:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
    "cat": "music",
    "free": true
   },
@@ -530,6 +479,31 @@
    "lng": 14.4218703,
    "cat": "talk",
    "free": "likely"
+  },
+  {
+   "id": "artmap:55135",
+   "source": "artmap",
+   "name": {
+    "cs": "IPUP – Hnízdo, vejce & ostrov"
+   },
+   "summary": {
+    "cs": "Živá akce, Architektura a urbanismus"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/ipup-hnizdo-vejce-ostrov"
+   },
+   "dates": [
+    {
+     "start": "2026-12-15T18:00",
+     "end": "2026-12-15T18:00"
+    }
+   ],
+   "venue": "Fuchs2",
+   "area": "Praha 7",
+   "lat": 50.0960903,
+   "lng": 14.4412859,
+   "cat": "opening",
+   "free": true
   },
   {
    "id": "goout:9630353",
@@ -917,6 +891,31 @@
    "free": true
   },
   {
+   "id": "artmap:55126",
+   "source": "artmap",
+   "name": {
+    "cs": "Kinga Kiełczyńska – Land for Land’s Sake"
+   },
+   "summary": {
+    "cs": "Socha a objekt, Video, Současné umění"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/kinga-kielczynska-land-for-lands-sake-2"
+   },
+   "dates": [
+    {
+     "start": "2026-12-16T18:00",
+     "end": "2026-12-16T20:00"
+    }
+   ],
+   "venue": "Entrance Gallery",
+   "area": "Praha 6 – Dejvice",
+   "lat": 50.094319190579,
+   "lng": 14.367778848393,
+   "cat": "opening",
+   "free": true
+  },
+  {
    "id": "artmap:55035",
    "source": "artmap",
    "name": {
@@ -1192,6 +1191,31 @@
    "lng": 14.4328,
    "cat": "kids",
    "free": true
+  },
+  {
+   "id": "artmap:55133",
+   "source": "artmap",
+   "name": {
+    "cs": "Martina Hozová – Nejistej podnik"
+   },
+   "summary": {
+    "cs": "Socha a objekt"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/martina-hozova-nejistej-podnik-2026-12-17-1800"
+   },
+   "dates": [
+    {
+     "start": "2026-12-17T18:00",
+     "end": "2026-12-17T18:00"
+    }
+   ],
+   "venue": "Nová galerie",
+   "area": "Praha 2",
+   "lat": 50.0791957,
+   "lng": 14.4356097,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "artmap:54507",
@@ -1830,6 +1854,54 @@
    "free": true
   },
   {
+   "id": "punctum:yoga-s-ivetou-nykodymovou-49@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "Yoga s Ivetou Nykodýmovou"
+   },
+   "summary": {
+    "en": "! nutná rezervace / reservation needed !V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00.Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně.Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-49"
+   },
+   "dates": [
+    {
+     "start": "2026-12-21T18:30",
+     "end": "2026-12-21T20:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
+   "free": true
+  },
+  {
+   "id": "petrohradska:d0e18207-62f6-4896-84a3-63db22c2cfdd",
+   "source": "petrohradska",
+   "name": {
+    "cs": "AB3 Rezidence Present: Sofie Gjuričová"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/d0e18207-62f6-4896-84a3-63db22c2cfdd"
+   },
+   "dates": [
+    {
+     "start": "2026-12-21T19:00",
+     "end": "2026-12-21T23:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Kino",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "city",
+   "free": "likely"
+  },
+  {
    "id": "goout:9576591",
    "source": "goout",
    "name": {
@@ -2228,6 +2300,85 @@
    "free": "likely"
   },
   {
+   "id": "artmap:55091",
+   "source": "artmap",
+   "name": {
+    "cs": "Samuel Kollárik – Phallic Illusion"
+   },
+   "summary": {
+    "cs": "Malba, Současné umění"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/samuel-kollarik-phallic-illusion-2027-01-14-1900"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T19:00",
+     "end": "2027-01-14T19:00"
+    }
+   ],
+   "venue": "Trafo Gallery",
+   "area": "Praha 7",
+   "lat": 50.105723,
+   "lng": 14.43256,
+   "cat": "opening",
+   "free": true
+  },
+  {
+   "id": "punctum:mster-no@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "Møster! (NO)"
+   },
+   "summary": {
+    "en": "VSTUPENKY / TICKETS https://goout.net/cs/moster/szwhdmyPrůkopnický psych-jazz namíchaný z vlivů Coltranea 60. let, Davise 70. let, Can, Soft Machine, ale i Stockhausena, Lucy Ferrariho či Fely KutihoNorskou psych-jazzovou skupinu Møster! vede saxofonista Kjetil Møster (např. The End s Matsem Gustafssonem, Eroica I zpěvačky Sofie Jernberg), kterého doplňují kytarista Hans Magnus „Snah“ Ryan…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/mster-no"
+   },
+   "dates": [
+    {
+     "start": "2027-01-31T19:30",
+     "end": "2027-01-31T22:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
+   "free": true
+  },
+  {
+   "id": "prague.eu:dyzajn-market-jaro",
+   "source": "prague.eu",
+   "name": {
+    "en": "Dyzajn market",
+    "cs": "Dyzajn market Jaro"
+   },
+   "summary": {
+    "en": "The next edition of this carefully curated design market will take place in early March at the Holešovice Market in Prague. Visitors can meet the designers and makers in person at every stall, so they know exactly who they are buying from. The market showcases fashion designers, jewellery makers, small producers of natural cosmetics, and creators of fashion and home accessories, as well as products ranging from porcelain, ceramics, backpacks and handbags to toys, candles and stationery. Dyzajn Market is not just a place to discover and shop for unique products, but also a space for meeting people and finding inspiration.",
+    "cs": "Další výběrový trh proběhne začátkem března v areálu Holešovické tržnice. U každého stánku se můžete potkat s autory naživo, víte tedy, od koho si výrobky kupujete. Prezentují se zde návrháři oblečení, šperkaři, drobní výrobci přírodní kosmetiky, tvůrci doplňků módních i bytových, produkty jako je porcelán, keramika, batohy, kabelky, hračky, svíčky, papírenské výrobky... Dyzajn market je nejen místem pro objevování a nákupy, ale i pro setkávání a inspiraci."
+   },
+   "url": {
+    "en": "https://prague.eu/en/akce/dyzajn-market-3/",
+    "cs": "https://prague.eu/cs/akce/dyzajn-market-jaro/"
+   },
+   "image": "https://cdn.praguecitytourism.city/2025/03/02105633/641326435_1348494220643228_470121301081062670_n.jpg",
+   "dates": [
+    {
+     "start": "2027-03-06T10:00",
+     "end": "2027-03-07T18:00"
+    }
+   ],
+   "venue": "Holešovice Market Hall",
+   "area": "Holešovice",
+   "lat": 50.098441158884214,
+   "lng": 14.445070552114858,
+   "cat": "city",
+   "free": true
+  },
+  {
    "id": "prague.eu:tyden-mozku",
    "source": "prague.eu",
    "name": {
@@ -2251,6 +2402,31 @@
    "lat": 50.0815378,
    "lng": 14.4141775,
    "cat": "city",
+   "free": true
+  },
+  {
+   "id": "punctum:earthball-ca@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "EarthBall (CA)"
+   },
+   "summary": {
+    "en": "VSTUPENKY / TICKETS https://goout.net/cs/earthball/szyhgqy/Mladá krev experimentální scény / česká premiéraFreeform psychedelic quintet Earthball z Kanady se navzdory svému mládí stal hvězdou experimentální scény a miláčkem odoborné kritiky. Jejich hudbu lze zhruba definovat jako improvizaci čerpající z free jazzu, noiseu, rocku, post-punku i experimentální hudby. Koncerty mají podobu souvislého…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/earthball-ca"
+   },
+   "dates": [
+    {
+     "start": "2027-03-19T19:30",
+     "end": "2027-03-19T22:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
    "free": true
   },
   {
