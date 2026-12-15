@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:01+01:00",
+ "generated": "2026-12-15T23:57+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,79 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9630120",
-   "source": "goout",
-   "name": {
-    "cs": "ECP Christmas Concert"
-   },
-   "summary": {
-    "cs": "We extend a warm invitation to the Annual Christmas Concert of the English College in Prague. Join us for an evening of festive music and seasonal cheer in the stunning Baroque refectory of the Dominican monastery in the heart of Prague's Old Town. Tickets are free, and we will serve hot drinks and cookies. The Student Council will also make a collection for charity. - **director:** Mr Jacob Loof"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/ecp-christmas-concert/szueiqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-14T18:00",
-     "end": "2026-12-14T23:59"
-    }
-   ],
-   "venue": "Barokní refektář",
-   "area": "Praha 1",
-   "lat": 50.0855,
-   "lng": 14.4191,
-   "cat": "music",
-   "free": true
-  },
-  {
-   "id": "punctum:yoga-s-ivetou-nykodymovou-48@punctum.cz",
-   "source": "punctum",
-   "name": {
-    "en": "Yoga s Ivetou Nykodýmovou"
-   },
-   "summary": {
-    "en": "! nutná rezervace / reservation needed !V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00.Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně.Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
-   },
-   "url": {
-    "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-48"
-   },
-   "dates": [
-    {
-     "start": "2026-12-14T18:30",
-     "end": "2026-12-14T20:00"
-    }
-   ],
-   "venue": "Punctum",
-   "area": "Žižkov",
-   "lat": null,
-   "lng": null,
-   "cat": "music",
-   "free": true
-  },
-  {
-   "id": "crossclub:8748-los-tekkenos",
-   "source": "crossclub",
-   "name": {
-    "cs": "Los Tekkenos"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8748-los-tekkenos/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-14T20:00",
-     "end": "2026-12-14T20:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -1218,6 +1145,31 @@
    "free": "likely"
   },
   {
+   "id": "artmap:55139",
+   "source": "artmap",
+   "name": {
+    "cs": "Franck Alasseur – Révélés"
+   },
+   "summary": {
+    "cs": "Malba"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/franck-alasseur-reveles-17-12"
+   },
+   "dates": [
+    {
+     "start": "2026-12-17T18:00",
+     "end": "2026-12-17T18:00"
+    }
+   ],
+   "venue": "Ethera",
+   "area": "Praha 1",
+   "lat": 50.0881108,
+   "lng": 14.4001951,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:54507",
    "source": "artmap",
    "name": {
@@ -1860,7 +1812,7 @@
     "en": "Yoga s Ivetou Nykodýmovou"
    },
    "summary": {
-    "en": "! nutná rezervace / reservation needed !V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00.Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně.Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
+    "en": "! nutná rezervace / reservation needed ! V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00. Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně. Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
    },
    "url": {
     "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-49"
@@ -1882,9 +1834,11 @@
    "id": "petrohradska:d0e18207-62f6-4896-84a3-63db22c2cfdd",
    "source": "petrohradska",
    "name": {
-    "cs": "AB3 Rezidence Present: Sofie Gjuričová"
+    "cs": "Studio AB3 Presents: Sofie Gjuričová"
    },
-   "summary": {},
+   "summary": {
+    "cs": "Dobrovolné"
+   },
    "url": {
     "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/d0e18207-62f6-4896-84a3-63db22c2cfdd"
    },
@@ -1899,7 +1853,7 @@
    "lat": null,
    "lng": null,
    "cat": "city",
-   "free": "likely"
+   "free": "donation"
   },
   {
    "id": "goout:9576591",
@@ -2112,7 +2066,7 @@
     "en": "Night of the Living Dead (1968)"
    },
    "summary": {
-    "en": "ENG belowV předvečer Vánoc si promítneme Romerův debut Noc oživlých mrtvol. Klasika hororu, první zombie film, nemrtví požírající lidské maso. To vše za vůně kapustnice ve vašem oblíbeném žižkovském obýváčku.19:30 otvíráme20:00 projekce v angličtině s českými titulkyVstup dobrovolný (doporučené 100-200)Filmový klub Punctum promítá mezinárodní filmy, které jsou kreativní, umělecké a vyvolávají v…"
+    "en": "ENG below V předvečer Vánoc si promítneme Romerův debut Noc oživlých mrtvol. Klasika hororu, první zombie film, nemrtví požírající lidské maso. To vše za vůně kapustnice ve vašem oblíbeném žižkovském obýváčku. 19:30 otvíráme 20:00 projekce v angličtině s českými titulky Vstup dobrovolný (doporučené 100-200) Filmový klub Punctum promítá mezinárodní filmy, které jsou kreativní, umělecké a…"
    },
    "url": {
     "en": "https://punctum.cz/event/night-of-the-living-dead-1968"
@@ -2200,6 +2154,54 @@
    "free": true
   },
   {
+   "id": "crossclub:8759-global-bas-night",
+   "source": "crossclub",
+   "name": {
+    "cs": "Global Bas Night"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8759-global-bas-night/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-30T20:00",
+     "end": "2026-12-30T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
+   "id": "goout:9631502",
+   "source": "goout",
+   "name": {
+    "cs": "Tříkrálové jesličky"
+   },
+   "summary": {
+    "cs": "***Jak to bylo s narozením Ježíše aneb Tříkrálové jesličky*** *Ta věčná otázka – Panna počala z Ducha svatého – jak je to možné? A odpověď – stejně záhadná – u Boha není nic nemožného – chodí po světě už mnoho staletí. Že odpověď nechodí? A vidíte, ona nejen chodí, ona létá od úst k ústům! A trvá…* Komponovaný pořad podle všeobecně známého evangelijního příběhu přiblíží některé detaily a…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/trikralove-jeslicky/szckkqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-04T18:00",
+     "end": "2027-01-04T23:59"
+    }
+   ],
+   "venue": "Divadlo Jana Kašky",
+   "area": "Praha 5-Zbraslav",
+   "lat": 49.9756,
+   "lng": 14.3962,
+   "cat": "stage",
+   "free": true
+  },
+  {
    "id": "prague.eu:trikralovy-pruvod",
    "source": "prague.eu",
    "name": {
@@ -2233,7 +2235,7 @@
     "en": "ANTI! + Černý proud + Sunblight + Visceral Bliss + Voluptas"
    },
    "summary": {
-    "en": "ANTI! (tribal zen noise)obnovení projektu po 32 letechČERNÝ PROUD (power silence)koncertní premiéraSUNBLIGHT (black metal)koncertní premiérahttps://www.facebook.com/sunblightbandVISCERAL BLISS (darksynth/black)koncertní premiéraVOLUPTAS (experimental black metal)oslava 20 let s bývalými členyhttps://voluptas.bandcamp.com/https://www.facebook.com/VoIuptasPo pěti úspěšných ročnících pokračujeme v…"
+    "en": "ANTI! (tribal zen noise) obnovení projektu po 32 letech ČERNÝ PROUD (power silence) koncertní premiéra SUNBLIGHT (black metal) koncertní premiéra https://www.facebook.com/sunblightband VISCERAL BLISS (darksynth/black) koncertní premiéra VOLUPTAS (experimental black metal) oslava 20 let s bývalými členy https://voluptas.bandcamp.com/ https://www.facebook.com/VoIuptas Po pěti úspěšných ročnících…"
    },
    "url": {
     "en": "https://punctum.cz/event/anti-cerny-proud-visceral-bliss-voiuptas"
@@ -2325,13 +2327,36 @@
    "free": true
   },
   {
+   "id": "petrohradska:0c23b154-c1d2-4643-8875-7a76a719ac27",
+   "source": "petrohradska",
+   "name": {
+    "cs": "𝜗𝜚All the time I knew it was not love𝜗𝜚 performance by GbClifford & S0rry for y3sterday"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/0c23b154-c1d2-4643-8875-7a76a719ac27"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T19:30",
+     "end": "2027-01-22T22:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Klubový sál 18B",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "art",
+   "free": "likely"
+  },
+  {
    "id": "punctum:mster-no@punctum.cz",
    "source": "punctum",
    "name": {
     "en": "Møster! (NO)"
    },
    "summary": {
-    "en": "VSTUPENKY / TICKETS https://goout.net/cs/moster/szwhdmyPrůkopnický psych-jazz namíchaný z vlivů Coltranea 60. let, Davise 70. let, Can, Soft Machine, ale i Stockhausena, Lucy Ferrariho či Fely KutihoNorskou psych-jazzovou skupinu Møster! vede saxofonista Kjetil Møster (např. The End s Matsem Gustafssonem, Eroica I zpěvačky Sofie Jernberg), kterého doplňují kytarista Hans Magnus „Snah“ Ryan…"
+    "en": "VSTUPENKY / TICKETS https://goout.net/cs/moster/szwhdmy Průkopnický psych-jazz namíchaný z vlivů Coltranea 60. let, Davise 70. let, Can, Soft Machine, ale i Stockhausena, Lucy Ferrariho či Fely Kutiho Norskou psych-jazzovou skupinu Møster! vede saxofonista Kjetil Møster (např. The End s Matsem Gustafssonem, Eroica I zpěvačky Sofie Jernberg), kterého doplňují kytarista Hans Magnus „Snah“ Ryan…"
    },
    "url": {
     "en": "https://punctum.cz/event/mster-no"
@@ -2353,25 +2378,25 @@
    "id": "prague.eu:dyzajn-market-jaro",
    "source": "prague.eu",
    "name": {
-    "en": "Dyzajn market",
-    "cs": "Dyzajn market Jaro"
+    "cs": "Dyzajn market Jaro",
+    "en": "Dyzajn market"
    },
    "summary": {
-    "en": "The next edition of this carefully curated design market will take place in early March at the Holešovice Market in Prague. Visitors can meet the designers and makers in person at every stall, so they know exactly who they are buying from. The market showcases fashion designers, jewellery makers, small producers of natural cosmetics, and creators of fashion and home accessories, as well as products ranging from porcelain, ceramics, backpacks and handbags to toys, candles and stationery. Dyzajn Market is not just a place to discover and shop for unique products, but also a space for meeting people and finding inspiration.",
-    "cs": "Další výběrový trh proběhne začátkem března v areálu Holešovické tržnice. U každého stánku se můžete potkat s autory naživo, víte tedy, od koho si výrobky kupujete. Prezentují se zde návrháři oblečení, šperkaři, drobní výrobci přírodní kosmetiky, tvůrci doplňků módních i bytových, produkty jako je porcelán, keramika, batohy, kabelky, hračky, svíčky, papírenské výrobky... Dyzajn market je nejen místem pro objevování a nákupy, ale i pro setkávání a inspiraci."
+    "cs": "Další výběrový trh proběhne začátkem března v areálu Holešovické tržnice. U každého stánku se můžete potkat s autory naživo, víte tedy, od koho si výrobky kupujete. Prezentují se zde návrháři oblečení, šperkaři, drobní výrobci přírodní kosmetiky, tvůrci doplňků módních i bytových, produkty jako je porcelán, keramika, batohy, kabelky, hračky, svíčky, papírenské výrobky... Dyzajn market je nejen místem pro objevování a nákupy, ale i pro setkávání a inspiraci.",
+    "en": "The next edition of this carefully curated design market will take place in early March at the Holešovice Market in Prague. Visitors can meet the designers and makers in person at every stall, so they know exactly who they are buying from. The market showcases fashion designers, jewellery makers, small producers of natural cosmetics, and creators of fashion and home accessories, as well as products ranging from porcelain, ceramics, backpacks and handbags to toys, candles and stationery. Dyzajn Market is not just a place to discover and shop for unique products, but also a space for meeting people and finding inspiration."
    },
    "url": {
-    "en": "https://prague.eu/en/akce/dyzajn-market-3/",
-    "cs": "https://prague.eu/cs/akce/dyzajn-market-jaro/"
+    "cs": "https://prague.eu/cs/akce/dyzajn-market-jaro/",
+    "en": "https://prague.eu/en/akce/dyzajn-market-3/"
    },
    "image": "https://cdn.praguecitytourism.city/2025/03/02105633/641326435_1348494220643228_470121301081062670_n.jpg",
    "dates": [
     {
-     "start": "2027-03-06T10:00",
-     "end": "2027-03-07T18:00"
+     "end": "2027-03-07T18:00",
+     "start": "2027-03-06T10:00"
     }
    ],
-   "venue": "Holešovice Market Hall",
+   "venue": "Holešovická tržnice",
    "area": "Holešovice",
    "lat": 50.098441158884214,
    "lng": 14.445070552114858,
@@ -2411,7 +2436,7 @@
     "en": "EarthBall (CA)"
    },
    "summary": {
-    "en": "VSTUPENKY / TICKETS https://goout.net/cs/earthball/szyhgqy/Mladá krev experimentální scény / česká premiéraFreeform psychedelic quintet Earthball z Kanady se navzdory svému mládí stal hvězdou experimentální scény a miláčkem odoborné kritiky. Jejich hudbu lze zhruba definovat jako improvizaci čerpající z free jazzu, noiseu, rocku, post-punku i experimentální hudby. Koncerty mají podobu souvislého…"
+    "en": "VSTUPENKY / TICKETS https://goout.net/cs/earthball/szyhgqy/ Mladá krev experimentální scény / česká premiéra Freeform psychedelic quintet Earthball z Kanady se navzdory svému mládí stal hvězdou experimentální scény a miláčkem odoborné kritiky. Jejich hudbu lze zhruba definovat jako improvizaci čerpající z free jazzu, noiseu, rocku, post-punku i experimentální hudby. Koncerty mají podobu…"
    },
    "url": {
     "en": "https://punctum.cz/event/earthball-ca"
