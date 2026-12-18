@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:41+01:00",
+ "generated": "2026-12-18T10:28+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -100,383 +100,6 @@
    "lng": 14.4528,
    "cat": "art",
    "free": true
-  },
-  {
-   "id": "goout:9574861",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Báseň ve smyčce"
-   },
-   "summary": {
-    "cs": "Jak napsat báseň beze slov? A jak ji přečíst? Inspirujeme se životem a tvorbou básníka, výtvarníka a autora mnoha originálních výtvarných technik – Jiřího Koláře. Zkusíme společně přečíst, rozplést i zauzlovat vlastní báseň ve smyčce. V prostředí expozice Konec černobílé doby vytvoříme vizuální báseň a vyzkoušíme sestavit básně podle návodu. Společně nalezneme, co se skrývá za předmětnou (či…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-basen-ve-smycce/szlttmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T10:00",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9574813",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Architektura a dějiny Anežského kláštera"
-   },
-   "summary": {
-    "cs": "Zajímáte se o architekturu a dějiny středověku? Přijďte na program, který je zaměřený na architektonický a historický vývoj Anežského kláštera a na jeho zakladatelku, sv. Anežku Českou. Studentům přiblížíme život této přemyslovské princezny na kulturně-historickém pozadí 13. století a vysvětlíme význam kláštera v rámci Českého království. **Cíl programu:** - Seznámit studenty s architektonickým…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-architektura-a-dejiny-anezskeho-klastera/sznrtmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T10:00",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Anežský klášter",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.092,
-   "lng": 14.4235,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533464",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Co jsem našel, to jsem schoval"
-   },
-   "summary": {
-    "cs": "Každá věc, i ta nejobyčejnější, v sobě skrývá příběh. Vydejme se spolu na toulky krajinami fantazie, kde se všední věci mění v poklady plné tajemství. Podobně to kdysi dělal umělec Zdenek Rykr. Z tvarů i stínů rozmanitých věcí vytvoříme plastické obrazy, otisky vzpomínek. **Cíl programu:** - Rozvíjet estetické cítění při komponování drobných předmětů - Rozvíjet u žáků schopnost vnímat umění jako…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-co-jsem-nasel-to-jsem-schoval/szondky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T10:00",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533424",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Co si šeptají andělé"
-   },
-   "summary": {
-    "cs": "S postavami andělů se mezi „Starými mistry“ setkáváme velmi často. O čem si povídají, jací jsou a jak vypadají? Porozumíme němé řeči jejich gest a výrazů? V ateliéru stvoříme své vlastní andělské bytosti. Program je možné rozšířit o vánoční tématiku. **Cíl programu:** - Cílem programu je nalézt andělské bytosti v jednotlivých slohových obdobích a rozpoznat jejích charakteristické znaky. -…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-co-si-septaji-andele/szyldky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T10:00",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true,
-   "also": [
-    "goout",
-    "goout"
-   ]
-  },
-  {
-   "id": "goout:9533472",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Komentovaná prohlídka: 1796–1918: Umění dlouhého století"
-   },
-   "summary": {
-    "cs": "Komentovaná prohlídka představuje umění 19. a počátku 20. století v tematických souvislostech. V kapitolách expozice nazvaných Člověk, Svět a Ideje vstupují díla do dialogu napříč časem, směry i médii. Vedle sebe objevíme práce klasiků českého umění, jako jsou Josef Mánes, Jakub Schikaneder nebo František Ženíšek, a průkopníků moderny, jakými byli Emil Filla, František Kupka či Pablo Picasso.…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-komentovana-prohlidka-1796-1918-umeni-dlouheho-stoleti/szwndky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T11:00",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9539231",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Proč slavíme Vánoce?"
-   },
-   "summary": {
-    "cs": "Při povídání o nejkrásnějších svátcích v roce budeme hledat odpovědi na otázky, proč se Bůh rozhodl poslat na svět svého jediného Syna, jak se Panna Maria dozvěděla, že se jí narodí Ježíšek, z čeho mu sv. Josef ušil plenku a mnoho dalšího. Pokusíme se porozumět symbolům ve výtvarných dílech tak, jak jim rozuměli lidé v době středověku a porovnáme, jak se slavily Vánoce v dávných dobách, a jak je…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-proc-slavime-vanoce/szgtmky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T13:00",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Anežský klášter",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.092,
-   "lng": 14.4235,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533439",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Příběhy z mytologie"
-   },
-   "summary": {
-    "cs": "O krásné Andromedě, bájném Orfeovi a dalších postavách ze světa antiky viděného očima umělců v 17. a 18. století. Jaké je morální poselství příběhů? Hledáme souvislosti, interpretujeme výjevy, konfrontujeme oblíbené postavy dnešní doby s hrdiny doby dávno minulé. Rozvíjíme fantazii a obrazotvornost, kultivujeme mluvený i výtvarný projev. **Cíl programu:** - Cílem programu je seznámit žáky s…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-pribehy-z-mytologie/szomdky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T13:00",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533465",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Dialogická prohlídka: Umění dlouhého století"
-   },
-   "summary": {
-    "cs": "Jak se dnes díváme na ikonická díla 19. století? Co nám říkají o světě včerejška a o nás samotných? V expozici 1796–1918: Umění dlouhého století se studenti rozdělí do menších týmů a s pomocí indicií se ponoří do jednoho vybraného díla. Útržky textů, fotografie, kresby i haptické stopy je povedou od detailů obrazu a života autora až k širším otázkám dějin a společnosti. Výsledkem není jediná…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-dialogicka-prohlidka-umeni-dlouheho-stoleti/szpndky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T14:00",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "artmap:55133",
-   "source": "artmap",
-   "name": {
-    "cs": "Martina Hozová – Nejistej podnik"
-   },
-   "summary": {
-    "cs": "Socha a objekt"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/martina-hozova-nejistej-podnik-2026-12-17-1800"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T18:00",
-     "end": "2026-12-17T18:00"
-    }
-   ],
-   "venue": "Nová galerie",
-   "area": "Praha 2",
-   "lat": 50.0791957,
-   "lng": 14.4356097,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:55139",
-   "source": "artmap",
-   "name": {
-    "cs": "Franck Alasseur – Révélés"
-   },
-   "summary": {
-    "cs": "Malba"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/franck-alasseur-reveles-17-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T18:00",
-     "end": "2026-12-17T18:00"
-    }
-   ],
-   "venue": "Ethera",
-   "area": "Praha 1",
-   "lat": 50.0881108,
-   "lng": 14.4001951,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "artmap:54507",
-   "source": "artmap",
-   "name": {
-    "cs": "Tanya Lukin Linklater, Duane Linklater – Crested/mâcistan [english]"
-   },
-   "summary": {
-    "cs": "Malba, Socha a objekt, Koncept, English Friendly, Současné umění"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/tanya-lukin-linklater-duane-linklater-crestedmacistan-english-17-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T18:00",
-     "end": "2026-12-17T19:00"
-    }
-   ],
-   "venue": "Galerie Rudolfinum",
-   "area": "Praha 1",
-   "lat": 50.090172,
-   "lng": 14.415219,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "goout:9629923",
-   "source": "goout",
-   "name": {
-    "cs": "Orbis Pictus"
-   },
-   "summary": {
-    "cs": "Dvacet let společné tvorby, stovky kreseb a dva umělci, kteří spolu dokážou komunikovat obrazem lépe než slovy. Nová kniha ORBIS PICTUS mapuje tvorbu Davida Böhma a Jiřího Franty, včetně jejich příspěvku do výstavy Stavba povolena, která před rekonstrukcí CAMPu proměnila Pragerovy kostky zásahy patnácti umělců a umělkyň. Publikaci doplňují texty jedenácti osobností z různých oborů, mezi nimiž…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/orbis-pictus/szxvhqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T18:00",
-     "end": "2026-12-17T20:00"
-    }
-   ],
-   "venue": "CAMP – Centrum architektury a městského plánování",
-   "area": "Praha 8 – Karlín",
-   "lat": 50.0929,
-   "lng": 14.4435,
-   "cat": "art",
-   "free": true
-  },
-  {
-   "id": "goout:9630317",
-   "source": "goout",
-   "name": {
-    "cs": "Slamatéři: Season one"
-   },
-   "summary": {
-    "cs": "Soutěž a představení v jednom aneb Slamatéři bojují o přízeň publika. ČTVRTÁ EPIZODA SLAMATÉRŮ! *Přijďte si užít soutěžně-umělecký večer plný slam poetry a rozhodnout o tom, kdo jako třetí postoupí do finální bitvy vítězů!*"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/slamateri-season-one/szrmiqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T19:00",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Vodárenská věž Letná",
-   "area": "Praha 7 – Letná",
-   "lat": 50.1002,
-   "lng": 14.4199,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "goout:9622356",
-   "source": "goout",
-   "name": {
-    "cs": "Hybrid Sessions #64"
-   },
-   "summary": {
-    "cs": "Hybrid Sessions je každoměsíční událost konající se v Kampusu Hybernská. Akce vždy začíná kratším improvizačním vystoupením dvou hudebníků, kteří spolu nikdy v takovéto konstelaci nehráli a kteří – ideálně - přicházejí z různých hudebních scén. Po koncertě následuje jam session, který je otevřený všem hudebníkům bez ohledu na žánrové zaměření. Chceme vytvořit prostředí pro kreativní tvorbu v…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/hybrid-sessions-64/szgtupy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T19:30",
-     "end": "2026-12-17T23:59"
-    }
-   ],
-   "venue": "Kampus Hybernská",
-   "area": "Praha 1 – Nové Město",
-   "lat": 50.0871,
-   "lng": 14.4299,
-   "cat": "music",
-   "free": true
-  },
-  {
-   "id": "crossclub:8751-rage-dnb-night-premiera-tezky-zivot-v-usti",
-   "source": "crossclub",
-   "name": {
-    "cs": "Rage Dnb Night & Premiéra: Těžký Život V Ústí"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8751-rage-dnb-night-premiera-tezky-zivot-v-usti/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-17T20:00",
-     "end": "2026-12-17T20:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
-   "free": "donation"
   },
   {
    "id": "goout:9574878",
@@ -758,6 +381,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8763-vernisaz-vystavy-all-hat-and-no-cattle",
+   "source": "crossclub",
+   "name": {
+    "cs": "Vernisáž Výstavy All Hat And No Cattle"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8763-vernisaz-vystavy-all-hat-and-no-cattle/"
+   },
+   "dates": [
+    {
+     "start": "2026-12-18T18:00",
+     "end": "2026-12-18T18:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "crossclub:8752-tekno-night-house-ukg-basement",
    "source": "crossclub",
    "name": {
@@ -916,31 +562,6 @@
    "lat": 50.0929,
    "lng": 14.4435,
    "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9590677",
-   "source": "goout",
-   "name": {
-    "cs": "Vánoční Malou Stranou"
-   },
-   "summary": {
-    "cs": "**Komentovaná vycházka Malou Stranou a ostrovem Kampa.** Trasa této vánočně laděné vycházky zavede do romantických zákoutí v okolí ostrova Kampa. Její účastníci uvidí nejužší uličku ve městě a dozvědí se mimo jiné, kde bydlela první láska známého spisovatele, kam se chodili pánové bavit, kde pobýval slavný skladatel či jak dopadli čerti, kteří se chtěli zabydlet v jednom ze zdejších mlýnů.…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/vanocni-malou-stranou/szccuny/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-20T14:00",
-     "end": "2026-12-20T23:59"
-    }
-   ],
-   "venue": "Tramvajová zastávka Malostranská",
-   "area": "Praha 1 – Malá Strana",
-   "lat": 50.0906,
-   "lng": 14.4101,
-   "cat": "city",
    "free": true
   },
   {
@@ -1975,6 +1596,232 @@
    "lng": 14.3962,
    "cat": "stage",
    "free": true
+  },
+  {
+   "id": "goout:9576480",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Silák Herakles"
+   },
+   "summary": {
+    "cs": "Už jste někdy číhali skrytí v přírodě s nastraženýma ušima a očima na stopkách? V takových chvílích vnímáme i ty nejtišší zvuky z okolí a naše představivost pracuje naplno. Zveme vás na výpravu do starověkého Řecka, plného mýtů a pověstí. Setkáme se s velkým hrdinou Heraklem ve chvíli nejhlubšího soustředění. Jaký je jeho příběh a cesta? Co asi v dálce pozoruje? A kdo nebo co pozoruje jeho?…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-silak-herakles/szfjwmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T10:00",
+     "end": "2027-01-07T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574792",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Tajemství gotiky"
+   },
+   "summary": {
+    "cs": "Dokážeme dnes porozumět středověkým dílům? Víme, co umělci zobrazovali a co používali ke své tvorbě? Jaký význam mají zobrazené symboly a k čemu díla sloužila? Inovativní pořad seznamuje studenty srze haptické, vizuální a textové indicie interaktivní formou s nejznámějšími díly sbírky i se základními principy gotického umění. Program rozvíjí pozorovací i kognitivní schopnosti a vede k…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-tajemstvi-gotiky/szrqtmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T10:00",
+     "end": "2027-01-07T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535031",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Po stopách sv. Anežky"
+   },
+   "summary": {
+    "cs": "Kdo byla svatá Anežka, k jakému rodu patřila, proč se stala řeholnicí a jak se žilo za zdmi kláštera? Odpovědi nejen na tyto otázky se děti dozvědí při prohlídce s lektorem, ale především při samostatné pátrací hře. Program žáky seznámí s prvky románské a gotické architektury a s jednotlivými částmi kláštera. Kromě prohlídky unikátních klášterních prostor je možno navštívit i nově otevřené…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-po-stopach-sv-anezky/szgbgky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T10:00",
+     "end": "2027-01-07T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534965",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Hledání baroka"
+   },
+   "summary": {
+    "cs": "Co je to vlastně „baroko“? Která témata byla oblíbená a jak je umělci vyjadřovali? Pusťme se do pátrání a objevme klíče k barokním obrazům a sochám. Ducha a atmosféru doby se pokusíme pochopit prostřednictvím legend, divadla a hudby. **Cíl programu:** - Rozpoznat základní znaky kulturního slohu a uvést jeho představitele. - Čtení barokních obrazů a soch, jejich reflexe a intepretace v různých…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-hledani-baroka/szpxfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T10:00",
+     "end": "2027-01-07T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true,
+   "also": [
+    "goout"
+   ]
+  },
+  {
+   "id": "goout:9534958",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Příběhy z mytologie"
+   },
+   "summary": {
+    "cs": "O krásné Andromedě, bájném Orfeovi a dalších postavách ze světa antiky viděného očima umělců v 17. a 18. století. Jaké je morální poselství příběhů? Hledáme souvislosti, interpretujeme výjevy, konfrontujeme oblíbené postavy dnešní doby s hrdiny doby dávno minulé. Rozvíjíme fantazii a obrazotvornost, kultivujeme mluvený i výtvarný projev. **Cíl programu:** - Cílem programu je seznámit žáky s…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-pribehy-z-mytologie/szixfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T10:00",
+     "end": "2027-01-07T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534934",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Dialogická prohlídka: Umění dlouhého století"
+   },
+   "summary": {
+    "cs": "Jak se dnes díváme na ikonická díla 19. století? Co nám říkají o světě včerejška a o nás samotných? V expozici 1796–1918: Umění dlouhého století se studenti rozdělí do menších týmů a s pomocí indicií se ponoří do jednoho vybraného díla. Útržky textů, fotografie, kresby i haptické stopy je povedou od detailů obrazu a života autora až k širším otázkám dějin a společnosti. Výsledkem není jediná…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-dialogicka-prohlidka-umeni-dlouheho-stoleti/szjwfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T10:00",
+     "end": "2027-01-07T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534926",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Na hladině i pod hladinou"
+   },
+   "summary": {
+    "cs": "Pozorovali jste už někdy vodu? Víte, jaká kouzla a triky voda umí? Vydejme se společně prozkoumat, jaká voda vlastně je a jak rozmanitě ji můžeme zachytit obrazem. V ateliéru, který se promění v laboratoř, budeme experimentovat s vodou. Budeme pozorovat a vytvářet obrazy, které vzniknou na hladině i pod hladinou. V expozici si podrobně prohlédneme, jak různorodě umělci na přelomu 19. a 20.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-na-hladine-i-pod-hladinou/szbwfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T10:00",
+     "end": "2027-01-07T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534932",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Komentovaná prohlídka: 1796–1918: Umění dlouhého století"
+   },
+   "summary": {
+    "cs": "Komentovaná prohlídka představuje umění 19. a počátku 20. století v tematických souvislostech. V kapitolách expozice nazvaných Člověk, Svět a Ideje vstupují díla do dialogu napříč časem, směry i médii. Vedle sebe objevíme práce klasiků českého umění, jako jsou Josef Mánes, Jakub Schikaneder nebo František Ženíšek, a průkopníků moderny, jakými byli Emil Filla, František Kupka či Pablo Picasso.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-komentovana-prohlidka-1796-1918-umeni-dlouheho-stoleti/szhwfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T12:00",
+     "end": "2027-01-07T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "artmap:55156",
+   "source": "artmap",
+   "name": {
+    "cs": "Pražský křest knihy Odcházení"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/prazsky-krest-knihy-odchazeni"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T18:00",
+     "end": "2027-01-07T18:00"
+    }
+   ],
+   "venue": "Knihkupectví ArtMap v Praze",
+   "area": "Praha 1",
+   "lat": 50.0870578,
+   "lng": 14.429897,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "punctum:anti-cerny-proud-visceral-bliss-voiuptas@punctum.cz",
