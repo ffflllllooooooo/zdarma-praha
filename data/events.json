@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:05+01:00",
+ "generated": "2026-12-20T10:15+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,119 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "prague.eu:farmarske-trhy-na-kulataku",
-   "source": "prague.eu",
-   "name": {
-    "cs": "Farmářské trhy na Kulaťáku"
-   },
-   "summary": {
-    "cs": "Farmářský trh Kulaťák patří k největším pravidelným trhům v Praze a dlouhodobě nabízí kvalitní produkty od českých farmářů a výrobců. Od začátku března vždy v sobotu proměňuje Vítězné náměstí v příjemné místo plné sezónních chutí a sousedské atmosféry. Každý týden zde pořídíte čerstvé ovoce a zeleninu, pečivo, maso, ryby, sýry, květiny i další produkty s jasným původem, doplněné o pestrý street food a vybrané zahraniční delikatesy.   "
-   },
-   "url": {
-    "cs": "https://prague.eu/cs/akce/farmarske-trhy-na-kulataku/",
-    "en": "https://prague.eu/en/akce/farmers-markets-at-kulatak-vitezne-namesti/"
-   },
-   "image": "https://cdn.praguecitytourism.city/2024/12/15122142/481086264_1041559144679445_6937361057754772119_n.jpg",
-   "dates": [
-    {
-     "end": "2026-12-19T14:00",
-     "start": "2026-12-19T08:00"
-    }
-   ],
-   "venue": "Farmářské trhy na Kulaťáku",
-   "area": "Dejvice",
-   "lat": 50.10155087680153,
-   "lng": 14.393436381861893,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "goout:9631035",
-   "source": "goout",
-   "name": {
-    "cs": "Jak pejsek s kočičkou slavili Vánoce"
-   },
-   "summary": {
-    "cs": "**Jednoaktová vánoční maňásková pohádka Františka Pondělíčka na námět *Povídání o pejskovi a kočičce* od Josefa Čapka.** Vánoční příhody pejska a kočičky s lehce detektivní zápletkou se štědrovečerní nadílkou, stromečkem, kapříkem, zakončený příchodem tří králů. Pejsek s kočičkou se pokoušejí slavit vánoční svátky stejně jako lidé – poslouchají koledy z rádia, shánějí dárky, strojí stromeček,…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/jak-pejsek-s-kocickou-slavili-vanoce/szkqjqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-19T14:30",
-     "end": "2026-12-19T23:59"
-    }
-   ],
-   "venue": "Divadlo Jana Kašky",
-   "area": "Praha 5-Zbraslav",
-   "lat": 49.9756,
-   "lng": 14.3962,
-   "cat": "kids",
-   "free": true,
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "artmap:55122",
-   "source": "artmap",
-   "name": {
-    "cs": "Infinite Frontiers"
-   },
-   "summary": {
-    "cs": "Video, Současné umění"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/infinite-frontiers-19-12"
-   },
-   "dates": [
-    {
-     "start": "2026-12-19T18:00",
-     "end": "2026-12-19T18:00"
-    }
-   ],
-   "venue": "Galerie AMU",
-   "area": "Praha 1",
-   "lat": 50.088685,
-   "lng": 14.403116,
-   "cat": "talk",
-   "free": "likely"
-  },
-  {
-   "id": "prague.eu:jazz-harmony-collective",
-   "source": "prague.eu",
-   "name": {
-    "cs": "Jazz Harmony Collective",
-    "en": "Jazz Harmony Collective"
-   },
-   "summary": {
-    "cs": "Zažijte večer, kde se autentický jazz tradičního swingu prolíná s improvizací a živou energií v podání kapely Jazz Harmony Collective v klubu Jazz Republic. Kvarteto vedené saxofonistou Bedřichem Šmardou, známým svou precizní swingovou frázi a jedinečnou schopností propojit klasický styl 30. let s moderní jazzovou energií,přináší do pražského klubu hudbu, která má šarm, rytmus i hloubku.",
-    "en": "Experience an evening where the authentic jazz of traditional swing blends with improvisation and vibrant energy, brought to life by Jazz Harmony Collective at Jazz Republic. Led by saxophonist Bedřich Šmarda, renowned for his precise swing phrasing and unique ability to bridge the classic sounds of the 1930s with the energy of modern jazz, this quartet brings music to Prague’s jazz club scene that is full of charm, rhythm, and depth."
-   },
-   "url": {
-    "cs": "https://prague.eu/cs/akce/jazz-harmony-collective/",
-    "en": "https://prague.eu/en/akce/jazz-harmony-collective/"
-   },
-   "image": "https://cdn.praguecitytourism.city/2024/12/04134713/008_20260216_DSC7013_edit.jpg",
-   "dates": [
-    {
-     "end": "2026-12-19T23:59",
-     "start": "2026-12-19T20:00"
-    },
-    {
-     "end": "2026-12-26T23:59",
-     "start": "2026-12-26T20:00"
-    }
-   ],
-   "venue": "Jazz Republic",
-   "area": "Staré Město",
-   "lat": 50.08414963409315,
-   "lng": 14.418556430024706,
-   "cat": "music",
    "free": true
   },
   {
@@ -612,6 +499,35 @@
    "lat": null,
    "lng": null,
    "cat": "club",
+   "free": true
+  },
+  {
+   "id": "prague.eu:jazz-harmony-collective",
+   "source": "prague.eu",
+   "name": {
+    "cs": "Jazz Harmony Collective",
+    "en": "Jazz Harmony Collective"
+   },
+   "summary": {
+    "cs": "Zažijte večer, kde se autentický jazz tradičního swingu prolíná s improvizací a živou energií v podání kapely Jazz Harmony Collective v klubu Jazz Republic. Kvarteto vedené saxofonistou Bedřichem Šmardou, známým svou precizní swingovou frázi a jedinečnou schopností propojit klasický styl 30. let s moderní jazzovou energií,přináší do pražského klubu hudbu, která má šarm, rytmus i hloubku.",
+    "en": "Experience an evening where the authentic jazz of traditional swing blends with improvisation and vibrant energy, brought to life by Jazz Harmony Collective at Jazz Republic. Led by saxophonist Bedřich Šmarda, renowned for his precise swing phrasing and unique ability to bridge the classic sounds of the 1930s with the energy of modern jazz, this quartet brings music to Prague’s jazz club scene that is full of charm, rhythm, and depth."
+   },
+   "url": {
+    "cs": "https://prague.eu/cs/akce/jazz-harmony-collective/",
+    "en": "https://prague.eu/en/akce/jazz-harmony-collective/"
+   },
+   "image": "https://cdn.praguecitytourism.city/2024/12/04134713/008_20260216_DSC7013_edit.jpg",
+   "dates": [
+    {
+     "end": "2026-12-26T23:59",
+     "start": "2026-12-26T20:00"
+    }
+   ],
+   "venue": "Jazz Republic",
+   "area": "Staré Město",
+   "lat": 50.08414963409315,
+   "lng": 14.418556430024706,
+   "cat": "music",
    "free": true
   },
   {
@@ -1941,6 +1857,29 @@
    "lng": null,
    "cat": "art",
    "free": "likely"
+  },
+  {
+   "id": "meetfactory:vernisaz-vystav",
+   "source": "meetfactory",
+   "name": {
+    "cs": "Vernisáž výstav"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.meetfactory.cz/cs/program/detail/vernisaz-vystav"
+   },
+   "dates": [
+    {
+     "start": "2027-01-26T18:00",
+     "end": "2027-01-26T18:00"
+    }
+   ],
+   "venue": "MeetFactory",
+   "area": "Smíchov",
+   "lat": null,
+   "lng": null,
+   "cat": "opening",
+   "free": true
   },
   {
    "id": "punctum:mster-no@punctum.cz",
