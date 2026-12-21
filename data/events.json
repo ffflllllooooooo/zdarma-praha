@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:15+01:00",
+ "generated": "2026-12-21T11:26+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -102,76 +102,28 @@
    "free": true
   },
   {
-   "id": "goout:9612631",
-   "source": "goout",
+   "id": "artmap:55158",
+   "source": "artmap",
    "name": {
-    "cs": "Rodinná dílna: Vánoční edice"
+    "cs": "Squatting. Autonomie jako prostorová praxe"
    },
    "summary": {
-    "cs": "Přemýšlíte, čím originálním obdarovat své blízké, nebo si chcete jen užít společný tvořivý čas? Přijďte na naši rodinnou dílnu pro děti a rodiče, kde společně vyrobíme drobné dárky inspirované architekturou. Pod vedením lektorky si můžete vytvořit stylová archi-přáníčka s využitím geometrických tvarů a koláží, svážete si vlastní sešit na tajné plány, nápady a skici nebo si vyrobíte designové…"
+    "cs": "Architektura a urbanismus, Teorie"
    },
    "url": {
-    "cs": "https://goout.net/cs/rodinna-dilna-vanocni-edice/szgffpy/"
+    "cs": "https://www.artmap.cz/eventy/squatting-autonomie-jako-prostorova-praxe-2026-12-21-1900"
    },
    "dates": [
     {
-     "start": "2026-12-20T10:00",
-     "end": "2026-12-20T12:00"
+     "start": "2026-12-21T18:00",
+     "end": "2026-12-21T18:00"
     }
    ],
-   "venue": "CAMP – Centrum architektury a městského plánování",
-   "area": "Praha 8 – Karlín",
-   "lat": 50.0929,
-   "lng": 14.4435,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9634333",
-   "source": "goout",
-   "name": {
-    "cs": "Vánoční koncert OnlyClarinets v Salmovské Literární Kavárně"
-   },
-   "summary": {
-    "cs": "**Klarinetové kvarteto OnlyClarinets zve na neformální vánoční koncert do Salmovské literární kavárny. Zazní známé vánoční swingové písně, klezmer i melodie z vánočních filmů v úpravách pro tři klarinety a basklarinet.** Soubor tvoří čtveřice profesionálních klarinetistů z orchestru Divadla města Ústí nad Labem – Zuzana Čajková, Jaroslav Škuta, Roman Toml a Natálie Palečková. Posluchačům…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/vanocni-koncert-onlyclarinets-v-salmovske-literarni-kavarne/szixoqy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-20T15:00",
-     "end": "2026-12-20T23:59"
-    }
-   ],
-   "venue": "Salmovská literární kavárna",
-   "area": "Praha 2",
-   "lat": 50.075,
-   "lng": 14.4227,
-   "cat": "music",
-   "free": true
-  },
-  {
-   "id": "crossclub:8739-sundej-se-sunday",
-   "source": "crossclub",
-   "name": {
-    "cs": "Sundej Se Sunday"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8739-sundej-se-sunday/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-20T22:00",
-     "end": "2026-12-20T22:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
+   "venue": "Občina",
+   "area": "Praha 4",
+   "lat": 50.0621061,
+   "lng": 14.4411461,
+   "cat": "opening",
    "free": true
   },
   {
@@ -197,31 +149,6 @@
    "lat": null,
    "lng": null,
    "cat": "music",
-   "free": true
-  },
-  {
-   "id": "artmap:55158",
-   "source": "artmap",
-   "name": {
-    "cs": "Squatting. Autonomie jako prostorová praxe"
-   },
-   "summary": {
-    "cs": "Architektura a urbanismus, Teorie"
-   },
-   "url": {
-    "cs": "https://www.artmap.cz/eventy/squatting-autonomie-jako-prostorova-praxe-2026-12-21-1900"
-   },
-   "dates": [
-    {
-     "start": "2026-12-21T19:00",
-     "end": "2026-12-21T19:00"
-    }
-   ],
-   "venue": "Občina",
-   "area": "Praha 4",
-   "lat": 50.0621061,
-   "lng": 14.4411461,
-   "cat": "opening",
    "free": true
   },
   {
@@ -1763,6 +1690,31 @@
    "free": "donation"
   },
   {
+   "id": "goout:9637430",
+   "source": "goout",
+   "name": {
+    "cs": "Archidílna: Sladký domove"
+   },
+   "summary": {
+    "cs": "Co dělá domov domovem a proč se na některých místech cítíme hned jako v bavlnce? Společně s Terou a jejím čtyřnohým parťákem Spejsem z nového komiksu *Tera a Spejs: Dobrodružství ve městě* prozkoumáme, co pro nás domov znamená, s kým ho sdílíme a jak jsou naše pocity ovlivněny barvami, materiály, světlem nebo uspořádáním prostoru. Potom se sami proměníte v architekty a architektky a navrhnete si…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/archidilna-sladky-domove/szfwtqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-10T10:00",
+     "end": "2027-01-10T12:00"
+    }
+   ],
+   "venue": "CAMP – Centrum architektury a městského plánování",
+   "area": "Praha 8 – Karlín",
+   "lat": 50.0929,
+   "lng": 14.4435,
+   "cat": "kids",
+   "free": true
+  },
+  {
    "id": "artmap:55097",
    "source": "artmap",
    "name": {
@@ -1905,6 +1857,29 @@
    "lng": null,
    "cat": "music",
    "free": true
+  },
+  {
+   "id": "petrohradska:a92d4388-0c0e-42ec-813b-2a7ee10aa3a8",
+   "source": "petrohradska",
+   "name": {
+    "cs": "Quest! OPENING"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/a92d4388-0c0e-42ec-813b-2a7ee10aa3a8"
+   },
+   "dates": [
+    {
+     "start": "2027-02-04T18:00",
+     "end": "2027-02-05T03:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Klubový sál 18B",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "opening",
+   "free": "likely"
   },
   {
    "id": "prague.eu:dyzajn-market-jaro",
