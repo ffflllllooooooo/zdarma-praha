@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T11:26+01:00",
+ "generated": "2026-12-22T11:04+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -102,79 +102,31 @@
    "free": true
   },
   {
-   "id": "artmap:55158",
-   "source": "artmap",
+   "id": "prague.eu:farmarsky-trh-kuban",
+   "source": "prague.eu",
    "name": {
-    "cs": "Squatting. Autonomie jako prostorová praxe"
+    "cs": "Farmářský trh Kubáň"
    },
    "summary": {
-    "cs": "Architektura a urbanismus, Teorie"
+    "cs": "Farmářský trh Kubáň je místem, kde se už od roku 2010 potkává poctivé jídlo, lokální farmáři a příjemná sousedská atmosféra. Trh, který založil a dodnes provozuje spolek Archetyp, najdete na Kubánském náměstí každé úterý, čtvrtek a sobotu. Přibližně 35 stánků nabízí sezónní sortiment převážně z farem z Polabí a Povltaví — od čerstvé zeleniny a ovoce přes maso, uzeniny a mléčné výrobky až po domácí pečivo, koláče, kávu nebo piva z malých pivovarů. Trh se koná uprostřed parku s posezením u kašny, takže je ideálním místem nejen pro nákup, ale i pro pohodové zastavení s rodinou a dětmi."
    },
    "url": {
-    "cs": "https://www.artmap.cz/eventy/squatting-autonomie-jako-prostorova-praxe-2026-12-21-1900"
+    "cs": "https://prague.eu/cs/akce/farmarsky-trh-kuban/",
+    "en": "https://prague.eu/en/akce/farmers-market-on-kubanske-square/"
    },
+   "image": "https://cdn.praguecitytourism.city/2024/12/03102548/AdobeStock_89974773.jpg",
    "dates": [
     {
-     "start": "2026-12-21T18:00",
-     "end": "2026-12-21T18:00"
+     "start": "2026-12-22T08:00",
+     "end": "2026-12-22T16:00"
     }
    ],
-   "venue": "Občina",
-   "area": "Praha 4",
-   "lat": 50.0621061,
-   "lng": 14.4411461,
-   "cat": "opening",
-   "free": true
-  },
-  {
-   "id": "punctum:yoga-s-ivetou-nykodymovou-49@punctum.cz",
-   "source": "punctum",
-   "name": {
-    "en": "Yoga s Ivetou Nykodýmovou"
-   },
-   "summary": {
-    "en": "! nutná rezervace / reservation needed ! V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00. Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně. Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
-   },
-   "url": {
-    "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-49"
-   },
-   "dates": [
-    {
-     "start": "2026-12-21T18:30",
-     "end": "2026-12-21T20:00"
-    }
-   ],
-   "venue": "Punctum",
-   "area": "Žižkov",
-   "lat": null,
-   "lng": null,
-   "cat": "music",
-   "free": true
-  },
-  {
-   "id": "petrohradska:d0e18207-62f6-4896-84a3-63db22c2cfdd",
-   "source": "petrohradska",
-   "name": {
-    "cs": "Studio AB3 Presents: Sofie Gjuričová"
-   },
-   "summary": {
-    "cs": "Dobrovolné"
-   },
-   "url": {
-    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/d0e18207-62f6-4896-84a3-63db22c2cfdd"
-   },
-   "dates": [
-    {
-     "start": "2026-12-21T19:00",
-     "end": "2026-12-21T23:00"
-    }
-   ],
-   "venue": "Petrohradská kolektiv — Kino",
+   "venue": "Farmářský trh Kubáň",
    "area": "Vršovice",
-   "lat": null,
-   "lng": null,
+   "lat": 50.07138706882698,
+   "lng": 14.478289303565987,
    "cat": "city",
-   "free": "donation"
+   "free": true
   },
   {
    "id": "goout:9576591",
@@ -1665,6 +1617,34 @@
    "free": true
   },
   {
+   "id": "petrohradska:67b51c62-7697-4987-927f-10faad2e20ec",
+   "source": "petrohradska",
+   "name": {
+    "cs": "Povánoční swap v Questu!"
+   },
+   "summary": {
+    "cs": "Zdarma"
+   },
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/67b51c62-7697-4987-927f-10faad2e20ec"
+   },
+   "dates": [
+    {
+     "start": "2027-01-09T12:00",
+     "end": "2027-01-09T20:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Klubový sál 18B",
+   "area": "Vršovice",
+   "lat": 50.0987,
+   "lng": 14.4468,
+   "cat": "city",
+   "free": true,
+   "also": [
+    "goout"
+   ]
+  },
+  {
    "id": "punctum:anti-cerny-proud-visceral-bliss-voiuptas@punctum.cz",
    "source": "punctum",
    "name": {
@@ -1786,29 +1766,6 @@
    "lng": 14.43256,
    "cat": "opening",
    "free": true
-  },
-  {
-   "id": "petrohradska:0c23b154-c1d2-4643-8875-7a76a719ac27",
-   "source": "petrohradska",
-   "name": {
-    "cs": "𝜗𝜚All the time I knew it was not love𝜗𝜚 performance by GbClifford & S0rry for y3sterday"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/0c23b154-c1d2-4643-8875-7a76a719ac27"
-   },
-   "dates": [
-    {
-     "start": "2027-01-22T19:30",
-     "end": "2027-01-22T22:00"
-    }
-   ],
-   "venue": "Petrohradská kolektiv — Klubový sál 18B",
-   "area": "Vršovice",
-   "lat": null,
-   "lng": null,
-   "cat": "art",
-   "free": "likely"
   },
   {
    "id": "meetfactory:vernisaz-vystav",
