@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:04+01:00",
+ "generated": "2026-12-23T10:53+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,237 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "prague.eu:farmarsky-trh-kuban",
-   "source": "prague.eu",
-   "name": {
-    "cs": "Farmářský trh Kubáň"
-   },
-   "summary": {
-    "cs": "Farmářský trh Kubáň je místem, kde se už od roku 2010 potkává poctivé jídlo, lokální farmáři a příjemná sousedská atmosféra. Trh, který založil a dodnes provozuje spolek Archetyp, najdete na Kubánském náměstí každé úterý, čtvrtek a sobotu. Přibližně 35 stánků nabízí sezónní sortiment převážně z farem z Polabí a Povltaví — od čerstvé zeleniny a ovoce přes maso, uzeniny a mléčné výrobky až po domácí pečivo, koláče, kávu nebo piva z malých pivovarů. Trh se koná uprostřed parku s posezením u kašny, takže je ideálním místem nejen pro nákup, ale i pro pohodové zastavení s rodinou a dětmi."
-   },
-   "url": {
-    "cs": "https://prague.eu/cs/akce/farmarsky-trh-kuban/",
-    "en": "https://prague.eu/en/akce/farmers-market-on-kubanske-square/"
-   },
-   "image": "https://cdn.praguecitytourism.city/2024/12/03102548/AdobeStock_89974773.jpg",
-   "dates": [
-    {
-     "start": "2026-12-22T08:00",
-     "end": "2026-12-22T16:00"
-    }
-   ],
-   "venue": "Farmářský trh Kubáň",
-   "area": "Vršovice",
-   "lat": 50.07138706882698,
-   "lng": 14.478289303565987,
-   "cat": "city",
-   "free": true
-  },
-  {
-   "id": "goout:9576591",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – V galerii se skicákem: 1918–1938: První republika"
-   },
-   "summary": {
-    "cs": "Přijďte si prohlédnout bohatou škálu uměleckých přístupů moderního a současného umění. Ponořte se i v rámci skupiny do svého světa, kde je prostor a čas dívat se a tvořit. Objevujte. Skicujte v expozici 1918–1938: První republika. Ve Veletržním paláci nyní nabízíme unikátní triptych výstav 19.-21. století. Na trojici výstav navazujeme nabídkou vzdělávacích programů V galerii se skicákem. Jedná…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-v-galerii-se-skicakem-1918-1938-prvni-republika/szqnwmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-22T10:00",
-     "end": "2026-12-22T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true,
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "goout:9539229",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Proč slavíme Vánoce?"
-   },
-   "summary": {
-    "cs": "Při povídání o nejkrásnějších svátcích v roce budeme hledat odpovědi na otázky, proč se Bůh rozhodl poslat na svět svého jediného Syna, jak se Panna Maria dozvěděla, že se jí narodí Ježíšek, z čeho mu sv. Josef ušil plenku a mnoho dalšího. Pokusíme se porozumět symbolům ve výtvarných dílech tak, jak jim rozuměli lidé v době středověku a porovnáme, jak se slavily Vánoce v dávných dobách, a jak je…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-proc-slavime-vanoce/szetmky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-22T10:00",
-     "end": "2026-12-22T23:59"
-    }
-   ],
-   "venue": "Anežský klášter",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.092,
-   "lng": 14.4235,
-   "cat": "kids",
-   "free": true,
-   "also": [
-    "goout"
-   ]
-  },
-  {
-   "id": "goout:9533550",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Vítejte v galerii"
-   },
-   "summary": {
-    "cs": "Nechme společně zaznít otázku „Co je to galerie?“ a v průběhu programu na ni hledejme odpověď. V rolích přátel umění a učenců se vydáme po stopách jejího vzniku a smyslu v proměnách času. Společně prozkoumáme, co všechno můžeme v galerii vidět, kdo ji navštěvuje a k čemu takové místo vlastně slouží. Založíme galerii a obohatíme ji o umělecké žánry, jako jsou portrét, krajinomalba a zátiší.…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-vitejte-v-galerii/szardky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-22T10:00",
-     "end": "2026-12-22T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533420",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Co si šeptají andělé"
-   },
-   "summary": {
-    "cs": "S postavami andělů se mezi „Starými mistry“ setkáváme velmi často. O čem si povídají, jací jsou a jak vypadají? Porozumíme němé řeči jejich gest a výrazů? V ateliéru stvoříme své vlastní andělské bytosti. Program je možné rozšířit o vánoční tématiku. **Cíl programu:** - Cílem programu je nalézt andělské bytosti v jednotlivých slohových obdobích a rozpoznat jejích charakteristické znaky. -…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-co-si-septaji-andele/szuldky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-22T10:00",
-     "end": "2026-12-22T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9574855",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Tajemství ptačího stromu"
-   },
-   "summary": {
-    "cs": "Zdánlivě klidný obraz Václava Vavřince Reinera Ptactvo v krajině s výrovkou skrývá dramatický děj a jisté morální poselství. Podaří se nám je společně najít? Náladu krajinné scenérie přiblíží hlasy ptáků. Zkoumání ptačích motivů a jejich symboliky doplní společná tvorba koláže v ateliéru. **Cíl programu:** - program s výtvarnou dílnou rozvíjí představivost, kombinační schopnosti a logické…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-tajemstvi-ptaciho-stromu/szfttmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-22T11:00",
-     "end": "2026-12-22T23:59"
-    }
-   ],
-   "venue": "Schwarzenberský palác",
-   "area": "Praha 1",
-   "lat": 50.0891,
-   "lng": 14.3969,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9576379",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Tajemství gotiky"
-   },
-   "summary": {
-    "cs": "Dokážeme dnes porozumět středověkým dílům? Víme, co umělci zobrazovali a co používali ke své tvorbě? Jaký význam mají zobrazené symboly a k čemu díla sloužila? Inovativní pořad seznamuje studenty srze haptické, vizuální a textové indicie interaktivní formou s nejznámějšími díly sbírky i se základními principy gotického umění. Program rozvíjí pozorovací i kognitivní schopnosti a vede k…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-tajemstvi-gotiky/szefwmy/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-22T13:00",
-     "end": "2026-12-22T23:59"
-    }
-   ],
-   "venue": "Anežský klášter",
-   "area": "Praha 1 – Staré Město",
-   "lat": 50.092,
-   "lng": 14.4235,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "goout:9533479",
-   "source": "goout",
-   "name": {
-    "cs": "Školy – Na stopě"
-   },
-   "summary": {
-    "cs": "Vyšetřování 130 let starého zločinu nás zavede do temných zákoutí Prahy konce 19. století. Staneme se detektivy, kteří odkrývají indicie o životě v chudinském ghettu Josefova, o nelehkém postavení žen a dětí tehdejšího velkoměsta. Dílo Jakuba Schikanedera Vražda v domě nám odkryje místo činu: Bude případ uzavřen či odložen? Pomocí dramatických technik, živých obrazů a vstupování do rolí…"
-   },
-   "url": {
-    "cs": "https://goout.net/cs/skoly-na-stope/szeodky/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-22T14:00",
-     "end": "2026-12-22T23:59"
-    }
-   ],
-   "venue": "Veletržní palác",
-   "area": "Praha 7",
-   "lat": 50.1012,
-   "lng": 14.4328,
-   "cat": "kids",
-   "free": true
-  },
-  {
-   "id": "crossclub:8754-dnb-night",
-   "source": "crossclub",
-   "name": {
-    "cs": "Dnb Night"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8754-dnb-night/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-22T20:00",
-     "end": "2026-12-22T20:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -1567,6 +1336,31 @@
    "free": true
   },
   {
+   "id": "goout:9638117",
+   "source": "goout",
+   "name": {
+    "cs": "Jsi na tahu"
+   },
+   "summary": {
+    "cs": "*Rádi hrajete deskové nebo karetní hry? Nebo je nemáte kde a s kým hrát? Přijďte na společné hraní do prostor Vodárenské věže Letná.* Akce *Jsi na tahu* je určena dospělým hráčům deskových a karetních her. Dorazit lze samostatně i ve skupině a zahrát si společně jednu hru nebo se rozdělit do více skupin. Ani jednotlivci se nemusí obávat, že nebudou mít s kým hrát – na místě bude vždy někdo z…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/jsi-na-tahu/szryuqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-08T18:00",
+     "end": "2027-01-08T23:59"
+    }
+   ],
+   "venue": "Vodárenská věž Letná",
+   "area": "Praha 7 – Letná",
+   "lat": 50.1002,
+   "lng": 14.4199,
+   "cat": "city",
+   "free": true
+  },
+  {
    "id": "goout:9637422",
    "source": "goout",
    "name": {
@@ -1695,6 +1489,187 @@
    "free": true
   },
   {
+   "id": "goout:9576479",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Silák Herakles"
+   },
+   "summary": {
+    "cs": "Už jste někdy číhali skrytí v přírodě s nastraženýma ušima a očima na stopkách? V takových chvílích vnímáme i ty nejtišší zvuky z okolí a naše představivost pracuje naplno. Zveme vás na výpravu do starověkého Řecka, plného mýtů a pověstí. Setkáme se s velkým hrdinou Heraklem ve chvíli nejhlubšího soustředění. Jaký je jeho příběh a cesta? Co asi v dálce pozoruje? A kdo nebo co pozoruje jeho?…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-silak-herakles/szejwmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T10:00",
+     "end": "2027-01-12T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9573813",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – V galerii se skicákem: 1918–1938: První republika"
+   },
+   "summary": {
+    "cs": "Přijďte si prohlédnout bohatou škálu uměleckých přístupů moderního a současného umění. Ponořte se i v rámci skupiny do svého světa, kde je prostor a čas dívat se a tvořit. Objevujte. Skicujte v expozici 1918–1938: První republika. Ve Veletržním paláci nyní nabízíme unikátní triptych výstav 19.-21. století. Na trojici výstav navazujeme nabídkou vzdělávacích programů V galerii se skicákem. Jedná…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-v-galerii-se-skicakem-1918-1938-prvni-republika/szncsmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T10:00",
+     "end": "2027-01-12T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true,
+   "also": [
+    "goout"
+   ]
+  },
+  {
+   "id": "goout:9535030",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Po stopách sv. Anežky"
+   },
+   "summary": {
+    "cs": "Kdo byla svatá Anežka, k jakému rodu patřila, proč se stala řeholnicí a jak se žilo za zdmi kláštera? Odpovědi nejen na tyto otázky se děti dozvědí při prohlídce s lektorem, ale především při samostatné pátrací hře. Program žáky seznámí s prvky románské a gotické architektury a s jednotlivými částmi kláštera. Kromě prohlídky unikátních klášterních prostor je možno navštívit i nově otevřené…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-po-stopach-sv-anezky/szfbgky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T10:00",
+     "end": "2027-01-12T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true,
+   "also": [
+    "goout"
+   ]
+  },
+  {
+   "id": "goout:9534962",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – O baroku všemi smysly"
+   },
+   "summary": {
+    "cs": "Barokní umělci věděli, jak nejlépe působit na lidské smysly. Jak dnes baroko působí na nás? Vydejme se na průzkum s pomocí zraku a hmatu. Povedou nás zářivé či temné barvy obrazů, ale také oblé tvary soch. Prozkoumáme hmatovou kolekci Doteky baroka, kde porušíme pravidlo „nedotýkejte se“ a vstoupíme do světa nevidomých. Hmatové zážitky využijeme při modelování v ateliéru. **Cíl programu:** -…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-o-baroku-vsemi-smysly/szmxfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T10:00",
+     "end": "2027-01-12T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534936",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Báseň ve smyčce"
+   },
+   "summary": {
+    "cs": "Jak napsat báseň beze slov? A jak ji přečíst? Inspirujeme se životem a tvorbou básníka, výtvarníka a autora mnoha originálních výtvarných technik – Jiřího Koláře. Zkusíme společně přečíst, rozplést i zauzlovat vlastní báseň ve smyčce. V prostředí expozice Konec černobílé doby vytvoříme vizuální báseň a vyzkoušíme sestavit básně podle návodu. Společně nalezneme, co se skrývá za předmětnou (či…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-basen-ve-smycce/szlwfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T10:00",
+     "end": "2027-01-12T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574180",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Rudolf II. sběratel"
+   },
+   "summary": {
+    "cs": "Přijměte pozvání do Prahy končící renesance, kdy ve městě sídlil císař Rudolf II., který shromáždil vzácnou sbírku umění. Dnes nám z ní zbylo pouze torzo, avšak natolik zajímavé, že pootevře bránu do tohoto období. V ateliéru navážeme na práci manýristických umělců, vědců i řemeslníků a rozšíříme sběratelův kabinet kuriozit. **Cíl programu:** - Cílem programu je seznámit žáky s obdobím manýrismu…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-rudolf-ii-sberatel/szfrsmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T13:00",
+     "end": "2027-01-12T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534980",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Tajemství gotiky"
+   },
+   "summary": {
+    "cs": "Dokážeme dnes porozumět středověkým dílům? Víme, co umělci zobrazovali a co používali ke své tvorbě? Jaký význam mají zobrazené symboly a k čemu díla sloužila? Inovativní pořad seznamuje studenty srze haptické, vizuální a textové indicie interaktivní formou s nejznámějšími díly sbírky i se základními principy gotického umění. Program rozvíjí pozorovací i kognitivní schopnosti a vede k…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-tajemstvi-gotiky/szfyfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T13:00",
+     "end": "2027-01-12T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
    "id": "artmap:55097",
    "source": "artmap",
    "name": {
@@ -1716,6 +1691,31 @@
    "lng": 14.36069,
    "cat": "talk",
    "free": "likely"
+  },
+  {
+   "id": "goout:9638124",
+   "source": "goout",
+   "name": {
+    "cs": "Sraz knihomolů: Gustav Meyrink, Igor Rajič a Matouš Scholler"
+   },
+   "summary": {
+    "cs": "Jedná se o modernizaci zpracování knihy *Neviditelná Praha* od Gustava Meyrinka, tak aby byla přiblížena a relevantní v pojetí i pro současného čtenáře. Kniha je z období samotné Vodárenské věže, takže lze skrz samotné místo nasát atmosféru doby Meyrinka, přitom ale je jeho povídka relevantní i samotným obsahem a podle nás lze jejím prostřednictvím zažít podobným způsobem Prahu i dnes. Proto…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/sraz-knihomolu-gustav-meyrink-igor-rajic-a-matous-scholler/szyyuqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T18:00",
+     "end": "2027-01-12T23:59"
+    }
+   ],
+   "venue": "Vodárenská věž Letná",
+   "area": "Praha 7 – Letná",
+   "lat": 50.1002,
+   "lng": 14.4199,
+   "cat": "city",
+   "free": true
   },
   {
    "id": "artmap:55068",
@@ -1837,6 +1837,32 @@
    "lng": null,
    "cat": "opening",
    "free": "likely"
+  },
+  {
+   "id": "prague.eu:karlinsky-masopust",
+   "source": "prague.eu",
+   "name": {
+    "cs": "Karlínský masopust"
+   },
+   "summary": {
+    "cs": "Jeden z největších venkovních svátků v Karlíně oslaví v roce 2027 24. ročník. Těšit se můžete na tradiční masopustní průvod, pestrý kulturní program, aktivity pro děti a samozřejmě na bohatou nabídku pochoutek — od zabijačkových specialit přes sladké i slané koláče až po další dobroty, které provoní celé Karlínské náměstí."
+   },
+   "url": {
+    "cs": "https://prague.eu/cs/akce/karlinsky-masopust/"
+   },
+   "image": "https://cdn.praguecitytourism.city/2024/12/11153607/Karlinsky-masopust-opet-spojil-komunitu-6.jpg",
+   "dates": [
+    {
+     "start": "2027-02-06T13:00",
+     "end": "2027-02-06T19:00"
+    }
+   ],
+   "venue": "Karlínské náměstí",
+   "area": "Karlín",
+   "lat": 50.09279949784127,
+   "lng": 14.447379277454363,
+   "cat": "city",
+   "free": true
   },
   {
    "id": "prague.eu:dyzajn-market-jaro",
