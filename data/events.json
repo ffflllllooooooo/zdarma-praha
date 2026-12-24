@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:53+01:00",
+ "generated": "2026-12-24T11:13+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,54 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "punctum:night-of-the-living-dead-1968@punctum.cz",
-   "source": "punctum",
-   "name": {
-    "en": "Night of the Living Dead (1968)"
-   },
-   "summary": {
-    "en": "ENG below V předvečer Vánoc si promítneme Romerův debut Noc oživlých mrtvol. Klasika hororu, první zombie film, nemrtví požírající lidské maso. To vše za vůně kapustnice ve vašem oblíbeném žižkovském obýváčku. 19:30 otvíráme 20:00 projekce v angličtině s českými titulky Vstup dobrovolný (doporučené 100-200) Filmový klub Punctum promítá mezinárodní filmy, které jsou kreativní, umělecké a…"
-   },
-   "url": {
-    "en": "https://punctum.cz/event/night-of-the-living-dead-1968"
-   },
-   "dates": [
-    {
-     "start": "2026-12-23T19:00",
-     "end": "2027-01-23T22:00"
-    }
-   ],
-   "venue": "Punctum",
-   "area": "Žižkov",
-   "lat": null,
-   "lng": null,
-   "cat": "music",
-   "free": "donation"
-  },
-  {
-   "id": "crossclub:8755-psytrance",
-   "source": "crossclub",
-   "name": {
-    "cs": "Psytrance"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8755-psytrance/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-23T20:00",
-     "end": "2026-12-23T20:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -1718,6 +1670,281 @@
    "free": true
   },
   {
+   "id": "goout:9576478",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Silák Herakles"
+   },
+   "summary": {
+    "cs": "Už jste někdy číhali skrytí v přírodě s nastraženýma ušima a očima na stopkách? V takových chvílích vnímáme i ty nejtišší zvuky z okolí a naše představivost pracuje naplno. Zveme vás na výpravu do starověkého Řecka, plného mýtů a pověstí. Setkáme se s velkým hrdinou Heraklem ve chvíli nejhlubšího soustředění. Jaký je jeho příběh a cesta? Co asi v dálce pozoruje? A kdo nebo co pozoruje jeho?…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-silak-herakles/szdjwmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T10:00",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574221",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Ozvěny antiky"
+   },
+   "summary": {
+    "cs": "Vypravte se s námi do světa proměn. Vládne zde nejvyšší z olympských bohů Zeus, slávu sklízí hrdina Perseus, krásou oslňuje bohyně Afrodita a vše živé i neživé harmonizuje zpěv Orfeův. Proč byl tento svět tak populární i v době křesťanského renesančního a barokního umění? Zkusme to objevit při prohlídce Schwarzenberského paláce i během výtvarné aktivity. Svět dávné antiky budeme objevovat na…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-ozveny-antiky/szvssmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T10:00",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535029",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Po stopách sv. Anežky"
+   },
+   "summary": {
+    "cs": "Kdo byla svatá Anežka, k jakému rodu patřila, proč se stala řeholnicí a jak se žilo za zdmi kláštera? Odpovědi nejen na tyto otázky se děti dozvědí při prohlídce s lektorem, ale především při samostatné pátrací hře. Program žáky seznámí s prvky románské a gotické architektury a s jednotlivými částmi kláštera. Kromě prohlídky unikátních klášterních prostor je možno navštívit i nově otevřené…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-po-stopach-sv-anezky/szebgky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T10:00",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534935",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Dialogická prohlídka: Umění dlouhého století"
+   },
+   "summary": {
+    "cs": "Jak se dnes díváme na ikonická díla 19. století? Co nám říkají o světě včerejška a o nás samotných? V expozici 1796–1918: Umění dlouhého století se studenti rozdělí do menších týmů a s pomocí indicií se ponoří do jednoho vybraného díla. Útržky textů, fotografie, kresby i haptické stopy je povedou od detailů obrazu a života autora až k širším otázkám dějin a společnosti. Výsledkem není jediná…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-dialogicka-prohlidka-umeni-dlouheho-stoleti/szkwfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T10:00",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534927",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Na hladině i pod hladinou"
+   },
+   "summary": {
+    "cs": "Pozorovali jste už někdy vodu? Víte, jaká kouzla a triky voda umí? Vydejme se společně prozkoumat, jaká voda vlastně je a jak rozmanitě ji můžeme zachytit obrazem. V ateliéru, který se promění v laboratoř, budeme experimentovat s vodou. Budeme pozorovat a vytvářet obrazy, které vzniknou na hladině i pod hladinou. V expozici si podrobně prohlédneme, jak různorodě umělci na přelomu 19. a 20.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-na-hladine-i-pod-hladinou/szcwfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T10:00",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534955",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Rudolf II. sběratel"
+   },
+   "summary": {
+    "cs": "Přijměte pozvání do Prahy končící renesance, kdy ve městě sídlil císař Rudolf II., který shromáždil vzácnou sbírku umění. Dnes nám z ní zbylo pouze torzo, avšak natolik zajímavé, že pootevře bránu do tohoto období. V ateliéru navážeme na práci manýristických umělců, vědců i řemeslníků a rozšíříme sběratelův kabinet kuriozit. **Cíl programu:** - Cílem programu je seznámit žáky s obdobím manýrismu…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-rudolf-ii-sberatel/szfxfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T11:30",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534933",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Komentovaná prohlídka: 1796–1918: Umění dlouhého století"
+   },
+   "summary": {
+    "cs": "Komentovaná prohlídka představuje umění 19. a počátku 20. století v tematických souvislostech. V kapitolách expozice nazvaných Člověk, Svět a Ideje vstupují díla do dialogu napříč časem, směry i médii. Vedle sebe objevíme práce klasiků českého umění, jako jsou Josef Mánes, Jakub Schikaneder nebo František Ženíšek, a průkopníků moderny, jakými byli Emil Filla, František Kupka či Pablo Picasso.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-komentovana-prohlidka-1796-1918-umeni-dlouheho-stoleti/sziwfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T12:00",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535021",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Středověké umění a literatura"
+   },
+   "summary": {
+    "cs": "Jak úzká je souvislost mezi středověkým výtvarným uměním a literaturou? Jaké literární žánry se ve středověku objevovaly a jaká byla jejich reflexe v umění? Program skrze čtené úryvky středověkých literárních děl seznámí studenty s dobovou literaturou a se středověkým světonázorem. Objasní symbolické obrazové vyjadřování a upozorní na reflektování historických, duchovních i společenských…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-stredoveke-umeni-a-literatura/szvagky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T13:00",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9633728",
+   "source": "goout",
+   "name": {
+    "cs": "Češi v Kanadě: možnosti výzkumu"
+   },
+   "summary": {
+    "cs": "Přednášející pohovoří o historii českého vystěhovalectví do země javorového listu, místech s největší koncentrací krajanů a dosud málo známých materiálech v tamních muzeích a archivech. Vydal řadu publikací, v nichž mapuje stopy českých migrantů a cestovatelů ve světě, zejména v Americe. Přednáší PhDr. Martin Nekola. Přednášku z cyklu Genealogie+ pořádá Národní knihovna ČR ve spolupráci s Českou…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/cesi-v-kanade-moznosti-vyzkumu/szdynqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T18:00",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Národní knihovna ČR",
+   "area": "Praha 1",
+   "lat": 50.0866,
+   "lng": 14.416,
+   "cat": "city",
+   "free": true
+  },
+  {
+   "id": "goout:9637432",
+   "source": "goout",
+   "name": {
+    "cs": "Urban Talks: Béatrice Grenier"
+   },
+   "summary": {
+    "cs": "**Urban Talks: Béatrice Grenier** \\ **Muzeum a jeho město** Muzea už dávno nejsou jen místy, kde vystavujeme umění. Stávají se důležitou součástí městského života, ovlivňují podobu veřejného prostoru a otevírají nové možnosti, jak propojovat architekturu, kulturu a město. Jakou roli ale mohou hrát v jeho budoucím rozvoji? Pařížská kurátorka, autorka a editorka Béatrice Grenier, která působí ve…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/urban-talks-beatrice-grenier/szhwtqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T19:00",
+     "end": "2027-01-13T20:30"
+    }
+   ],
+   "venue": "CAMP – Centrum architektury a městského plánování",
+   "area": "Praha 8 – Karlín",
+   "lat": 50.0929,
+   "lng": 14.4435,
+   "cat": "talk",
+   "free": true
+  },
+  {
+   "id": "goout:9635932",
+   "source": "goout",
+   "name": {
+    "cs": "KineDok uvádí: Návratové centrum Bürglkopf"
+   },
+   "summary": {
+    "cs": "Tyrolská krajina kolem hory Bürglkopf skrývá přísně střežené azylové centrum. Dokumentární snímek zachycuje výpovědi uprchlíků i místních obyvatel a přibližuje každodenní realitu systému, který nabízí jen minimální šanci na setrvání v bezpečí. Navzdory omezením si azylanti uchovávají důstojnost a naději. **Další informace** - Film je uváděn v rámci výstavy Až spadnou zdi. - Promítání se koná ve…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/kinedok-uvadi-navratove-centrum-burglkopf/szhmrqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T19:30",
+     "end": "2027-01-13T23:59"
+    }
+   ],
+   "venue": "Atrium Žižkov",
+   "area": "Praha 3 – Žižkov",
+   "lat": 50.0817,
+   "lng": 14.4528,
+   "cat": "city",
+   "free": true
+  },
+  {
    "id": "artmap:55068",
    "source": "artmap",
    "name": {
@@ -1845,10 +2072,11 @@
     "cs": "Karlínský masopust"
    },
    "summary": {
-    "cs": "Jeden z největších venkovních svátků v Karlíně oslaví v roce 2027 24. ročník. Těšit se můžete na tradiční masopustní průvod, pestrý kulturní program, aktivity pro děti a samozřejmě na bohatou nabídku pochoutek — od zabijačkových specialit přes sladké i slané koláče až po další dobroty, které provoní celé Karlínské náměstí."
+    "cs": "Jedna z největších venkovních slavností v Karlíně se v roce 2027 uskuteční již počtyřiadvacáté. Těšit se můžete na tradiční masopustní průvod, pestrý kulturní program, aktivity pro děti i bohatou nabídku dobrot. Chybět nebudou zabijačkové speciality, sladké a slané koláče ani další pochoutky, jejichž vůně zaplní celé Karlínské náměstí."
    },
    "url": {
-    "cs": "https://prague.eu/cs/akce/karlinsky-masopust/"
+    "cs": "https://prague.eu/cs/akce/karlinsky-masopust/",
+    "en": "https://prague.eu/en/akce/karlin-carnival/"
    },
    "image": "https://cdn.praguecitytourism.city/2024/12/11153607/Karlinsky-masopust-opet-spojil-komunitu-6.jpg",
    "dates": [
