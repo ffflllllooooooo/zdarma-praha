@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:13+01:00",
+ "generated": "2026-12-25T11:22+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -1945,6 +1945,181 @@
    "free": true
   },
   {
+   "id": "goout:9574799",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – O mamince"
+   },
+   "summary": {
+    "cs": "Víte, co má společného Svátek matek s Pannou Marií a sv. Annou? Přijďte na povídání o životech Panny Marie, sv. Josefa, sv. Jáchyma a Anny. Dozvíte se, proč má Maria na hlavě korunu, proč nosí modrý plášť a proč vlastně patří k nejčastěji zobrazovaným postavám středověkého umění. V ateliéru si budete moci vyzkoušet techniku akvarelu. **Cíl programu:** - Seznámit se se Svátkem matek, jeho smyslem…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-o-mamince/szyqtmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T10:00",
+     "end": "2027-01-14T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9573902",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Jak se dívat na obraz?"
+   },
+   "summary": {
+    "cs": "Program je určen pro první návštěvu galerie. Studenty seznámí se základními formotvornými znaky obrazu: kompozice, barva, světlo, prostor, pohyb, proporce a s proměnami těchto znaků v slohových obdobích gotiky, renesance, baroka. Spolu s formálními znaky uměleckého díla bude sledován vývoj témat a výtvarných technik. Program probíhá v expozici dialogickou formou, je doplněn ukázkami reprodukcí a…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-jak-se-divat-na-obraz/szcgsmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T10:00",
+     "end": "2027-01-14T23:59"
+    }
+   ],
+   "venue": "Šternberský palác",
+   "area": "Praha 1",
+   "lat": 50.0906,
+   "lng": 14.3967,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534954",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – V grafickém kabinetu"
+   },
+   "summary": {
+    "cs": "Vstupme do grafické dílny plné křehkých kreseb či grafik starých mistrů. Že nevíte, co přesně je grafika a jak se liší od kresby? Prostřednictvím interaktivního dialogu přímo v expozici porozumíme významu reprodukce a grafické produkce umění. Jednu z grafických technik si vyzkoušíme v ateliéru na grafickém lisu až po konečný výtisk. **Cíl programu:** - Poznat proměny grafických technik na…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-v-grafickem-kabinetu/szexfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T10:00",
+     "end": "2027-01-14T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534894",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – V galerii se skicákem: 1796–1918: Umění dlouhého století"
+   },
+   "summary": {
+    "cs": "Přijďte si prohlédnout bohatou škálu uměleckých přístupů moderního a současného umění. Ponořte se i v rámci skupiny do svého světa, kde je prostor a čas dívat se a tvořit. Objevujte. Skicujte v expozici 1796–1918: Umění dlouhého století Ve Veletržním paláci nyní nabízíme unikátní triptych výstav 19.-21. století. Na trojici výstav navazujeme nabídkou vzdělávacích programů V galerii se skicákem.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-v-galerii-se-skicakem-1796-1918-umeni-dlouheho-stoleti/sztufky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T10:00",
+     "end": "2027-01-14T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534963",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Hledání baroka"
+   },
+   "summary": {
+    "cs": "Co je to vlastně „baroko“? Která témata byla oblíbená a jak je umělci vyjadřovali? Pusťme se do pátrání a objevme klíče k barokním obrazům a sochám. Ducha a atmosféru doby se pokusíme pochopit prostřednictvím legend, divadla a hudby. **Cíl programu:** - Rozpoznat základní znaky kulturního slohu a uvést jeho představitele. - Čtení barokních obrazů a soch, jejich reflexe a intepretace v různých…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-hledani-baroka/sznxfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T10:30",
+     "end": "2027-01-14T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535028",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Po stopách sv. Anežky"
+   },
+   "summary": {
+    "cs": "Kdo byla svatá Anežka, k jakému rodu patřila, proč se stala řeholnicí a jak se žilo za zdmi kláštera? Odpovědi nejen na tyto otázky se děti dozvědí při prohlídce s lektorem, ale především při samostatné pátrací hře. Program žáky seznámí s prvky románské a gotické architektury a s jednotlivými částmi kláštera. Kromě prohlídky unikátních klášterních prostor je možno navštívit i nově otevřené…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-po-stopach-sv-anezky/szdbgky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T13:00",
+     "end": "2027-01-14T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9635446",
+   "source": "goout",
+   "name": {
+    "cs": "Member Studio Visit: Klauzury ateliéru Intermédia 1 na AVU s Milenou Dopitovou"
+   },
+   "summary": {
+    "cs": "Návštěva klauzurní výstavy AVU v ateliéru Intermédia 1. Profesorka a vedoucí ateliéru Milena Dopitová, jejíž dílo je aktuálně součástí výstavy *Memory of Touch: Kapitola II* v Kunsthalle Praha, provede účastnictvo vystavenými studentskými pracemi a představí svůj přístup k výuce umění. Přiblíží principy a metody, které se studentstvem v ateliéru uplatňuje, i to, jak společně rozvíjejí umělecké…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/member-studio-visit-klauzury-atelieru-intermedia-1-na-avu-s-milenou-dopitovou/szvrqqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T17:00",
+     "end": "2027-01-14T23:59"
+    }
+   ],
+   "venue": "Kunsthalle Praha",
+   "area": "Praha 1",
+   "lat": 50.0923,
+   "lng": 14.4096,
+   "cat": "art",
+   "free": true
+  },
+  {
    "id": "artmap:55068",
    "source": "artmap",
    "name": {
@@ -1967,7 +2142,10 @@
    "lat": 50.0729059,
    "lng": 14.4179984,
    "cat": "talk",
-   "free": "likely"
+   "free": "likely",
+   "also": [
+    "goout"
+   ]
   },
   {
    "id": "artmap:55091",
@@ -2081,8 +2259,8 @@
    "image": "https://cdn.praguecitytourism.city/2024/12/11153607/Karlinsky-masopust-opet-spojil-komunitu-6.jpg",
    "dates": [
     {
-     "start": "2027-02-06T13:00",
-     "end": "2027-02-06T19:00"
+     "end": "2027-02-06T19:00",
+     "start": "2027-02-06T13:00"
     }
    ],
    "venue": "Karlínské náměstí",
