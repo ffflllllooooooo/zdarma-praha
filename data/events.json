@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:22+01:00",
+ "generated": "2026-12-26T10:49+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -1040,27 +1040,27 @@
    "free": true
   },
   {
+   "area": "Praha 1",
+   "cat": "talk",
+   "dates": [
+    {
+     "end": "2027-01-07T18:00",
+     "start": "2027-01-07T18:00"
+    }
+   ],
+   "free": "likely",
    "id": "artmap:55156",
-   "source": "artmap",
+   "lat": 50.0870578,
+   "lng": 14.429897,
    "name": {
     "cs": "Pražský křest knihy Odcházení"
    },
+   "source": "artmap",
    "summary": {},
    "url": {
     "cs": "https://www.artmap.cz/eventy/prazsky-krest-knihy-odchazeni"
    },
-   "dates": [
-    {
-     "start": "2027-01-07T18:00",
-     "end": "2027-01-07T18:00"
-    }
-   ],
-   "venue": "Knihkupectví ArtMap v Praze",
-   "area": "Praha 1",
-   "lat": 50.0870578,
-   "lng": 14.429897,
-   "cat": "talk",
-   "free": "likely"
+   "venue": "Knihkupectví ArtMap v Praze"
   },
   {
    "id": "goout:9576475",
@@ -1622,27 +1622,27 @@
    "free": true
   },
   {
+   "area": "Praha 6",
+   "cat": "talk",
+   "dates": [
+    {
+     "end": "2027-01-12T18:00",
+     "start": "2027-01-12T18:00"
+    }
+   ],
+   "free": "likely",
    "id": "artmap:55097",
-   "source": "artmap",
+   "lat": 50.081865,
+   "lng": 14.36069,
    "name": {
     "cs": "Mark Ther – Puck"
    },
+   "source": "artmap",
    "summary": {},
    "url": {
     "cs": "https://www.artmap.cz/eventy/mark-ther-puck-12-1"
    },
-   "dates": [
-    {
-     "start": "2027-01-12T18:00",
-     "end": "2027-01-12T18:00"
-    }
-   ],
-   "venue": "Galerie Kuzebauch",
-   "area": "Praha 6",
-   "lat": 50.081865,
-   "lng": 14.36069,
-   "cat": "talk",
-   "free": "likely"
+   "venue": "Galerie Kuzebauch"
   },
   {
    "id": "goout:9638124",
@@ -2120,56 +2120,306 @@
    "free": true
   },
   {
+   "area": "Praha 8",
+   "cat": "talk",
+   "dates": [
+    {
+     "end": "2027-01-14T20:30",
+     "start": "2027-01-14T19:00"
+    }
+   ],
+   "free": "likely",
    "id": "artmap:55068",
-   "source": "artmap",
+   "lat": 50.0729059,
+   "lng": 14.4179984,
    "name": {
     "cs": "Rethink Architecture: Retrospektiva"
    },
+   "source": "artmap",
    "summary": {
     "cs": "Architektura a urbanismus"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/rethink-architecture-retrospektiva"
    },
-   "dates": [
-    {
-     "start": "2027-01-14T19:00",
-     "end": "2027-01-14T20:30"
-    }
-   ],
    "venue": "CAMP",
-   "area": "Praha 8",
-   "lat": 50.0729059,
-   "lng": 14.4179984,
-   "cat": "talk",
-   "free": "likely",
    "also": [
     "goout"
    ]
   },
   {
+   "area": "Praha 7",
+   "cat": "opening",
+   "dates": [
+    {
+     "end": "2027-01-14T19:00",
+     "start": "2027-01-14T19:00"
+    }
+   ],
+   "free": true,
    "id": "artmap:55091",
-   "source": "artmap",
+   "lat": 50.105723,
+   "lng": 14.43256,
    "name": {
     "cs": "Samuel Kollárik – Phallic Illusion"
    },
+   "source": "artmap",
    "summary": {
     "cs": "Malba, Současné umění"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/samuel-kollarik-phallic-illusion-2027-01-14-1900"
    },
+   "venue": "Trafo Gallery"
+  },
+  {
+   "id": "goout:9574811",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Tajemství ptačího stromu"
+   },
+   "summary": {
+    "cs": "Zdánlivě klidný obraz Václava Vavřince Reinera Ptactvo v krajině s výrovkou skrývá dramatický děj a jisté morální poselství. Podaří se nám je společně najít? Náladu krajinné scenérie přiblíží hlasy ptáků. Zkoumání ptačích motivů a jejich symboliky doplní společná tvorba koláže v ateliéru. **Cíl programu:** - program s výtvarnou dílnou rozvíjí představivost, kombinační schopnosti a logické…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-tajemstvi-ptaciho-stromu/szlrtmy/"
+   },
    "dates": [
     {
-     "start": "2027-01-14T19:00",
-     "end": "2027-01-14T19:00"
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T23:59"
     }
    ],
-   "venue": "Trafo Gallery",
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574790",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Co si šeptají andělé"
+   },
+   "summary": {
+    "cs": "S postavami andělů se mezi „Starými mistry“ setkáváme velmi často. O čem si povídají, jací jsou a jak vypadají? Porozumíme němé řeči jejich gest a výrazů? V ateliéru stvoříme své vlastní andělské bytosti. Program je možné rozšířit o vánoční tématiku. **Cíl programu:** - Cílem programu je nalézt andělské bytosti v jednotlivých slohových obdobích a rozpoznat jejích charakteristické znaky. -…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-co-si-septaji-andele/szpqtmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9573900",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Svět na stole"
+   },
+   "summary": {
+    "cs": "Co se děje v zátiší? Mohou se namalované předměty zhmotnit před našima očima? Je v obraze čas, pohyb, zvuk, vůně? Zastavíme se u zátiší s vázou a květinami nebo u zobrazení bohatě prostřeného stolu a zapojíme naše smysly. Dokážeme si představit vůně, pachy linoucí se z lahůdek v obraze a cítit jemné vibrace motýlích křídel? Zdánlivě tichý a statický svět věcí nakonec pod rukama dětí ožije v…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-svet-na-stole/szagsmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T23:59"
+    }
+   ],
+   "venue": "Šternberský palác",
+   "area": "Praha 1",
+   "lat": 50.0906,
+   "lng": 14.3967,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9573819",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Na stopě"
+   },
+   "summary": {
+    "cs": "Vyšetřování 130 let starého zločinu nás zavede do temných zákoutí Prahy konce 19. století. Staneme se detektivy, kteří odkrývají indicie o životě v chudinském ghettu Josefova, o nelehkém postavení žen a dětí tehdejšího velkoměsta. Dílo Jakuba Schikanedera Vražda v domě nám odkryje místo činu: Bude případ uzavřen či odložen? Pomocí dramatických technik, živých obrazů a vstupování do rolí…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-na-stope/sztcsmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
    "area": "Praha 7",
-   "lat": 50.105723,
-   "lng": 14.43256,
-   "cat": "opening",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535054",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Barevný svět"
+   },
+   "summary": {
+    "cs": "Jakými barvami je zaplněn náš svět? Které barvy jsou základní a které odvozené, které teplé a které studené? A víte, že i barvy mají své „kamarádky“? Povídání a skupinové hry určené nejmenším seznámí děti zábavnou formou s mícháním barev a jejich vzájemnými vztahy. Před obrazy budeme hledat barevné harmonie a kontrasty, poodhalíme roušku tajemství výroby některých barev ve středověku a zjistíme,…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-barevny-svet/szecgky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535048",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Dílna středověkého malíře"
+   },
+   "summary": {
+    "cs": "Povídání o Karlu IV. a jeho dvorním malíři Theodorikovi, o hradu Karlštejně a kapli sv. Kříže. Co všechno nám prozradí Theodorikovy obrazy? Seznámíme se s provozem dílny středověkého malíře, s tajemstvím vzniku deskových obrazů a s pojmy mistr, tovaryš, učedník, dílna, vzorník ad. Nejprve nás čeká aktivita v expozici, poté společně proměníme dětský ateliér v „opravdovou Theodorikovu dílnu“, ve…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-dilna-stredovekeho-malire/szxbgky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534884",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – V krystalu"
+   },
+   "summary": {
+    "cs": "Posviťme si na krystal a objevme v malém blýskavém pokladu možnosti pro velké experimenty. Inspirováni dílem Wenzela Hablika pojďme navrhovat a stavět „vzdušné“ zámky. Jako stavební prvek nám poslouží princip krystalické struktury. Tvar nám bude narůstat pomocí razítek a kaleidoskopu. Vytvoříme zářivou krystalickou stavbu. **Cíl programu:** - Vnímat přírodu jako umělecký inspirační zdroj:…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-v-krystalu/szjufky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534878",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Vítejte v galerii"
+   },
+   "summary": {
+    "cs": "Nechme společně zaznít otázku „Co je to galerie?“ a v průběhu programu na ni hledejme odpověď. V rolích přátel umění a učenců se vydáme po stopách jejího vzniku a smyslu v proměnách času. Společně prozkoumáme, co všechno můžeme v galerii vidět, kdo ji navštěvuje a k čemu takové místo vlastně slouží. Založíme galerii a obohatíme ji o umělecké žánry, jako jsou portrét, krajinomalba a zátiší.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-vitejte-v-galerii/szdufky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T10:00",
+     "end": "2027-01-15T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574482",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Okem renesance"
+   },
+   "summary": {
+    "cs": "Pojďte s tužkou v ruce zkoumat principy renesančního umění ve Schwarzenberském paláci. Jak se rozvoj humanitních věd, s důrazem na individualitu člověka, promítl do umění Albrechta Dürera nebo Lucase Cranacha? Dá se krása spočítat? Co je prostorová perspektiva a jakou roli hraje v obraze symetrie? Vše okusíme prostřednictvím vlastní tvorby mezi obrazy. **Cíl programu:** - rozpoznat základní…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-okem-renesance/szhetmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T11:30",
+     "end": "2027-01-15T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574222",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Ozvěny antiky"
+   },
+   "summary": {
+    "cs": "Vypravte se s námi do světa proměn. Vládne zde nejvyšší z olympských bohů Zeus, slávu sklízí hrdina Perseus, krásou oslňuje bohyně Afrodita a vše živé i neživé harmonizuje zpěv Orfeův. Proč byl tento svět tak populární i v době křesťanského renesančního a barokního umění? Zkusme to objevit při prohlídce Schwarzenberského paláce i během výtvarné aktivity. Svět dávné antiky budeme objevovat na…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-ozveny-antiky/szwssmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T11:30",
+     "end": "2027-01-15T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
    "free": true
   },
   {
