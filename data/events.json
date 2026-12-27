@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:49+01:00",
+ "generated": "2026-12-27T11:09+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,35 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "prague.eu:jazz-harmony-collective",
-   "source": "prague.eu",
-   "name": {
-    "cs": "Jazz Harmony Collective",
-    "en": "Jazz Harmony Collective"
-   },
-   "summary": {
-    "cs": "Zažijte večer, kde se autentický jazz tradičního swingu prolíná s improvizací a živou energií v podání kapely Jazz Harmony Collective v klubu Jazz Republic. Kvarteto vedené saxofonistou Bedřichem Šmardou, známým svou precizní swingovou frázi a jedinečnou schopností propojit klasický styl 30. let s moderní jazzovou energií,přináší do pražského klubu hudbu, která má šarm, rytmus i hloubku.",
-    "en": "Experience an evening where the authentic jazz of traditional swing blends with improvisation and vibrant energy, brought to life by Jazz Harmony Collective at Jazz Republic. Led by saxophonist Bedřich Šmarda, renowned for his precise swing phrasing and unique ability to bridge the classic sounds of the 1930s with the energy of modern jazz, this quartet brings music to Prague’s jazz club scene that is full of charm, rhythm, and depth."
-   },
-   "url": {
-    "cs": "https://prague.eu/cs/akce/jazz-harmony-collective/",
-    "en": "https://prague.eu/en/akce/jazz-harmony-collective/"
-   },
-   "image": "https://cdn.praguecitytourism.city/2024/12/04134713/008_20260216_DSC7013_edit.jpg",
-   "dates": [
-    {
-     "end": "2026-12-26T23:59",
-     "start": "2026-12-26T20:00"
-    }
-   ],
-   "venue": "Jazz Republic",
-   "area": "Staré Město",
-   "lat": 50.08414963409315,
-   "lng": 14.418556430024706,
-   "cat": "music",
    "free": true
   },
   {
@@ -1040,27 +1011,27 @@
    "free": true
   },
   {
-   "area": "Praha 1",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2027-01-07T18:00",
-     "start": "2027-01-07T18:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:55156",
-   "lat": 50.0870578,
-   "lng": 14.429897,
+   "source": "artmap",
    "name": {
     "cs": "Pražský křest knihy Odcházení"
    },
-   "source": "artmap",
    "summary": {},
    "url": {
     "cs": "https://www.artmap.cz/eventy/prazsky-krest-knihy-odchazeni"
    },
-   "venue": "Knihkupectví ArtMap v Praze"
+   "dates": [
+    {
+     "start": "2027-01-07T18:00",
+     "end": "2027-01-07T18:00"
+    }
+   ],
+   "venue": "Knihkupectví ArtMap v Praze",
+   "area": "Praha 1",
+   "lat": 50.0870578,
+   "lng": 14.429897,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "goout:9576475",
@@ -1622,27 +1593,27 @@
    "free": true
   },
   {
-   "area": "Praha 6",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2027-01-12T18:00",
-     "start": "2027-01-12T18:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:55097",
-   "lat": 50.081865,
-   "lng": 14.36069,
+   "source": "artmap",
    "name": {
     "cs": "Mark Ther – Puck"
    },
-   "source": "artmap",
    "summary": {},
    "url": {
     "cs": "https://www.artmap.cz/eventy/mark-ther-puck-12-1"
    },
-   "venue": "Galerie Kuzebauch"
+   "dates": [
+    {
+     "start": "2027-01-12T18:00",
+     "end": "2027-01-12T18:00"
+    }
+   ],
+   "venue": "Galerie Kuzebauch",
+   "area": "Praha 6",
+   "lat": 50.081865,
+   "lng": 14.36069,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "goout:9638124",
@@ -2120,57 +2091,57 @@
    "free": true
   },
   {
-   "area": "Praha 8",
-   "cat": "talk",
-   "dates": [
-    {
-     "end": "2027-01-14T20:30",
-     "start": "2027-01-14T19:00"
-    }
-   ],
-   "free": "likely",
    "id": "artmap:55068",
-   "lat": 50.0729059,
-   "lng": 14.4179984,
+   "source": "artmap",
    "name": {
     "cs": "Rethink Architecture: Retrospektiva"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Architektura a urbanismus"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/rethink-architecture-retrospektiva"
    },
+   "dates": [
+    {
+     "start": "2027-01-14T19:00",
+     "end": "2027-01-14T20:30"
+    }
+   ],
    "venue": "CAMP",
+   "area": "Praha 8",
+   "lat": 50.0729059,
+   "lng": 14.4179984,
+   "cat": "talk",
+   "free": "likely",
    "also": [
     "goout"
    ]
   },
   {
-   "area": "Praha 7",
-   "cat": "opening",
-   "dates": [
-    {
-     "end": "2027-01-14T19:00",
-     "start": "2027-01-14T19:00"
-    }
-   ],
-   "free": true,
    "id": "artmap:55091",
-   "lat": 50.105723,
-   "lng": 14.43256,
+   "source": "artmap",
    "name": {
     "cs": "Samuel Kollárik – Phallic Illusion"
    },
-   "source": "artmap",
    "summary": {
     "cs": "Malba, Současné umění"
    },
    "url": {
     "cs": "https://www.artmap.cz/eventy/samuel-kollarik-phallic-illusion-2027-01-14-1900"
    },
-   "venue": "Trafo Gallery"
+   "dates": [
+    {
+     "start": "2027-01-14T19:00",
+     "end": "2027-01-14T19:00"
+    }
+   ],
+   "venue": "Trafo Gallery",
+   "area": "Praha 7",
+   "lat": 50.105723,
+   "lng": 14.43256,
+   "cat": "opening",
+   "free": true
   },
   {
    "id": "goout:9574811",
