@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:09+01:00",
+ "generated": "2026-12-28T12:17+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,29 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "crossclub:8740-sundej-se-sunday",
-   "source": "crossclub",
-   "name": {
-    "cs": "Sundej Se Sunday"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8740-sundej-se-sunday/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-27T22:00",
-     "end": "2026-12-27T22:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -247,6 +224,29 @@
    "lat": 49.9756,
    "lng": 14.3962,
    "cat": "stage",
+   "free": true
+  },
+  {
+   "id": "crossclub:8765-los-tekkenos",
+   "source": "crossclub",
+   "name": {
+    "cs": "Los Tekkenos"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8765-los-tekkenos/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-04T20:00",
+     "end": "2027-01-04T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
    "free": true
   },
   {
@@ -525,6 +525,56 @@
    "lat": 50.1012,
    "lng": 14.4328,
    "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "artmap:55187",
+   "source": "artmap",
+   "name": {
+    "cs": "Waiting for Now to Happen"
+   },
+   "summary": {
+    "cs": "Malba, Socha a objekt"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/waiting-for-now-to-happen-2"
+   },
+   "dates": [
+    {
+     "start": "2027-01-05T18:00",
+     "end": "2027-01-05T18:00"
+    }
+   ],
+   "venue": "Spot Gallery",
+   "area": "Praha 2",
+   "lat": 50.0742688,
+   "lng": 14.4425735,
+   "cat": "opening",
+   "free": true
+  },
+  {
+   "id": "artmap:55189",
+   "source": "artmap",
+   "name": {
+    "cs": "Project Room: Paula Gogola"
+   },
+   "summary": {
+    "cs": "Malba"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/project-room-paula-gogola-2"
+   },
+   "dates": [
+    {
+     "start": "2027-01-05T18:00",
+     "end": "2027-01-05T18:00"
+    }
+   ],
+   "venue": "Spot Gallery",
+   "area": "Praha 2",
+   "lat": 50.0742688,
+   "lng": 14.4425735,
+   "cat": "opening",
    "free": true
   },
   {
@@ -2390,6 +2440,31 @@
    "area": "Praha 1",
    "lat": 50.0891,
    "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9637434",
+   "source": "goout",
+   "name": {
+    "cs": "Archidílna: Ulice, která žije"
+   },
+   "summary": {
+    "cs": "Co dělá z obyčejné ulice místo, kde chceme trávit čas, potkávat se s kamarády a objevovat nové věci? Společně nahlédneme do knih oceňovaného architekta a urbanisty Jana Gehla *Města pro lidi* a *Nové městské prostory* a zamyslíme se nad tím, jak veřejný prostor ovlivňuje náš každodenní život. Budeme pátrat po tom, co městským ulicím chybí, co v nich naopak přebývá a co potřebují k tomu, aby se v…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/archidilna-ulice-ktera-zije/szjwtqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-17T10:00",
+     "end": "2027-01-17T12:00"
+    }
+   ],
+   "venue": "CAMP – Centrum architektury a městského plánování",
+   "area": "Praha 8 – Karlín",
+   "lat": 50.0929,
+   "lng": 14.4435,
    "cat": "kids",
    "free": true
   },
