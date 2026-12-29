@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:17+01:00",
+ "generated": "2026-12-29T11:51+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -99,29 +99,6 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "art",
-   "free": true
-  },
-  {
-   "id": "crossclub:8731-los-tekkenos",
-   "source": "crossclub",
-   "name": {
-    "cs": "Los Tekkenos"
-   },
-   "summary": {},
-   "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8731-los-tekkenos/"
-   },
-   "dates": [
-    {
-     "start": "2026-12-28T20:00",
-     "end": "2026-12-28T20:00"
-    }
-   ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
-   "lat": null,
-   "lng": null,
-   "cat": "club",
    "free": true
   },
   {
@@ -247,6 +224,31 @@
    "lat": null,
    "lng": null,
    "cat": "club",
+   "free": true
+  },
+  {
+   "id": "goout:9639280",
+   "source": "goout",
+   "name": {
+    "cs": "Dance Well"
+   },
+   "summary": {
+    "cs": "**Ozdravná síla tance pro každé tělo, bez ohledu na věk, zkušenosti či fyzické možnosti.** Pravidelná taneční setkání otevírají prostor lidem, kterým do života vstoupila Parkinsonova choroba nebo jiná pohybová omezení. Jsou pozvánkou k péči o sebe sama, k radosti z pohybu a k prožitku sounáležitosti tady a teď. Lekce vede tým zkušených profesionálních umělkyň a umělců vyškolených v rámci…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/dance-well/szfvwqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-05T10:00",
+     "end": "2027-01-05T23:59"
+    }
+   ],
+   "venue": "Klášter sv. Anežky České",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "city",
    "free": true
   },
   {
@@ -1459,6 +1461,31 @@
    "lat": 50.0929,
    "lng": 14.4435,
    "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9639286",
+   "source": "goout",
+   "name": {
+    "cs": "Dance Well"
+   },
+   "summary": {
+    "cs": "**Ozdravná síla tance pro každé tělo, bez ohledu na věk, zkušenosti či fyzické možnosti.** Pravidelná taneční setkání otevírají prostor lidem, kterým do života vstoupila Parkinsonova choroba nebo jiná pohybová omezení. Jsou pozvánkou k péči o sebe sama, k radosti z pohybu a k prožitku sounáležitosti tady a teď. Lekce vede tým zkušených profesionálních umělkyň a umělců vyškolených v rámci…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/dance-well/szlvwqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T10:00",
+     "end": "2027-01-12T23:59"
+    }
+   ],
+   "venue": "KC VOZOVNA",
+   "area": "Praha 3 – Žižkov",
+   "lat": 50.0918,
+   "lng": 14.4785,
+   "cat": "city",
    "free": true
   },
   {
