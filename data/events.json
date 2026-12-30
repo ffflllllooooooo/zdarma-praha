@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:51+01:00",
+ "generated": "2026-12-30T11:38+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -201,6 +201,31 @@
    "lat": 49.9756,
    "lng": 14.3962,
    "cat": "stage",
+   "free": true
+  },
+  {
+   "id": "punctum:yoga-s-ivetou-nykodymovou-50@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "Yoga s Ivetou Nykodýmovou"
+   },
+   "summary": {
+    "en": "! nutná rezervace / reservation needed ! V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00. Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně. Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-50"
+   },
+   "dates": [
+    {
+     "start": "2027-01-04T18:30",
+     "end": "2027-01-04T20:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
    "free": true
   },
   {
@@ -605,6 +630,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8771-dnb-night",
+   "source": "crossclub",
+   "name": {
+    "cs": "Dnb Night"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8771-dnb-night/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-05T20:00",
+     "end": "2027-01-05T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "goout:9574797",
    "source": "goout",
    "name": {
@@ -860,6 +908,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8772-china-electro",
+   "source": "crossclub",
+   "name": {
+    "cs": "China Electro"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8772-china-electro/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-06T20:00",
+     "end": "2027-01-06T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "goout:9576480",
    "source": "goout",
    "name": {
@@ -1063,6 +1134,29 @@
    "free": true
   },
   {
+   "id": "artmap:55190",
+   "source": "artmap",
+   "name": {
+    "cs": "Jak se některá zkušenost stává uměním, zatímco jiná zůstává zraněním?"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/jak-se-nektera-zkusenost-stava-umenim-zatimco-jina-zustava-zranenim-7-1"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T17:00",
+     "end": "2027-01-07T17:00"
+    }
+   ],
+   "venue": "Galerie AVU",
+   "area": "Praha 7",
+   "lat": 50.1008082,
+   "lng": 14.4262368,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
    "id": "artmap:55156",
    "source": "artmap",
    "name": {
@@ -1084,6 +1178,31 @@
    "lng": 14.429897,
    "cat": "talk",
    "free": "likely"
+  },
+  {
+   "id": "goout:9636837",
+   "source": "goout",
+   "name": {
+    "cs": "Až do dna!"
+   },
+   "summary": {
+    "cs": "**Komentované pásmo krátkých filmů** Hospoda jako svébytný společenský prostor i alkohol jako společenský fenomén se v českém filmu objevují napříč jeho historií. Program nazvaný *Až do dna!* vychází z příspěvků Luboše Marka, Terezie Hlaváčkové a Michaely Mertové, které zazněly v květnu loňského roku na mezinárodní konferenci Hospodo, nalej! Na hospodský prostor, pivní rituály i léčbu…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/az-do-dna/szmxsqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-07T19:00",
+     "end": "2027-01-07T23:59"
+    }
+   ],
+   "venue": "Kino Ponrepo",
+   "area": "Praha 1",
+   "lat": 50.0832,
+   "lng": 14.4177,
+   "cat": "film",
+   "free": true
   },
   {
    "id": "goout:9576475",
@@ -1336,6 +1455,31 @@
    "free": true
   },
   {
+   "id": "goout:9636839",
+   "source": "goout",
+   "name": {
+    "cs": "Předpokoj"
+   },
+   "summary": {
+    "cs": "Janek se vrací do Finska pro červenou kšiltovku, kterou chce věnovat Aničce. Během pobytu na severu v něm pomalu sílí vědomí neurčité změny. Krátce před odjezdem našel ve schránce dopis, který se zdráhá otevřít. Cosi mu napovídá, že patří někomu jinému. Vnější události ustupují na chvíli do pozadí a samota se stává prostorem pro vzpomínky i možnost skutečného setkání."
+   },
+   "url": {
+    "cs": "https://goout.net/cs/predpokoj/szoxsqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-08T18:00",
+     "end": "2027-01-08T23:59"
+    }
+   ],
+   "venue": "Kino Ponrepo",
+   "area": "Praha 1",
+   "lat": 50.0832,
+   "lng": 14.4177,
+   "cat": "film",
+   "free": true
+  },
+  {
    "id": "goout:9637422",
    "source": "goout",
    "name": {
@@ -1386,31 +1530,31 @@
    "free": true
   },
   {
-   "id": "petrohradska:67b51c62-7697-4987-927f-10faad2e20ec",
-   "source": "petrohradska",
+   "id": "artmap:55170",
+   "source": "artmap",
    "name": {
-    "cs": "Povánoční swap v Questu!"
+    "cs": "CAMP Tour: Tramvají mezi brownfieldy"
    },
    "summary": {
-    "cs": "Zdarma"
+    "cs": "Architektura a urbanismus"
    },
    "url": {
-    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/67b51c62-7697-4987-927f-10faad2e20ec"
+    "cs": "https://www.artmap.cz/eventy/camp-tour-tramvaji-mezi-brownfieldy-2"
    },
    "dates": [
     {
-     "start": "2027-01-09T12:00",
-     "end": "2027-01-09T20:00"
+     "start": "2027-01-09T14:00",
+     "end": "2027-01-09T15:30"
     }
    ],
-   "venue": "Petrohradská kolektiv — Klubový sál 18B",
-   "area": "Vršovice",
-   "lat": 50.0987,
-   "lng": 14.4468,
-   "cat": "city",
-   "free": true,
+   "venue": "CAMP",
+   "area": "Praha 8",
+   "lat": 50.0729059,
+   "lng": 14.4179984,
+   "cat": "talk",
+   "free": "likely",
    "also": [
-    "goout"
+    "artmap"
    ]
   },
   {
@@ -1461,6 +1605,77 @@
    "lat": 50.0929,
    "lng": 14.4435,
    "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "crossclub:8775-sundej-se-sunday",
+   "source": "crossclub",
+   "name": {
+    "cs": "Sundej Se Sunday"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8775-sundej-se-sunday/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-10T22:00",
+     "end": "2027-01-10T22:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
+   "id": "punctum:yoga-s-ivetou-nykodymovou-51@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "Yoga s Ivetou Nykodýmovou"
+   },
+   "summary": {
+    "en": "! nutná rezervace / reservation needed ! V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00. Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně. Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-51"
+   },
+   "dates": [
+    {
+     "start": "2027-01-11T18:30",
+     "end": "2027-01-11T20:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
+   "free": true
+  },
+  {
+   "id": "crossclub:8777-los-tekkenos",
+   "source": "crossclub",
+   "name": {
+    "cs": "Los Tekkenos"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8777-los-tekkenos/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-11T20:00",
+     "end": "2027-01-11T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
    "free": true
   },
   {
@@ -1718,6 +1933,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8779-techno-night",
+   "source": "crossclub",
+   "name": {
+    "cs": "Techno Night"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8779-techno-night/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-12T20:00",
+     "end": "2027-01-12T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "goout:9576478",
    "source": "goout",
    "name": {
@@ -1943,16 +2181,16 @@
    "free": true
   },
   {
-   "id": "goout:9637432",
-   "source": "goout",
+   "id": "artmap:55173",
+   "source": "artmap",
    "name": {
-    "cs": "Urban Talks: Béatrice Grenier"
+    "cs": "Urban Talks: Béatrice Grenier [english]"
    },
    "summary": {
-    "cs": "**Urban Talks: Béatrice Grenier** \\ **Muzeum a jeho město** Muzea už dávno nejsou jen místy, kde vystavujeme umění. Stávají se důležitou součástí městského života, ovlivňují podobu veřejného prostoru a otevírají nové možnosti, jak propojovat architekturu, kulturu a město. Jakou roli ale mohou hrát v jeho budoucím rozvoji? Pařížská kurátorka, autorka a editorka Béatrice Grenier, která působí ve…"
+    "cs": "Architektura a urbanismus, English Friendly"
    },
    "url": {
-    "cs": "https://goout.net/cs/urban-talks-beatrice-grenier/szhwtqy/"
+    "cs": "https://www.artmap.cz/eventy/urban-talks-beatrice-grenier-english"
    },
    "dates": [
     {
@@ -1960,12 +2198,15 @@
      "end": "2027-01-13T20:30"
     }
    ],
-   "venue": "CAMP – Centrum architektury a městského plánování",
-   "area": "Praha 8 – Karlín",
-   "lat": 50.0929,
-   "lng": 14.4435,
+   "venue": "CAMP",
+   "area": "Praha 8",
+   "lat": 50.0729059,
+   "lng": 14.4179984,
    "cat": "talk",
-   "free": true
+   "free": "likely",
+   "also": [
+    "goout"
+   ]
   },
   {
    "id": "goout:9635932",
@@ -1990,6 +2231,29 @@
    "lat": 50.0817,
    "lng": 14.4528,
    "cat": "city",
+   "free": true
+  },
+  {
+   "id": "crossclub:8780-psytrance",
+   "source": "crossclub",
+   "name": {
+    "cs": "Psytrance"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8780-psytrance/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-13T20:00",
+     "end": "2027-01-13T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
    "free": true
   },
   {
@@ -2143,6 +2407,29 @@
    "free": true
   },
   {
+   "id": "petrohradska:f38f124a-3ece-44e0-a015-0d7fb4f78f90",
+   "source": "petrohradska",
+   "name": {
+    "cs": "Plant Sale 🌿 Vše musí pryč!"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/f38f124a-3ece-44e0-a015-0d7fb4f78f90"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T17:00",
+     "end": "2027-01-14T20:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Kavárna",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "city",
+   "free": "likely"
+  },
+  {
    "id": "goout:9635446",
    "source": "goout",
    "name": {
@@ -2218,6 +2505,31 @@
    "lat": 50.105723,
    "lng": 14.43256,
    "cat": "opening",
+   "free": true
+  },
+  {
+   "id": "punctum:eli-pina-seijiro-murayama-attila-gyarfas-tree-disambiguation@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "Eli Piña + Seijiro Murayama & Attila Gyárfás + Tree (Disambiguation)"
+   },
+   "summary": {
+    "en": "Seijiro Murayama & Attila Gyárfás Seijiro Murayama is a drummer/percussionist, improviser and composer who has lived in Paris for many years. He continues to carry out tours throughout Europe, and nearly every year he returns to Japan for a time and holds concerts. Murayama has many releases on labels in countries around the world. Attila Gyárfás is a drummer, improviser and composer from…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/eli-pina-seijiro-murayama-attila-gyarfas-tree-disambiguation"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T19:00",
+     "end": "2027-01-14T22:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
    "free": true
   },
   {
@@ -2496,6 +2808,334 @@
    "free": true
   },
   {
+   "id": "punctum:yoga-s-ivetou-nykodymovou-52@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "Yoga s Ivetou Nykodýmovou"
+   },
+   "summary": {
+    "en": "! nutná rezervace / reservation needed ! V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00. Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně. Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-52"
+   },
+   "dates": [
+    {
+     "start": "2027-01-18T20:00",
+     "end": "2027-01-18T22:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
+   "free": true
+  },
+  {
+   "id": "goout:9639285",
+   "source": "goout",
+   "name": {
+    "cs": "Dance Well"
+   },
+   "summary": {
+    "cs": "**Ozdravná síla tance pro každé tělo, bez ohledu na věk, zkušenosti či fyzické možnosti.** Pravidelná taneční setkání otevírají prostor lidem, kterým do života vstoupila Parkinsonova choroba nebo jiná pohybová omezení. Jsou pozvánkou k péči o sebe sama, k radosti z pohybu a k prožitku sounáležitosti tady a teď. Lekce vede tým zkušených profesionálních umělkyň a umělců vyškolených v rámci…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/dance-well/szkvwqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-19T10:00",
+     "end": "2027-01-19T23:59"
+    }
+   ],
+   "venue": "KC VOZOVNA",
+   "area": "Praha 3 – Žižkov",
+   "lat": 50.0918,
+   "lng": 14.4785,
+   "cat": "city",
+   "free": true
+  },
+  {
+   "id": "goout:9576477",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Silák Herakles"
+   },
+   "summary": {
+    "cs": "Už jste někdy číhali skrytí v přírodě s nastraženýma ušima a očima na stopkách? V takových chvílích vnímáme i ty nejtišší zvuky z okolí a naše představivost pracuje naplno. Zveme vás na výpravu do starověkého Řecka, plného mýtů a pověstí. Setkáme se s velkým hrdinou Heraklem ve chvíli nejhlubšího soustředění. Jaký je jeho příběh a cesta? Co asi v dálce pozoruje? A kdo nebo co pozoruje jeho?…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-silak-herakles/szcjwmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-19T10:00",
+     "end": "2027-01-19T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574791",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Tajemství gotiky"
+   },
+   "summary": {
+    "cs": "Dokážeme dnes porozumět středověkým dílům? Víme, co umělci zobrazovali a co používali ke své tvorbě? Jaký význam mají zobrazené symboly a k čemu díla sloužila? Inovativní pořad seznamuje studenty srze haptické, vizuální a textové indicie interaktivní formou s nejznámějšími díly sbírky i se základními principy gotického umění. Program rozvíjí pozorovací i kognitivní schopnosti a vede k…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-tajemstvi-gotiky/szqqtmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-19T10:00",
+     "end": "2027-01-19T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9573811",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – V krystalu"
+   },
+   "summary": {
+    "cs": "Posviťme si na krystal a objevme v malém blýskavém pokladu možnosti pro velké experimenty. Inspirováni dílem Wenzela Hablika pojďme navrhovat a stavět „vzdušné“ zámky. Jako stavební prvek nám poslouží princip krystalické struktury. Tvar nám bude narůstat pomocí razítek a kaleidoskopu. Vytvoříme zářivou krystalickou stavbu. **Cíl programu:** - Vnímat přírodu jako umělecký inspirační zdroj:…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-v-krystalu/szlcsmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-19T10:00",
+     "end": "2027-01-19T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535027",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Po stopách sv. Anežky"
+   },
+   "summary": {
+    "cs": "Kdo byla svatá Anežka, k jakému rodu patřila, proč se stala řeholnicí a jak se žilo za zdmi kláštera? Odpovědi nejen na tyto otázky se děti dozvědí při prohlídce s lektorem, ale především při samostatné pátrací hře. Program žáky seznámí s prvky románské a gotické architektury a s jednotlivými částmi kláštera. Kromě prohlídky unikátních klášterních prostor je možno navštívit i nově otevřené…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-po-stopach-sv-anezky/szcbgky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-19T10:00",
+     "end": "2027-01-19T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534961",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Okem renesance"
+   },
+   "summary": {
+    "cs": "Pojďte s tužkou v ruce zkoumat principy renesančního umění ve Schwarzenberském paláci. Jak se rozvoj humanitních věd, s důrazem na individualitu člověka, promítl do umění Albrechta Dürera nebo Lucase Cranacha? Dá se krása spočítat? Co je prostorová perspektiva a jakou roli hraje v obraze symetrie? Vše okusíme prostřednictvím vlastní tvorby mezi obrazy. **Cíl programu:** - rozpoznat základní…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-okem-renesance/szlxfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-19T10:00",
+     "end": "2027-01-19T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534891",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – V galerii se skicákem: 1939–2021: Konec černobílé doby"
+   },
+   "summary": {
+    "cs": "Přijďte si prohlédnout bohatou škálu uměleckých přístupů moderního a současného umění. Ponořte se i v rámci skupiny do svého světa, kde je prostor a čas dívat se a tvořit. Objevujte. Skicujte v expozici 1939–2021: Konec černobílé doby. Ve Veletržním paláci nyní nabízíme unikátní triptych výstav 19.-21. století. Na trojici výstav navazujeme nabídkou vzdělávacích programů V galerii se skicákem.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-v-galerii-se-skicakem-1939-2021-konec-cernobile-doby/szqufky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-19T10:00",
+     "end": "2027-01-19T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true,
+   "also": [
+    "goout"
+   ]
+  },
+  {
+   "id": "goout:9535043",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Moje galerie"
+   },
+   "summary": {
+    "cs": "Toužíte po netradiční návštěvě galerie? Přijďte na neobvyklou prohlídku, jejíž průběh vytváří sami žáci! Výklad, který má za cíl posílit kritické myšlení, je zaměřen na díla, která si studenti do „své galerie“ sami vyberou a ke kterým si připraví krátkou prezentaci. Při společné diskusi zjistíme, jak umělecká díla ve středověku vznikala, kam byla určena nebo jaké náměty patřily k…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-moje-galerie/szsbgky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-19T13:00",
+     "end": "2027-01-19T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9638177",
+   "source": "goout",
+   "name": {
+    "cs": "Praha zítra? Nová Budějárna"
+   },
+   "summary": {
+    "cs": "Mezinárodní urbanisticko-architektonická soutěž hledá novou podobu Budějovické i odpověď na otázku, jak v jednom území propojit dopravu, bydlení, práci, služby a kvalitní veřejný prostor. V rámci cyklu Praha zítra? představí jedno z architektonických studií vítězný návrh a následná diskuse se zástupci města a investora otevře širší otázky dalšího rozvoje lokality. Budějovická se během 20.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/praha-zitra-nova-budejarna/szccvqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-19T19:00",
+     "end": "2027-01-19T20:30"
+    }
+   ],
+   "venue": "CAMP – Centrum architektury a městského plánování",
+   "area": "Praha 8 – Karlín",
+   "lat": 50.0929,
+   "lng": 14.4435,
+   "cat": "city",
+   "free": true
+  },
+  {
+   "id": "artmap:55175",
+   "source": "artmap",
+   "name": {
+    "cs": "Aplikace Praha zítra? [pro seniory]"
+   },
+   "summary": {
+    "cs": "Architektura a urbanismus"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/aplikace-praha-zitra-pro-seniory-20-1"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T10:00",
+     "end": "2027-01-20T12:00"
+    }
+   ],
+   "venue": "CAMP",
+   "area": "Praha 8",
+   "lat": 50.0729059,
+   "lng": 14.4179984,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "artmap:55176",
+   "source": "artmap",
+   "name": {
+    "cs": "All You Can Read: Jak číst a plánovat město?"
+   },
+   "summary": {
+    "cs": "Architektura a urbanismus"
+   },
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/all-you-can-read-jak-cist-a-planovat-mesto-20-1"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T18:00",
+     "end": "2027-01-20T19:30"
+    }
+   ],
+   "venue": "CAMP",
+   "area": "Praha 8",
+   "lat": 50.0729059,
+   "lng": 14.4179984,
+   "cat": "talk",
+   "free": "likely"
+  },
+  {
+   "id": "punctum:yoga-s-ivetou-nykodymovou-53@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "Yoga s Ivetou Nykodýmovou"
+   },
+   "summary": {
+    "en": "! nutná rezervace / reservation needed ! V Punctum máme také pravidelné lekce jógy obvykle v pondělí v pondělí večer od 18:30 do 20:00. Naše lektorka jógy Iveta Nykodýmová je certifikovaná lektorka Ashtanga vinyasa jógy, která také v létě 2018 ukončila pokročilý kurz lektorky Forrest jógy u Any Forrest v Berlíně. Iveta měla první lekci jógy v 17 letech a od té doby je jóga vždy součástí jejího…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/yoga-s-ivetou-nykodymovou-53"
+   },
+   "dates": [
+    {
+     "start": "2027-01-25T18:30",
+     "end": "2027-01-25T20:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
+   "free": true
+  },
+  {
    "id": "meetfactory:vernisaz-vystav",
    "source": "meetfactory",
    "name": {
@@ -2517,6 +3157,54 @@
    "lng": null,
    "cat": "opening",
    "free": true
+  },
+  {
+   "id": "petrohradska:1e36ddf6-0057-41e3-a4b4-167e450d36a4",
+   "source": "petrohradska",
+   "name": {
+    "cs": "Walking Practice with Marian Blaha"
+   },
+   "summary": {
+    "cs": "Zdarma"
+   },
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/1e36ddf6-0057-41e3-a4b4-167e450d36a4"
+   },
+   "dates": [
+    {
+     "start": "2027-01-27T17:00",
+     "end": "2027-01-27T19:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — QUEST!",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "city",
+   "free": true
+  },
+  {
+   "id": "artmap:55183",
+   "source": "artmap",
+   "name": {
+    "cs": "Base CAMP: Side questing"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.artmap.cz/eventy/base-camp-side-questing"
+   },
+   "dates": [
+    {
+     "start": "2027-01-28T18:00",
+     "end": "2027-01-28T19:30"
+    }
+   ],
+   "venue": "CAMP",
+   "area": "Praha 8",
+   "lat": 50.0729059,
+   "lng": 14.4179984,
+   "cat": "talk",
+   "free": "likely"
   },
   {
    "id": "punctum:mster-no@punctum.cz",
@@ -2544,6 +3232,31 @@
    "free": true
   },
   {
+   "id": "punctum:setsubun-noise-opening-performance-orchestra@punctum.cz",
+   "source": "punctum",
+   "name": {
+    "en": "SETSUBUN NOISE – Opening Performance Orchestra"
+   },
+   "summary": {
+    "en": "Setsubun Noise je jedinečný hlukový večer inspirovaný tradičním japonským svátkem Setsubun (節分). Ten symbolicky uzavírá zimní období a vítá příchod jara vyháněním zlých sil a přivoláváním štěstí. Český hlukový soubor Opening Performance Orchestra, který se dlouhodobě věnuje radikální zvukové avantgardě, pojme tento očistný rituál po svém. Představí téměř hodinovou kompozici FRACTION MUSIC XXIV,…"
+   },
+   "url": {
+    "en": "https://punctum.cz/event/setsubun-noise-opening-performance-orchestra"
+   },
+   "dates": [
+    {
+     "start": "2027-02-02T19:30",
+     "end": "2027-02-02T22:00"
+    }
+   ],
+   "venue": "Punctum",
+   "area": "Žižkov",
+   "lat": null,
+   "lng": null,
+   "cat": "music",
+   "free": "donation"
+  },
+  {
    "id": "petrohradska:a92d4388-0c0e-42ec-813b-2a7ee10aa3a8",
    "source": "petrohradska",
    "name": {
@@ -2559,7 +3272,7 @@
      "end": "2027-02-05T03:00"
     }
    ],
-   "venue": "Petrohradská kolektiv — Klubový sál 18B",
+   "venue": "Petrohradská kolektiv — QUEST!",
    "area": "Vršovice",
    "lat": null,
    "lng": null,
@@ -2592,6 +3305,29 @@
    "lng": 14.447379277454363,
    "cat": "city",
    "free": true
+  },
+  {
+   "id": "petrohradska:fc95b40c-336f-4551-8f64-cb5826c729b7",
+   "source": "petrohradska",
+   "name": {
+    "cs": "Kuntermag Zine Launch × Kunterakt Pop-Up + Guests"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/fc95b40c-336f-4551-8f64-cb5826c729b7"
+   },
+   "dates": [
+    {
+     "start": "2027-02-24T19:00",
+     "end": "2027-02-24T22:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — QUEST!",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "city",
+   "free": "likely"
   },
   {
    "id": "prague.eu:dyzajn-market-jaro",
@@ -2725,6 +3461,59 @@
    "area": "Nové Město",
    "lat": 50.0783044239659,
    "lng": 14.421287457672136,
+   "cat": "city",
+   "free": true
+  },
+  {
+   "id": "prague.eu:mezinarodni-den-tance",
+   "source": "prague.eu",
+   "name": {
+    "cs": "Mezinárodní den tance"
+   },
+   "summary": {
+    "cs": "Přijďte oslavit Mezinárodní den tance — celosvětový svátek pohybu, radosti a kreativity, který každoročně připadá na 29. dubna. V roce 2027 proběhne v zeleném prostředí Riegrových sadů, kde vznikne velká open-air taneční scéna pro profesionály, amatéry i širokou veřejnost. Těšit se můžete na vystoupení špičkových českých tanečníků, workshopy pro všechny generace, taneční battly i společný celorepublikový flashmob. Přijďte si zatančit, inspirovat se a stát se součástí dne, kdy se Praha roztančí.\r\n\r\n"
+   },
+   "url": {
+    "cs": "https://prague.eu/cs/akce/mezinarodni-den-tance/"
+   },
+   "image": "https://cdn.praguecitytourism.city/2025/02/03095026/474916770_122155901036330376_2124508380821856069_n.jpg",
+   "dates": [
+    {
+     "end": "2027-04-29T23:59",
+     "start": "2027-04-29T00:00"
+    }
+   ],
+   "venue": "Riegrovy sady",
+   "area": "Vinohrady",
+   "lat": 50.0803097,
+   "lng": 14.4414599,
+   "cat": "city",
+   "free": true
+  },
+  {
+   "id": "prague.eu:united-islands-of-prague",
+   "source": "prague.eu",
+   "name": {
+    "cs": "United Islands of Prague"
+   },
+   "summary": {
+    "cs": "Pražskou festivalovou sezónu 2027 otevře United Islands of Prague třídenní přehlídkou současné hudby na ostrově Štvanice a v pražských klubech. Během přelomu dubna a května nabídne více než stovku aktuálních hudebních objevů z Česka i celé Evropy. Vstup zůstává tradičně otevřený všem."
+   },
+   "url": {
+    "cs": "https://prague.eu/cs/akce/united-islands-of-prague/",
+    "en": "https://prague.eu/en/akce/united-islands-of-prague/"
+   },
+   "image": "https://cdn.praguecitytourism.city/2024/03/24113602/United-Islands-2026-6a2fff840c22f.jpg",
+   "dates": [
+    {
+     "end": "2027-05-01T23:59",
+     "start": "2027-04-29T00:00"
+    }
+   ],
+   "venue": "Ostrov Štvanice",
+   "area": "Holešovice",
+   "lat": 50.0953775,
+   "lng": 14.4406799,
    "cat": "city",
    "free": true
   }
