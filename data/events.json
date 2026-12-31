@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:38+01:00",
+ "generated": "2026-12-31T11:43+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -102,27 +102,27 @@
    "free": true
   },
   {
-   "id": "crossclub:8759-global-bas-night",
-   "source": "crossclub",
+   "id": "petrohradska:a4d95b6d-7246-4823-8d4b-ea996edabba9",
+   "source": "petrohradska",
    "name": {
-    "cs": "Global Bas Night"
+    "cs": "Pre-Ankali Drinks"
    },
    "summary": {},
    "url": {
-    "cs": "https://www.crossclub.cz/cs/program/8759-global-bas-night/"
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/a4d95b6d-7246-4823-8d4b-ea996edabba9"
    },
    "dates": [
     {
-     "start": "2026-12-30T20:00",
-     "end": "2026-12-30T20:00"
+     "start": "2026-12-31T18:00",
+     "end": "2027-01-01T02:00"
     }
    ],
-   "venue": "Cross Club",
-   "area": "Holešovice",
+   "venue": "Petrohradská kolektiv — Kavárna",
+   "area": "Vršovice",
    "lat": null,
    "lng": null,
-   "cat": "club",
-   "free": true
+   "cat": "city",
+   "free": "likely"
   },
   {
    "id": "crossclub:8741-sundej-se-sunday",
@@ -2533,6 +2533,29 @@
    "free": true
   },
   {
+   "id": "crossclub:8781-dnb-night",
+   "source": "crossclub",
+   "name": {
+    "cs": "Dnb Night"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.crossclub.cz/cs/program/8781-dnb-night/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-14T20:00",
+     "end": "2027-01-14T20:00"
+    }
+   ],
+   "venue": "Cross Club",
+   "area": "Holešovice",
+   "lat": null,
+   "lng": null,
+   "cat": "club",
+   "free": true
+  },
+  {
    "id": "goout:9574811",
    "source": "goout",
    "name": {
@@ -2781,6 +2804,52 @@
    "lng": 14.3969,
    "cat": "kids",
    "free": true
+  },
+  {
+   "id": "petrohradska:43591e10-d67b-406c-b501-88f89fbe06dc",
+   "source": "petrohradska",
+   "name": {
+    "cs": "FULL HOUSE — Benefiční Goodbye večírek 🤍 | Den 1"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/43591e10-d67b-406c-b501-88f89fbe06dc"
+   },
+   "dates": [
+    {
+     "start": "2027-01-15T19:30",
+     "end": "2027-01-16T03:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Kavárna",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "city",
+   "free": "likely"
+  },
+  {
+   "id": "petrohradska:07c78f8f-c46f-4203-aef5-4ccc533d309a",
+   "source": "petrohradska",
+   "name": {
+    "cs": "FULL HOUSE — Benefiční Goodbye večírek 🤍 | Den 2"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/07c78f8f-c46f-4203-aef5-4ccc533d309a"
+   },
+   "dates": [
+    {
+     "start": "2027-01-16T19:30",
+     "end": "2027-01-17T03:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Kavárna",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "city",
+   "free": "likely"
   },
   {
    "id": "goout:9637434",
@@ -3042,7 +3111,7 @@
     "cs": "Praha zítra? Nová Budějárna"
    },
    "summary": {
-    "cs": "Mezinárodní urbanisticko-architektonická soutěž hledá novou podobu Budějovické i odpověď na otázku, jak v jednom území propojit dopravu, bydlení, práci, služby a kvalitní veřejný prostor. V rámci cyklu Praha zítra? představí jedno z architektonických studií vítězný návrh a následná diskuse se zástupci města a investora otevře širší otázky dalšího rozvoje lokality. Budějovická se během 20.…"
+    "cs": "Mezinárodní urbanisticko-architektonická soutěž hledala novou podobu Budějovické i odpověď na otázku, jak v jednom území propojit dopravu, bydlení, práci, služby a kvalitní veřejný prostor. V rámci cyklu Praha zítra? představí vítězné architektonické studio svůj návrh a následná diskuse se zástupci města a investora otevře širší otázky dalšího rozvoje lokality. Budějovická se během 20. století…"
    },
    "url": {
     "cs": "https://goout.net/cs/praha-zitra-nova-budejarna/szccvqy/"
@@ -3059,6 +3128,29 @@
    "lng": 14.4435,
    "cat": "city",
    "free": true
+  },
+  {
+   "id": "petrohradska:571c0feb-04b6-41ad-bdc3-322195fa7933",
+   "source": "petrohradska",
+   "name": {
+    "cs": "One Last Time at Petrohradská"
+   },
+   "summary": {},
+   "url": {
+    "cs": "https://www.petrohradskakolektiv.com/verejne/petrohradska-kolektiv/program/571c0feb-04b6-41ad-bdc3-322195fa7933"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T08:30",
+     "end": "2027-01-20T22:00"
+    }
+   ],
+   "venue": "Petrohradská kolektiv — Kavárna",
+   "area": "Vršovice",
+   "lat": null,
+   "lng": null,
+   "cat": "city",
+   "free": "likely"
   },
   {
    "id": "artmap:55175",
@@ -3086,6 +3178,181 @@
    "free": "likely"
   },
   {
+   "id": "goout:9539287",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Na hladině i pod hladinou"
+   },
+   "summary": {
+    "cs": "Pozorovali jste už někdy vodu? Víte, jaká kouzla a triky voda umí? Vydejme se společně prozkoumat, jaká voda vlastně je a jak rozmanitě ji můžeme zachytit obrazem. V ateliéru, který se promění v laboratoř, budeme experimentovat s vodou. Budeme pozorovat a vytvářet obrazy, které vzniknou na hladině i pod hladinou. V expozici si podrobně prohlédneme, jak různorodě umělci na přelomu 19. a 20.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-na-hladine-i-pod-hladinou/szmvmky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T10:00",
+     "end": "2027-01-20T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535022",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Skriptorium – dílna středověkého písaře"
+   },
+   "summary": {
+    "cs": "Přijďte se seznámit se skriptoriem, písařskou dílnou, místem, kde ve středověku vznikaly knihy. Povíme si o tom, jak, čím a na co se dříve psalo, písemnosti poté budeme hledat i na středověkých uměleckých dílech. Sami si také vyzkoušíme práci písaře a zjistíme, jaké by to bylo, kdybychom i dnes psali husím brkem a ilustrace malovali ručně. **Cíl programu:** - Seznámit se s prací písaře, s…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-skriptorium-dilna-stredovekeho-pisare/szwagky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T10:00",
+     "end": "2027-01-20T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534968",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Co si šeptají andělé"
+   },
+   "summary": {
+    "cs": "S postavami andělů se mezi „Starými mistry“ setkáváme velmi často. O čem si povídají, jací jsou a jak vypadají? Porozumíme němé řeči jejich gest a výrazů? V ateliéru stvoříme své vlastní andělské bytosti. Program je možné rozšířit o vánoční tématiku. **Cíl programu:** - Cílem programu je nalézt andělské bytosti v jednotlivých slohových obdobích a rozpoznat jejích charakteristické znaky. -…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-co-si-septaji-andele/szsxfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T10:00",
+     "end": "2027-01-20T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534895",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – V galerii se skicákem: 1796–1918: Umění dlouhého století"
+   },
+   "summary": {
+    "cs": "Přijďte si prohlédnout bohatou škálu uměleckých přístupů moderního a současného umění. Ponořte se i v rámci skupiny do svého světa, kde je prostor a čas dívat se a tvořit. Objevujte. Skicujte v expozici 1796–1918: Umění dlouhého století Ve Veletržním paláci nyní nabízíme unikátní triptych výstav 19.-21. století. Na trojici výstav navazujeme nabídkou vzdělávacích programů V galerii se skicákem.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-v-galerii-se-skicakem-1796-1918-umeni-dlouheho-stoleti/szuufky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T10:00",
+     "end": "2027-01-20T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574801",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Moje galerie"
+   },
+   "summary": {
+    "cs": "Toužíte po netradiční návštěvě galerie? Přijďte na neobvyklou prohlídku, jejíž průběh vytváří sami žáci! Výklad, který má za cíl posílit kritické myšlení, je zaměřen na díla, která si studenti do „své galerie“ sami vyberou a ke kterým si připraví krátkou prezentaci. Při společné diskusi zjistíme, jak umělecká díla ve středověku vznikala, kam byla určena nebo jaké náměty patřily k…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-moje-galerie/szbrtmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T11:00",
+     "end": "2027-01-20T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574488",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Hledání baroka"
+   },
+   "summary": {
+    "cs": "Co je to vlastně „baroko“? Která témata byla oblíbená a jak je umělci vyjadřovali? Pusťme se do pátrání a objevme klíče k barokním obrazům a sochám. Ducha a atmosféru doby se pokusíme pochopit prostřednictvím legend, divadla a hudby. **Cíl programu:** - Rozpoznat základní znaky kulturního slohu a uvést jeho představitele. - Čtení barokních obrazů a soch, jejich reflexe a intepretace v různých…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-hledani-baroka/sznetmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T12:00",
+     "end": "2027-01-20T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535023",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Poklady gotického malířství a sochařství"
+   },
+   "summary": {
+    "cs": "Přijďte do Anežského kláštera seznámit se s vývojem gotického umění v Čechách! Pořad formou interaktivní komentované prohlídky představuje studentům nejznámější díla sbírky od 13. do 16. století. Zaměřuje se na vývoj gotického umění v kulturně-historickém kontextu, na význam a funkci středověkých děl, technologii vzniku, výklad ikonografie a symboliky. **Cíl programu:** - Seznámit studenty s…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-poklady-gotickeho-malirstvi-a-socharstvi/szxagky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-20T13:00",
+     "end": "2027-01-20T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
    "id": "artmap:55176",
    "source": "artmap",
    "name": {
@@ -3108,7 +3375,10 @@
    "lat": 50.0729059,
    "lng": 14.4179984,
    "cat": "talk",
-   "free": "likely"
+   "free": "likely",
+   "also": [
+    "goout"
+   ]
   },
   {
    "id": "punctum:yoga-s-ivetou-nykodymovou-53@punctum.cz",
@@ -3318,8 +3588,8 @@
    },
    "dates": [
     {
-     "start": "2027-02-24T19:00",
-     "end": "2027-02-24T22:00"
+     "start": "2027-02-17T19:00",
+     "end": "2027-02-17T22:00"
     }
    ],
    "venue": "Petrohradská kolektiv — QUEST!",
