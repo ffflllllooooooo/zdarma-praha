@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:57+01:00",
+ "generated": "2027-01-02T11:14+01:00",
  "events": [
   {
    "id": "goout:8277192",
@@ -3533,6 +3533,356 @@
    "free": true
   },
   {
+   "id": "goout:9574795",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Po stopách sv. Anežky"
+   },
+   "summary": {
+    "cs": "Kdo byla svatá Anežka, k jakému rodu patřila, proč se stala řeholnicí a jak se žilo za zdmi kláštera? Odpovědi nejen na tyto otázky se děti dozvědí při prohlídce s lektorem, ale především při samostatné pátrací hře. Program žáky seznámí s prvky románské a gotické architektury a s jednotlivými částmi kláštera. Kromě prohlídky unikátních klášterních prostor je možno navštívit i nově otevřené…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-po-stopach-sv-anezky/szuqtmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T10:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9573897",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Báseň ve smyčce"
+   },
+   "summary": {
+    "cs": "Jak napsat báseň beze slov? A jak ji přečíst? Inspirujeme se životem a tvorbou básníka, výtvarníka a autora mnoha originálních výtvarných technik – Jiřího Koláře. Zkusíme společně přečíst, rozplést i zauzlovat vlastní báseň ve smyčce. V prostředí expozice Konec černobílé doby vytvoříme vizuální báseň a vyzkoušíme sestavit básně podle návodu. Společně nalezneme, co se skrývá za předmětnou (či…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-basen-ve-smycce/szwfsmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T10:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9573815",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – V galerii se skicákem: 1939–2021: Konec černobílé doby"
+   },
+   "summary": {
+    "cs": "Přijďte si prohlédnout bohatou škálu uměleckých přístupů moderního a současného umění. Ponořte se i v rámci skupiny do svého světa, kde je prostor a čas dívat se a tvořit. Objevujte. Skicujte v expozici 1939–2021: Konec černobílé doby. Ve Veletržním paláci nyní nabízíme unikátní triptych výstav 19.-21. století. Na trojici výstav navazujeme nabídkou vzdělávacích programů V galerii se skicákem.…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-v-galerii-se-skicakem-1939-2021-konec-cernobile-doby/szpcsmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T10:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9535046",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Dílna středověkého malíře"
+   },
+   "summary": {
+    "cs": "Povídání o Karlu IV. a jeho dvorním malíři Theodorikovi, o hradu Karlštejně a kapli sv. Kříže. Co všechno nám prozradí Theodorikovy obrazy? Seznámíme se s provozem dílny středověkého malíře, s tajemstvím vzniku deskových obrazů a s pojmy mistr, tovaryš, učedník, dílna, vzorník ad. Nejprve nás čeká aktivita v expozici, poté společně proměníme dětský ateliér v „opravdovou Theodorikovu dílnu“, ve…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-dilna-stredovekeho-malire/szvbgky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T10:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534924",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Silák Herakles"
+   },
+   "summary": {
+    "cs": "Už jste někdy číhali skrytí v přírodě s nastraženýma ušima a očima na stopkách? V takových chvílích vnímáme i ty nejtišší zvuky z okolí a naše představivost pracuje naplno. Zveme vás na výpravu do starověkého Řecka, plného mýtů a pověstí. Setkáme se s velkým hrdinou Heraklem ve chvíli nejhlubšího soustředění. Jaký je jeho příběh a cesta? Co asi v dálce pozoruje? A kdo nebo co pozoruje jeho?…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-silak-herakles/szyvfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T10:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534883",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Veletržák všemi smysly"
+   },
+   "summary": {
+    "cs": "Jak na nás působí budovy, ve kterých žijeme, pracujeme nebo je každý den míjíme? A co znamená, že je dům „funkcionalistický“? Společně se vydáme prozkoumat Veletržní palác – jednu z nejzajímavějších moderních staveb v Praze. Budeme pozorovat, jak vypadá zvenku i uvnitř, co se skrývá v jeho tvaru, světle a prostoru. Poznáme i jeho historii: co tu bylo kdysi, jak to, že vyhořel a co se tu nachází…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-veletrzak-vsemi-smysly/sziufky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T10:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Veletržní palác",
+   "area": "Praha 7",
+   "lat": 50.1012,
+   "lng": 14.4328,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9635450",
+   "source": "goout",
+   "name": {
+    "cs": "Baby friendly komentovka: Tragikomedie"
+   },
+   "summary": {
+    "cs": "Baby-friendly prohlídka nabízí rodičům a jejich nejmenším dětem možnost společně objevovat umění v příjemné a uvolněné atmosféře, bez obav, že budete někoho rušit. Prohlídka probíhá v klidném tempu a je přizpůsobena potřebám rodičů i dětí. Během přibližně 30 minut si účastníci a účastnice prohlédnou vybraná díla a v neformálním rozhovoru s lektorkou se dozvědí více o výstavě i o tématech, která…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/baby-friendly-komentovka-tragikomedie/szasqqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T10:30",
+     "end": "2027-01-22T11:00"
+    }
+   ],
+   "venue": "Kunsthalle Praha",
+   "area": "Praha 1",
+   "lat": 50.0923,
+   "lng": 14.4096,
+   "cat": "art",
+   "free": true
+  },
+  {
+   "id": "goout:9573899",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Svět na stole"
+   },
+   "summary": {
+    "cs": "Co se děje v zátiší? Mohou se namalované předměty zhmotnit před našima očima? Je v obraze čas, pohyb, zvuk, vůně? Zastavíme se u zátiší s vázou a květinami nebo u zobrazení bohatě prostřeného stolu a zapojíme naše smysly. Dokážeme si představit vůně, pachy linoucí se z lahůdek v obraze a cítit jemné vibrace motýlích křídel? Zdánlivě tichý a statický svět věcí nakonec pod rukama dětí ožije v…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-svet-na-stole/szyfsmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T11:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Šternberský palác",
+   "area": "Praha 1",
+   "lat": 50.0906,
+   "lng": 14.3967,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9534952",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Z pohádky do pohádky"
+   },
+   "summary": {
+    "cs": "Jak sv. Martin rozpůlil svůj plášť, jak sv. Jeroným ochočil lva a další poutavé příběhy, oblíbené ve starém umění. Učíme se číst obrazy a sestavujeme vlastní příběhy. Pozorujeme, vyprávíme, vymýšlíme a kreslíme. **Cíl programu:** - vést žáky k dialogu na základě vizuálního vjemu a osobních zkušenost - rozvinout schopnost vnímání detailů i celku vybraných děl - podpořit obrazotvornost žáků při…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-z-pohadky-do-pohadky/szcxfky/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T11:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9574806",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Architektura a dějiny Anežského kláštera"
+   },
+   "summary": {
+    "cs": "Zajímáte se o architekturu a dějiny středověku? Přijďte na program, který je zaměřený na architektonický a historický vývoj Anežského kláštera a na jeho zakladatelku, sv. Anežku Českou. Studentům přiblížíme život této přemyslovské princezny na kulturně-historickém pozadí 13. století a vysvětlíme význam kláštera v rámci Českého království. **Cíl programu:** - Seznámit studenty s architektonickým…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-architektura-a-dejiny-anezskeho-klastera/szgrtmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T11:30",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Anežský klášter",
+   "area": "Praha 1 – Staré Město",
+   "lat": 50.092,
+   "lng": 14.4235,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9576476",
+   "source": "goout",
+   "name": {
+    "cs": "Školy – Okem renesance"
+   },
+   "summary": {
+    "cs": "Pojďte s tužkou v ruce zkoumat principy renesančního umění ve Schwarzenberském paláci. Jak se rozvoj humanitních věd, s důrazem na individualitu člověka, promítl do umění Albrechta Dürera nebo Lucase Cranacha? Dá se krása spočítat? Co je prostorová perspektiva a jakou roli hraje v obraze symetrie? Vše okusíme prostřednictvím vlastní tvorby mezi obrazy. **Cíl programu:** - rozpoznat základní…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/skoly-okem-renesance/szbjwmy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T12:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Schwarzenberský palác",
+   "area": "Praha 1",
+   "lat": 50.0891,
+   "lng": 14.3969,
+   "cat": "kids",
+   "free": true
+  },
+  {
+   "id": "goout:9638131",
+   "source": "goout",
+   "name": {
+    "cs": "Jsi na tahu"
+   },
+   "summary": {
+    "cs": "*Rádi hrajete deskové nebo karetní hry? Nebo je nemáte kde a s kým hrát? Přijďte na společné hraní do prostor Vodárenské věže Letná.* Akce *Jsi na tahu* je určena dospělým hráčům deskových a karetních her. Dorazit lze samostatně i ve skupině a zahrát si společně jednu hru nebo se rozdělit do více skupin. Ani jednotlivci se nemusí obávat, že nebudou mít s kým hrát – na místě bude vždy někdo z…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/jsi-na-tahu/szgavqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T18:00",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Vodárenská věž Letná",
+   "area": "Praha 7 – Letná",
+   "lat": 50.1002,
+   "lng": 14.4199,
+   "cat": "city",
+   "free": true
+  },
+  {
+   "id": "goout:9638470",
+   "source": "goout",
+   "name": {
+    "cs": "Out of the Picture"
+   },
+   "summary": {
+    "cs": "An. Ash Smolar / Belgie, Francie, 2025 / 88 min. Kam zmizely ženy z dějin architektury? Po staletí navrhovaly prostory, stavěly budovy a podílely se na utváření prostředí, ve kterém žijeme. Přesto jejich jména a práce zůstávají často opomíjené. Dokumentární film belgické režisérky An. Ash Smolar pátrá po příčinách tohoto systematického přehlížení a odhaluje mechanismy, které přispěly k vymazání…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/out-of-the-picture/szunvqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T19:00",
+     "end": "2027-01-22T20:30"
+    }
+   ],
+   "venue": "CAMP – Centrum architektury a městského plánování",
+   "area": "Praha 8 – Karlín",
+   "lat": 50.0929,
+   "lng": 14.4435,
+   "cat": "city",
+   "free": true
+  },
+  {
+   "id": "goout:9636866",
+   "source": "goout",
+   "name": {
+    "cs": "Hrdina"
+   },
+   "summary": {
+    "cs": "Film Hrdina sleduje osudy čtyř postav, jejichž životy se odehrávají v poválečné Luandě, poznamenané dlouholetou občanskou válkou, která vypukla ihned po skončení okupace země koloniálním Portugalskem. Válečný veterán Vitório, který přišel o nohu po výbuchu miny, se snaží najít si práci. Prostitutka Judite, se kterou Vitório naváže vztah. Desetiletý Manu pátrající po svém otci, který beze stopy…"
+   },
+   "url": {
+    "cs": "https://goout.net/cs/hrdina/szqysqy/"
+   },
+   "dates": [
+    {
+     "start": "2027-01-22T20:30",
+     "end": "2027-01-22T23:59"
+    }
+   ],
+   "venue": "Kino Ponrepo",
+   "area": "Praha 1",
+   "lat": 50.0832,
+   "lng": 14.4177,
+   "cat": "film",
+   "free": true
+  },
+  {
    "id": "punctum:yoga-s-ivetou-nykodymovou-53@punctum.cz",
    "source": "punctum",
    "name": {
@@ -3558,27 +3908,27 @@
    "free": true
   },
   {
+   "area": "Smíchov",
+   "cat": "opening",
+   "dates": [
+    {
+     "end": "2027-01-26T18:00",
+     "start": "2027-01-26T18:00"
+    }
+   ],
+   "free": true,
    "id": "meetfactory:vernisaz-vystav",
-   "source": "meetfactory",
+   "lat": null,
+   "lng": null,
    "name": {
     "cs": "Vernisáž výstav"
    },
+   "source": "meetfactory",
    "summary": {},
    "url": {
     "cs": "https://www.meetfactory.cz/cs/program/detail/vernisaz-vystav"
    },
-   "dates": [
-    {
-     "start": "2027-01-26T18:00",
-     "end": "2027-01-26T18:00"
-    }
-   ],
-   "venue": "MeetFactory",
-   "area": "Smíchov",
-   "lat": null,
-   "lng": null,
-   "cat": "opening",
-   "free": true
+   "venue": "MeetFactory"
   },
   {
    "id": "petrohradska:1e36ddf6-0057-41e3-a4b4-167e450d36a4",
